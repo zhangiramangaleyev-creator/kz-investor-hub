@@ -1,0 +1,33 @@
+body {
+    font font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    margin: 0;
+    line-height: 1.6;
+}
+
+nav {
+    background-color: #0b3d5c;
+    padding: 15px 40px;
+}
+
+nav a {
+    color:white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f2c14e;
+}
+
+h1 {
+    color: color: #0b3d5c;
+    padding: 0 40px;
+}
+
+p {
+    padding: 0 40px;
+    font-size: 17px;
+}
