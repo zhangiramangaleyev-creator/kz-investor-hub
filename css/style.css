@@ -97,3 +97,11 @@ button:hover {
     background-color: #f2c14e;
     color: #0b3d5c;
 }
+
+footer {
+    background-color: #0b3d5c;
+    color: white;
+    margin-top: 40px;
+    padding: 5px 0;
+    font-size: 14px;
+}
