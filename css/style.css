@@ -70,3 +70,29 @@ th {
     max-width: 700px;
     margin: 10px 40px;
 }
+
+form {
+    margin: 10px 40px;
+    max-width: 500px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #cccccc;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    background-color: #0b3d5c;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f2c14e;
+    color: #0b3d5c;
+}
