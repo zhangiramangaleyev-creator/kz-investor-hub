@@ -65,3 +65,8 @@ th {
     background-color: #0b3d5c;
     color: white;
 }
+
+.chart {
+    max-width: 700px;
+    margin: 10px 40px;
+}
