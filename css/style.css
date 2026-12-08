@@ -48,3 +48,20 @@ ul {
     padding-left: 70px;
     font-size: 17px;
 }
+
+table {
+    margin: 20px 40px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #0b3d5c;
+    color: white;
+}
