@@ -1,5 +1,5 @@
 body {
-    font font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;
     background-color: #f4f6f8;
     color: #222222;
     margin: 0;
@@ -23,7 +23,7 @@ nav a:hover {
 }
 
 h1 {
-    color: color: #0b3d5c;
+    color: #0b3d5c;
     padding: 0 40px;
 }
 
