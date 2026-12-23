@@ -345,5 +345,108 @@
       "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Bank CenterCredit", "url": "https://www.bcc.kz/static/bcc-kz-storage/storage/app/media/%D0%9E%20%D0%B1%D0%B0%D0%BD%D0%BA%D0%B5/%D1%84%D0%B0%D0%B9%D0%BB%D1%8B/%D0%9E%D1%82%D1%87%D0%B5%D1%82%D1%8B%20%D0%BD%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D1%8B%D1%85%20%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%BE%D0%B2/2025/BCC_CONS%20FS_2025_ENG_05032026%20signed.pdf" },
       "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Bank CenterCredit", "url": "https://www.bcc.kz/static/bcc-kz-storage/storage/app/media/%D0%9E%20%D0%B1%D0%B0%D0%BD%D0%BA%D0%B5/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D1%8B%D0%B5%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B/BCC_CONS%20FS_2024_ENG_formatted.pdf" }
     }
+  },
+  {
+    "ticker": "KSNF",
+    "name": "Caspi Neft",
+    "legalName": "Caspi Neft JSC",
+    "alsoKnownAs": ["Каспий нефть", "Каспий мұнай"],
+    "sector": "Oil and gas",
+    "bin": "970140000112",
+    "about": "Oil producer at the Airankol field in the Atyrau region.",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Earnings per share are filed in thousands of tenge, so they are rounded to the nearest 1,000 tenge here.",
+      "The 2023 balance sheet does not show current provisions and contract liabilities separately. They are included in other current liabilities for that year."
+    ],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746063822000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=34736" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746063822000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=34736" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746063822000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=25142" }
+    }
+  },
+  {
+    "ticker": "KOZN",
+    "name": "KoZhaN",
+    "legalName": "KoZhaN JSC",
+    "alsoKnownAs": ["КоЖаН", "Kozhan"],
+    "sector": "Oil and gas",
+    "bin": "010440005294",
+    "about": "Oil producer at the Morskoye and Karatal fields in the Atyrau region, owned by Maten Petroleum.",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Maten Petroleum owns 100% of KoZhaN, so KoZhaN's figures are also included in Maten Petroleum's. Do not add the two together.",
+      "Administrative expenses are positive in 2025 because the filing reports a net credit for the year, after a large reserve made in 2024 was reversed."
+    ],
+    "sources": {
+      "2025": { "label": "Company statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746102401000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=36821" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746102401000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=36821" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746102401000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=27940" }
+    }
+  },
+  {
+    "ticker": "KZHR",
+    "name": "Karazhyra",
+    "legalName": "Karazhyra JSC",
+    "alsoKnownAs": ["Каражыра", "Қаражыра"],
+    "sector": "Coal mining",
+    "bin": "021240000409",
+    "about": "Coal producer based in Semey, in the Abay region.",
+    "website": "https://www.karazhyra.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": ["The depository's 2024 form for Karazhyra does not match the company's audited statements. The figures here come from the audited statements."],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZHR/kzhrf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZHR/kzhrf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZHR/kzhrf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "LNPT",
+    "name": "KMK Munai",
+    "legalName": "KMK Munai JSC",
+    "alsoKnownAs": ["КМК Мунай", "ҚМК Мұнай", "Lancaster Petroleum"],
+    "sector": "Oil and gas",
+    "bin": "040440000209",
+    "about": "Oil producer at the Kokzhide, Kumsai and Mortuk fields in the Aktobe region, controlled by CNPC-Aktobemunaigas.",
+    "website": "https://www.kmkmunai.com/",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "CNPC-Aktobemunaigas controls KMK Munai, so KMK Munai's figures are also included in CNPC-Aktobemunaigas's. Do not add the two together.",
+      "The depository's 2025 form for KMK Munai shows different 2024 figures from the audited statements. The figures here come from the audited statements."
+    ],
+    "sources": {
+      "2025": { "label": "Audited company statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LNPT/lnptf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LNPT/lnptf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LNPT/lnptf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "SHUP",
+    "name": "Shubarkol Premium",
+    "legalName": "Shubarkol Premium JSC",
+    "alsoKnownAs": ["Шубарколь Премиум", "Шұбаркөл Премиум"],
+    "sector": "Coal mining",
+    "bin": "130440022185",
+    "about": "Coal producer at the Shubarkol deposit in the Karaganda region.",
+    "website": "https://shubarkolpremium.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "In its 2025 statements the company corrected errors in its 2024 and 2023 figures. The corrected figures are shown here.",
+      "For 2023, administrative expenses and income tax are the amounts first reported plus the corrections published in the 2025 statements. This turns a loss of KZT 2.3 bn into a loss of KZT 12.5 bn. The 2023 cash flow is shown as first reported.",
+      "The 2025 statements do not give earnings per share, so none are shown."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SHUP/shupf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Restated comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SHUP/shupf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements, corrected using the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SHUP/shupf6_2024_cons_rus.pdf" }
+    }
   }
 ]

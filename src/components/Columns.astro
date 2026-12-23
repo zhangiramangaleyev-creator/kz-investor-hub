@@ -2,7 +2,11 @@
 // Grouped columns on one scale. Every column carries its value, so nothing depends on colour or hover.
 import { billions } from '../lib/statements.mjs';
 const { series, years, unit, caption } = Astro.props;
-const max = Math.max(...series.flatMap((s: any) => years.map((y: number) => s.values[y])));
+const all = series.flatMap((s: any) => years.map((y: number) => s.values[y]));
+const max = Math.max(...all.map(Math.abs));
+// Losses hang below the baseline on the same scale. 205px is the drawing height of .bars in the stylesheet.
+const loss = Math.max(0, -Math.min(...all));
+const px = (v: number) => (Math.abs(v) / max) * 205;
 ---
 <figure class="chart">
   <figcaption>{caption}</figcaption>
@@ -13,11 +17,21 @@ const max = Math.max(...series.flatMap((s: any) => years.map((y: number) => s.va
         <div class="bars">
           {series.map((s: any, i: number) => (
             <div class="bar" title={`${s.label}, ${y}: KZT ${billions(s.values[y], unit)} bn`}>
-              <span class="val">{billions(s.values[y], unit)}</span>
-              <i class={`s${i}`} style={`height:${Math.max((s.values[y] / max) * 100, 0.5)}%`}></i>
+              {s.values[y] >= 0 && <span class="val">{billions(s.values[y], unit)}</span>}
+              {s.values[y] >= 0 && <i class={`s${i}`} style={`height:${Math.max((s.values[y] / max) * 100, 0.5)}%`}></i>}
             </div>
           ))}
         </div>
+        {loss > 0 && (
+          <div class="below" style={`height:${px(loss) + 22}px`}>
+            {series.map((s: any, i: number) => (
+              <div class="bar" title={`${s.label}, ${y}: KZT ${billions(s.values[y], unit)} bn`}>
+                {s.values[y] < 0 && <i class={`s${i}`} style={`height:${Math.max(px(s.values[y]), 1)}px`}></i>}
+                {s.values[y] < 0 && <span class="val">{billions(s.values[y], unit)}</span>}
+              </div>
+            ))}
+          </div>
+        )}
         <span class="year">{y}</span>
       </div>
     ))}

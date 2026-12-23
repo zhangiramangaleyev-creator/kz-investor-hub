@@ -8,7 +8,7 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort();
 <Layout title="Companies" current="Companies" description="KASE-listed companies with financial statements on KZ Investor Hub.">
   <section class="wrap">
     <h1>Companies</h1>
-    <p>Consolidated figures for {year}, in billions of tenge.</p>
+    <p>Figures for {year}, in billions of tenge. Some companies belong to others in this list, so do not add them up.</p>
     <div class="filters">
       <div><label for="f-text">Name or ticker</label><input id="f-text" type="text" autocomplete="off" /></div>
       <div><label for="f-sector">Sector</label>
