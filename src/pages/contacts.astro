@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Contacts" current="Contacts" description="Contact KZ Investor Hub or report a mistake in the figures.">
+  <section class="wrap two">
+    <div>
+      <h1>Contacts</h1>
+      <p>Questions, corrections and requests for companies to add are all welcome.</p>
+      <dl class="facts stackfacts">
+        <div><dt>Email</dt><dd><a href="mailto:contact@kzinvestorhub.kz">contact@kzinvestorhub.kz</a></dd></div>
+        <div><dt>Phone</dt><dd>+7 707 752 78 87</dd></div>
+        <div><dt>Address</dt><dd>Abay Street 2A, Almaty, Kazakhstan</dd></div>
+      </dl>
+    </div>
+    <form id="feedback">
+      <h2>Send feedback</h2>
+      <label for="name">Name</label><input id="name" type="text" autocomplete="name" />
+      <label for="message">Message</label><textarea id="message" rows="6" required></textarea>
+      <button type="submit">Open in my email app</button>
+    </form>
+  </section>
+</Layout>
+<script>
+  // There is no server to receive messages, so this prepares an email for the visitor to send.
+  const form = document.querySelector<HTMLFormElement>('#feedback')!;
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = form.querySelector<HTMLInputElement>('#name')!.value.trim();
+    const message = form.querySelector<HTMLTextAreaElement>('#message')!.value.trim();
+    location.href = `mailto:contact@kzinvestorhub.kz?subject=${encodeURIComponent('KZ Investor Hub feedback')}&body=${encodeURIComponent(message + (name ? `\n\n${name}` : ''))}`;
+  });
+</script>

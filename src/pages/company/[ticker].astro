@@ -1,0 +1,117 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Columns from '../../components/Columns.astro';
+import { companies, link } from '../../lib/companies';
+import { YEARS, billions, money, perShare, change } from '../../lib/statements.mjs';
+
+export function getStaticPaths() {
+  return companies.map((c) => ({ params: { ticker: c.ticker.toLowerCase() }, props: { ticker: c.ticker } }));
+}
+const c = companies.find((x) => x.ticker === Astro.props.ticker)!;
+const [now, before] = YEARS;
+const series = (key: string, label: string) => ({ label, values: Object.fromEntries(YEARS.map((y) => [y, c.get(key, y)])) });
+const old = [...YEARS].reverse();
+const tiles = [
+  [c.headline.key, c.headline.label], ['net_income', 'Net income'],
+  ['total_assets', 'Total assets'], ['total_equity', 'Total equity'],
+];
+const statements = [
+  ['income', 'Income statement', 'Year ended 31 December'],
+  ['balance', 'Balance sheet', 'As at 31 December'],
+  ['cashflow', 'Cash flow', 'Year ended 31 December'],
+];
+---
+<Layout title={`${c.name} (${c.ticker})`} current="Companies" description={`${c.name} income statement, balance sheet and cash flow for ${YEARS.at(-1)} to ${now}, with source filings.`}>
+  <section class="company-head">
+    <p class="crumb"><a href={link('companies.html')}>Companies</a> / {c.sector}</p>
+    <h1>{c.name} <span class="tick">{c.ticker}</span></h1>
+    <p>{c.about}</p>
+    <dl class="facts">
+      <div><dt>Legal name</dt><dd>{c.legalName}</dd></div>
+      {c.bin && <div><dt>Business ID (BIN)</dt><dd>{c.bin}</dd></div>}
+      <div><dt>Investor relations</dt><dd><a href={c.website}>{new URL(c.website).hostname.replace('www.', '')}</a></dd></div>
+      <div><dt>On KASE</dt><dd><a href={`https://kase.kz/en/listing/issuers/${c.ticker}`}>Issuer page</a></dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap">
+    <h2>Key figures, {now}</h2>
+    <dl class="tiles">
+      {tiles.map(([key, label]) => {
+        const d = change(c.get(key, now), c.get(key, before));
+        return (
+          <div>
+            <dt>{label}</dt>
+            <dd><b>{billions(c.get(key, now), c.unit)}</b> KZT bn</dd>
+            {d && <dd class="delta">{d.text} from {before}</dd>}
+          </div>
+        );
+      })}
+    </dl>
+    <div class="charts">
+      <Columns caption={`${c.headline.label} and net income, KZT bn`} unit={c.unit} years={old}
+        series={[series(c.headline.key, c.headline.label), series('net_income', 'Net income')]} />
+      <Columns caption="What it owns and owes, KZT bn" unit={c.unit} years={old}
+        series={[series('total_assets', 'Total assets'), series('total_liabilities', 'Total liabilities')]} />
+    </div>
+    {c.notes.length > 0 && <div class="notes"><h3>Reading these figures</h3><ul>{c.notes.map((n) => <li>{n}</li>)}</ul></div>}
+  </section>
+
+  <section class="wrap">
+    <div class="tabs" role="tablist" aria-label="Financial statements" hidden>
+      {statements.map(([id, name], i) => (
+        <button role="tab" id={`tab-${id}`} aria-controls={id} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{name}</button>
+      ))}
+    </div>
+    {statements.map(([id, name, period]) => (
+      <div class="panel" id={id} aria-labelledby={`h-${id}`}>
+        <h2 id={`h-${id}`}>{name}</h2>
+        <p>{period}, consolidated, KZT millions. Costs and cash paid out are in brackets.</p>
+        <div class="scroll" tabindex="0" role="group" aria-labelledby={`h-${id}`}>
+          <table class="statement">
+            <thead><tr><th scope="col">Line</th>{YEARS.map((y) => <th scope="col" class="n">{y}</th>)}</tr></thead>
+            <tbody>
+              {c.rows.filter((r: any) => r.statement === id).map((r: any) =>
+                r.type === 'heading' ? (
+                  <tr class="heading"><th scope="colgroup" colspan="4">{r.label}</th></tr>
+                ) : (
+                  <tr class={r.type}><th scope="row">{r.label}</th>
+                    {YEARS.map((y) => <td class="n">{r.type === 'per_share' ? perShare(r.values[y]) : money(r.values[y], c.unit)}</td>)}
+                  </tr>
+                )
+              )}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    ))}
+    <h2>Sources</h2>
+    <ul class="sources">
+      {YEARS.map((y) => { const s = (c.sources as any)[y]; return <li><b>{y}</b> <a href={s.url}>{s.label}</a> <span>{s.publisher}</span></li>; })}
+    </ul>
+  </section>
+</Layout>
+<script>
+  // Without JavaScript all three statements simply show one after another.
+  const bar = document.querySelector<HTMLElement>('.tabs')!;
+  const tabs = [...bar.querySelectorAll<HTMLButtonElement>('button')];
+  const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')!)!);
+  function show(i: number, focus = false) {
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', String(k === i));
+      t.tabIndex = k === i ? 0 : -1;
+      panels[k].hidden = k !== i;
+    });
+    if (focus) tabs[i].focus();
+  }
+  bar.hidden = false;
+  panels.forEach((p) => p.setAttribute('role', 'tabpanel'));
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => { show(i); history.replaceState(null, '', `#${panels[i].id}`); });
+    t.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') show((i + 1) % tabs.length, true);
+      if (e.key === 'ArrowLeft') show((i - 1 + tabs.length) % tabs.length, true);
+    });
+  });
+  show(Math.max(0, panels.findIndex((p) => `#${p.id}` === location.hash)));
+</script>

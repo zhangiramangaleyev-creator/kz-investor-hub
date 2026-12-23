@@ -1,0 +1,99 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,,Net fee revenue,,1598351,1275125,987967
+income,item,,Interest revenue,,1579346,1082668,833516
+income,item,,Retail revenue,,850127,163134,68807
+income,item,,Other gains,,18250,11229,23200
+income,total,revenue,Revenue,above,4046074,2532156,1913490
+income,heading,,Costs and operating expenses,,,,
+income,item,,Interest expenses and fees,,-908698,-616116,-478010
+income,item,,Transaction expenses,,-31603,-29494,-27470
+income,item,,Cost of goods and services,,-1179141,-303858,-166356
+income,item,,Technology and product development,,-208580,-109553,-88657
+income,item,,Sales and marketing,,-146231,-43990,-21891
+income,item,,General and administrative expenses,,-78252,-32899,-29468
+income,item,,Provision expenses,,-161651,-113957,-79634
+income,total,costs,Total costs and operating expenses,above,-2714156,-1249867,-891486
+income,total,pretax,Profit before tax,revenue+costs,1331918,1282289,1022004
+income,item,tax,Income tax,,-264211,-225455,-173234
+income,total,net_income,Net income,pretax+tax,1067707,1056834,848770
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,1073177,1039739,841351
+income,item,ni_nci,Non-controlling interests,,-5470,17095,7419
+income,per_share,eps,Basic earnings per share (KZT),,5631,5477,4431
+balance,heading,,Assets,,,,
+balance,item,cash,Cash and cash equivalents,,903143,619470,820466
+balance,item,,Mandatory cash balances with the National Bank,,305126,57307,47110
+balance,item,,Due from banks,,51951,37908,30683
+balance,item,,Investment securities and derivatives,,1179819,1506831,1377772
+balance,item,,Loans to customers,,7172162,5746600,4235957
+balance,item,,"Property, equipment and intangible assets",,714361,269289,174346
+balance,item,,Goodwill,,447128,17438,
+balance,item,,Inventory,,124522,16164,
+balance,item,,Other assets,,183536,106094,135598
+balance,total,total_assets,Total assets,above,11081748,8377101,6821932
+balance,heading,,Liabilities,,,,
+balance,item,,Due to banks,,16183,24474,154
+balance,item,,Customer accounts,,7531286,6561950,5441456
+balance,item,,Debt securities issued,,331992,51050,99468
+balance,item,,Subordinated debt,,161,62416,62369
+balance,item,,Trade liabilities,,346401,22454,
+balance,item,,Other liabilities,,254148,81896,115272
+balance,total,total_liabilities,Total liabilities,above,8480171,6804240,5718719
+balance,heading,,Equity,,,,
+balance,item,,Issued capital,,130144,130144,130144
+balance,item,,Treasury shares,,-169985,-151521,-152001
+balance,item,,Additional paid-in capital,,506,506,506
+balance,item,,Revaluation and other reserves,,-40545,41026,9719
+balance,item,,Share-based compensation reserve,,27938,31774,34810
+balance,item,,Retained earnings,,2543785,1465295,1054945
+balance,total,equity_owners,Equity attributable to owners,above,2491843,1517224,1078123
+balance,item,nci,Non-controlling interests,,109734,55637,25090
+balance,total,total_equity,Total equity,equity_owners+nci,2601577,1572861,1103213
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,11081748,8377101,6821932
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Interest received from loans to customers,,1431366,843021,598005
+cashflow,item,,Other interest received,,212106,162428,71129
+cashflow,item,,Interest paid,,-874234,-597046,-454502
+cashflow,item,,Obligatory deposit insurance paid,,-18817,-13751,-10622
+cashflow,item,,Net fee revenue received,,1623718,1287487,1002604
+cashflow,item,,Retail revenue received,,850127,163134,68807
+cashflow,item,,Sales and marketing expenses paid,,-146689,-43975,-34753
+cashflow,item,,Other income received,,10818,10714,21584
+cashflow,item,,Transaction expenses paid,,-31603,-29494,-27470
+cashflow,item,,Cost of goods and services purchased,,-1188016,-302388,-164372
+cashflow,item,,Technology and product development expenses paid,,-131805,-73811,-50892
+cashflow,item,,General and administrative expenses paid,,-68353,-23746,-16543
+cashflow,item,,Change in mandatory cash balances,,-247819,-10197,-4193
+cashflow,item,,Change in due from banks,,-12730,-12002,-4771
+cashflow,item,,Change in financial assets at fair value,,-40473,3252,-4997
+cashflow,item,,Change in loans to customers,,-1662914,-1612989,-1132091
+cashflow,item,,Change in inventory,,-6927,1825,12096
+cashflow,item,,Change in other assets,,-4010,-1044,-17503
+cashflow,item,,Change in due to banks,,-8255,24254,-27590
+cashflow,item,,Change in customer accounts,,974460,1044723,1434259
+cashflow,item,,Change in financial liabilities at fair value,,6797,-903,1019
+cashflow,item,,Change in trade liabilities,,115070,8851,11448
+cashflow,item,,Change in other liabilities,,152702,-28391,17260
+cashflow,item,,Income tax paid,,-260908,-218060,-181784
+cashflow,total,op_cf,Net cash from operating activities,above,673611,581892,1106128
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,"Purchase of property, equipment and intangible assets",,-182513,-95726,-50257
+cashflow,item,,Sale of property and equipment,,7,519,221
+cashflow,item,,Disposal of investment securities,,1006801,633058,2481230
+cashflow,item,,Purchase of investment securities,,-779264,-646215,-2620502
+cashflow,item,,"Acquisition of subsidiaries, net of cash acquired",,-552834,0,-29052
+cashflow,total,inv_cf,Net cash from investing activities,above,-507803,-108364,-218360
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Dividends paid,,0,-646056,-560132
+cashflow,item,,Dividends paid to non-controlling interests,,-12069,-12094,-8574
+cashflow,item,,Purchase of treasury shares,,-21907,-2852,-60703
+cashflow,item,,Repayment of debt securities,,-48996,-48769,-41261
+cashflow,item,,Repayment of subordinated debt,,-59103,0,-5300
+cashflow,item,,Issue of debt securities,,326047,0,0
+cashflow,item,,Acquisition of non-controlling interests,,-33721,0,0
+cashflow,total,fin_cf,Net cash from financing activities,above,150251,-709771,-675970
+cashflow,heading,,Change in cash,,,,
+cashflow,item,fx,Effect of exchange rate changes,,-32386,35247,-6692
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf+fx,283673,-200996,205106
+cashflow,item,cash_begin,Cash at start of year,,619470,820466,615360
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change,903143,619470,820466

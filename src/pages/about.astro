@@ -1,0 +1,34 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { link } from '../lib/companies';
+---
+<Layout title="About the data" current="About the data" description="Where the figures on KZ Investor Hub come from and how they are checked.">
+  <section class="wrap prose">
+    <h1>About the data</h1>
+    <p>Every figure comes from a published company filing, and each company page links to the filing used for each year.</p>
+
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://opi.dfo.kz/">Financial reporting depository</a>, the state archive where public-interest companies file their statements.</li>
+      <li><a href="https://kase.kz/en/listing/issuers">Kazakhstan Stock Exchange (KASE)</a>, for listings, tickers and filings published there.</li>
+      <li>The companies' own investor pages, where a filing is not available in the depository.</li>
+    </ul>
+    <p>Source documents stay on the publisher's website. This site links to them and does not host copies.</p>
+
+    <h2>How to read the figures</h2>
+    <ul>
+      <li>Statements are consolidated: they cover the parent company and its subsidiaries.</li>
+      <li>Amounts are in Kazakhstani tenge (KZT). Statements show millions, summaries show billions.</li>
+      <li>Brackets mean a negative amount, such as a cost or cash paid out. A dash means the line was not reported that year.</li>
+      <li>When a later filing restates a year, the restated figure is used if that later filing is the source shown.</li>
+      <li>Depository line names are translated from Russian, and lines that are zero in all years are left out.</li>
+      <li>For companies filing on the depository's standard form, total liabilities is calculated by adding current and non-current liabilities.</li>
+    </ul>
+
+    <h2>How they are checked</h2>
+    <p>An automatic check runs before each update. It confirms that subtotals add up, that assets equal liabilities plus equity, and that cash in the balance sheet matches the cash flow statement. It cannot catch every error, so use the original filing for any important decision.</p>
+
+    <h2>Not investment advice</h2>
+    <p>This is a student project for information and learning. It is not affiliated with KASE or the companies shown, and nothing here is a recommendation to buy or sell. If you spot a mistake, <a href={link('contacts.html')}>please get in touch</a>.</p>
+  </section>
+</Layout>

@@ -1,0 +1,51 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Search from '../components/Search.astro';
+import { companies, companyLink, link } from '../lib/companies';
+import { billions, YEARS } from '../lib/statements.mjs';
+const year = YEARS[0];
+---
+<Layout current="Home" description="Free financial statements of companies listed on the Kazakhstan Stock Exchange, with a link to every source filing.">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Financial statements of KASE-listed companies</h1>
+      <p>Look up a company to see its income statement, balance sheet and cash flow, in English, with a link to the original filing.</p>
+      <Search />
+    </div>
+    <img src={link('images/banner.jpeg')} alt="Entrance of the Kazakhstan Stock Exchange building" width="954" height="522" />
+  </section>
+
+  <section class="wrap">
+    <h2>Companies covered so far</h2>
+    <div class="scroll">
+      <table class="list">
+        <thead><tr><th scope="col">Company</th><th scope="col">Sector</th><th scope="col" class="n">Net income {year}, KZT bn</th></tr></thead>
+        <tbody>
+          {companies.map((c) => (
+            <tr>
+              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}</span></th>
+              <td>{c.sector}</td>
+              <td class="n">{billions(c.get('net_income', year), c.unit)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p>This first version covers {companies.length} companies. <a href={link('about.html')}>See where the figures come from</a>.</p>
+  </section>
+
+  <section class="wrap two">
+    <div>
+      <h2>Why this site exists</h2>
+      <p>Listed companies in Kazakhstan publish their reports, but across many websites, often as long PDFs and often only in Russian. This site puts the main figures in one place.</p>
+    </div>
+    <div>
+      <h2>Who it is for</h2>
+      <ul>
+        <li>Retail investors buying Kazakh shares for the first time</li>
+        <li>Finance and economics students who need real company data</li>
+        <li>Foreign investors looking at opportunities in Kazakhstan</li>
+      </ul>
+    </div>
+  </section>
+</Layout>

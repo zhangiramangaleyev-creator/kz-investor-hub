@@ -1,0 +1,25 @@
+---
+// Grouped columns on one scale. Every column carries its value, so nothing depends on colour or hover.
+import { billions } from '../lib/statements.mjs';
+const { series, years, unit, caption } = Astro.props;
+const max = Math.max(...series.flatMap((s: any) => years.map((y: number) => s.values[y])));
+---
+<figure class="chart">
+  <figcaption>{caption}</figcaption>
+  <div class="legend">{series.map((s: any, i: number) => <span><i class={`s${i}`}></i>{s.label}</span>)}</div>
+  <div class="plot">
+    {years.map((y: number) => (
+      <div class="group">
+        <div class="bars">
+          {series.map((s: any, i: number) => (
+            <div class="bar" title={`${s.label}, ${y}: KZT ${billions(s.values[y], unit)} bn`}>
+              <span class="val">{billions(s.values[y], unit)}</span>
+              <i class={`s${i}`} style={`height:${Math.max((s.values[y] / max) * 100, 0.5)}%`}></i>
+            </div>
+          ))}
+        </div>
+        <span class="year">{y}</span>
+      </div>
+    ))}
+  </div>
+</figure>

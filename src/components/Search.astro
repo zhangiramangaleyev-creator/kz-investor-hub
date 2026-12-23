@@ -1,0 +1,72 @@
+---
+import { companies, companyLink } from '../lib/companies';
+---
+<form class="search" role="search" id="company-search">
+  <label for="q">Company name or ticker</label>
+  <div class="field">
+    <input id="q" name="q" type="text" autocomplete="off" spellcheck="false" placeholder="Try Halyk or KZAP"
+      role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" />
+    <button type="submit">Search</button>
+    <ul id="results" role="listbox" aria-label="Matching companies" hidden>
+      {companies.map((c) => (
+        <li role="option" id={`opt-${c.ticker}`} aria-selected="false" data-href={companyLink(c.ticker)}
+          data-search={[c.ticker, c.name, c.legalName, c.bin ?? '', ...c.alsoKnownAs].join('|').toLowerCase()}>
+          <span>{c.name}</span><span class="tick">{c.ticker}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <p id="search-status" role="status"></p>
+</form>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#company-search')!;
+  const input = form.querySelector<HTMLInputElement>('#q')!;
+  const list = form.querySelector<HTMLUListElement>('#results')!;
+  const status = form.querySelector<HTMLElement>('#search-status')!;
+  const options = [...list.querySelectorAll<HTMLLIElement>('li')];
+  let active = -1;
+  const shown = () => options.filter((o) => !o.hidden);
+
+  function mark(i: number) {
+    active = i;
+    options.forEach((o) => o.setAttribute('aria-selected', 'false'));
+    const o = shown()[i];
+    if (o) { o.setAttribute('aria-selected', 'true'); input.setAttribute('aria-activedescendant', o.id); }
+    else input.removeAttribute('aria-activedescendant');
+  }
+  function open(yes: boolean) {
+    list.hidden = !yes;
+    input.setAttribute('aria-expanded', String(yes));
+  }
+  function update() {
+    const q = input.value.trim().toLowerCase();
+    options.forEach((o) => (o.hidden = !o.dataset.search!.includes(q)));
+    const n = shown().length;
+    open(q !== '' && n > 0);
+    status.textContent = q && !n ? `No figures for “${input.value.trim()}” yet. This first version covers ${options.length} companies.` : '';
+    mark(q && n ? 0 : -1);
+  }
+  input.addEventListener('input', update);
+  input.addEventListener('focus', update);
+  input.addEventListener('blur', () => open(false));
+  input.addEventListener('keydown', (e) => {
+    const n = shown().length;
+    if (e.key === 'Escape') open(false);
+    if (list.hidden || !n) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); mark((active + 1) % n); }
+    if (e.key === 'ArrowUp') { e.preventDefault(); mark((active - 1 + n) % n); }
+  });
+  // mousedown fires before blur, which would close the list first
+  list.addEventListener('mousedown', (e) => {
+    const o = (e.target as HTMLElement).closest('li');
+    e.preventDefault();
+    if (o) location.href = o.dataset.href!;
+  });
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    update();
+    const o = shown()[active];
+    if (o) location.href = o.dataset.href!;
+    else input.focus();
+  });
+</script>
