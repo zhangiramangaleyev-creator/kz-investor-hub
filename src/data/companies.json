@@ -448,5 +448,144 @@
       "2024": { "label": "Restated comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SHUP/shupf6_2025_cons_rus.pdf" },
       "2023": { "label": "Comparative figures in the 2024 statements, corrected using the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SHUP/shupf6_2024_cons_rus.pdf" }
     }
+  },
+  {
+    "ticker": "RGBR",
+    "name": "RG Brands",
+    "legalName": "RG Brands JSC",
+    "alsoKnownAs": ["РГ Брэндс", "РГ Брендс", "АрДжи Брендс", "РГ Брендз"],
+    "sector": "Food and drinks",
+    "about": "Producer and distributor of soft drinks, juices, tea and milk, based in Almaty.",
+    "website": "https://rgbrands.com/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": ["The auditor qualified its opinion on both the 2025 and 2024 statements. The reasons were the timing of property revaluations and how loans with broken conditions were split between current and non-current."],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/RGBR/rgbrf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/RGBR/rgbrf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/RGBR/rgbrf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "KZAZ",
+    "name": "KazAzot",
+    "legalName": "KazAzot JSC",
+    "alsoKnownAs": ["КазАзот", "ҚазАзот", "Казазот"],
+    "sector": "Fertilisers",
+    "bin": "051140001409",
+    "about": "Producer of ammonia and nitrogen fertilisers in Aktau, which also explores for natural gas.",
+    "website": "https://www.kazazot.kz/",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": ["Earnings per share are filed in thousands of tenge, so they are rounded to the nearest 1,000 tenge here."],
+    "sources": {
+      "2025": { "label": "Audited company statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZAZ/kzazf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZAZ/kzazf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZAZ/kzazf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "KATR",
+    "name": "Atameken-Agro",
+    "legalName": "Atameken-Agro JSC",
+    "alsoKnownAs": ["Атамекен-Агро", "Атамекен Агро"],
+    "sector": "Agriculture",
+    "about": "Grain and livestock farming group based in Kokshetau, in the Akmola region.",
+    "website": "https://atameken-agro.com/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The 2023 figures are the corrected ones published in the 2024 statements.",
+      "Gross profit includes changes in the market value of crops and livestock, which can move profit sharply from year to year."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KATR/katrf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KATR/katrf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Restated comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KATR/katrf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "MREK",
+    "name": "Mangistau Regional Electricity Network",
+    "legalName": "Mangistau Regional Electricity Network Company JSC",
+    "alsoKnownAs": ["МРЭК", "Мангистауская региональная электросетевая компания", "МӨЭК", "Mangistau REC"],
+    "sector": "Electricity grid",
+    "about": "Regional electricity grid operator based in Aktau, in the Mangistau region.",
+    "website": "https://www.mrek.kz/",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Revenue tripled in 2025 because the company began selling electricity as well as transmitting it. The new sales brought in KZT 52.7 bn, or 72% of revenue.",
+      "The auditor qualified its opinion because property was not revalued at the end of 2023, which affects how the 2024 and 2023 figures compare.",
+      "The 2025 statements moved KZT 95 m from other income to revenue for 2024. The 2023 figures are shown as published in the 2024 statements."
+    ],
+    "sources": {
+      "2025": { "label": "Audited company statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/MREK/mrekf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/MREK/mrekf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements, with a restated balance sheet (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/MREK/mrekf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "ATEC",
+    "name": "AltynEx",
+    "legalName": "AltynEx Company JSC",
+    "alsoKnownAs": ["АлтынЭкс", "Алтынэкс", "АлтынЕкс"],
+    "sector": "Gold mining",
+    "about": "Gold producer at the Yubileynoye deposit in the Aktobe region.",
+    "website": "https://www.altynex.com/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The company restated 2024 in its 2025 statements, which raised 2024 profit by KZT 291 m. A state audit required it to reverse a write-down of an advance payment.",
+      "Moving money in and out of bank deposits is counted as operating cash flow for 2025 and 2024, but as investing cash flow for 2023.",
+      "In the 2025 cash flow, the published operating lines add up to KZT 13 thousand more than the published total. That gap has its own line, which reads 0 because the table is in millions.",
+      "The auditor qualified its opinion on the first published 2024 statements because the company did not name its ultimate controlling party. The 2025 opinion is not qualified."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ATEC/atecf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Restated comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ATEC/atecf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ATEC/atecf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "LOGC",
+    "name": "Logycom",
+    "legalName": "Logycom JSC",
+    "alsoKnownAs": ["Логиком", "ЛОГИКОМ"],
+    "sector": "Information technology",
+    "about": "IT supplier, systems integrator and computer maker based in Almaty.",
+    "website": "https://logycom.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LOGC/logcf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LOGC/logcf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LOGC/logcf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "AKGR",
+    "name": "Akzhal Gold Resources",
+    "legalName": "Akzhal Gold Resources JSC",
+    "alsoKnownAs": ["Акжал Голд Ресорсиз", "Акжал Голд Ресорсез", "Ақжал"],
+    "sector": "Gold mining",
+    "bin": "200740011725",
+    "about": "Gold producer at the Akzhal deposit in the Abay region.",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The auditor qualified its opinion on the 2024 statements because no expected losses were recorded on loans the company had given. A different auditor gave an unqualified opinion for 2025.",
+      "The 2023 figures use an older layout. Operating profit for that year leaves out impairment, currency and other items, which are listed below it, and interest paid is counted as operating cash flow."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKGR/akgrf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKGR/akgrf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKGR/akgrf6_2024_cons_rus.pdf" }
+    }
   }
 ]
