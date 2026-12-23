@@ -154,5 +154,155 @@
       "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746078577000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=33894" },
       "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746078577000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=26120" }
     }
+  },
+  {
+    "ticker": "KCEL",
+    "name": "Kcell",
+    "legalName": "Kcell JSC",
+    "alsoKnownAs": ["Кселл", "Activ"],
+    "sector": "Telecommunications",
+    "bin": "980540002879",
+    "about": "Mobile operator serving consumers and businesses under the Kcell and activ brands.",
+    "website": "https://www.kcell.kz/en",
+    "unit": 1000000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Kazakhtelecom owned 51% of Kcell as of July 2026, so Kcell's figures are also included in Kazakhtelecom's. Do not add the two together.",
+      "The filings do not give earnings per share, so none are shown."
+    ],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746116938000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=35138" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746116938000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=35138" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746116938000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=25905" }
+    }
+  },
+  {
+    "ticker": "MMGZ",
+    "name": "Mangistaumunaigaz",
+    "legalName": "Mangistaumunaigaz JSC",
+    "alsoKnownAs": ["Мангистаумунайгаз", "Маңғыстаумұнайгаз", "ММГ", "MMG"],
+    "sector": "Oil and gas",
+    "bin": "990140000483",
+    "about": "Oil producer in the Mangystau region of western Kazakhstan.",
+    "website": "https://www.mmg.kz/en",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": ["Earnings per share are filed in thousands of tenge to two decimals, so they are rounded to the nearest 10 tenge here."],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746064266000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=35075" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746064266000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=35075" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746064266000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=27503" }
+    }
+  },
+  {
+    "ticker": "AMGZ",
+    "name": "CNPC-Aktobemunaigas",
+    "legalName": "CNPC-Aktobemunaigas JSC",
+    "alsoKnownAs": ["СНПС-Актобемунайгаз", "Ақтөбемұнайгаз", "Aktobe Petroleum", "Актобемунайгаз", "CNPC"],
+    "sector": "Oil and gas",
+    "bin": "931240001060",
+    "about": "Oil and gas producer in the Aktobe region, controlled by China National Petroleum Corporation. KASE lists it as Aktobe Petroleum.",
+    "website": "https://cnpc-amg.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The 2025 form repeats earlier years' amounts in the split of net income between owners and non-controlling interests. The split shown here comes from the total comprehensive income lines of the same form, which add up to the reported net income.",
+      "The filings do not give earnings per share, so none are shown."
+    ],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746064703000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=38936" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746064703000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=38936" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746064703000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=31712" }
+    }
+  },
+  {
+    "ticker": "ALMS",
+    "name": "AK Altynalmas",
+    "legalName": "AK Altynalmas JSC",
+    "alsoKnownAs": ["Алтыналмас", "АК Алтыналмас", "Altynalmas"],
+    "sector": "Gold mining",
+    "bin": "950640000810",
+    "about": "Gold mining company with mines and processing plants in Kazakhstan.",
+    "website": "https://www.altynalmas.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": ["Interest received is part of operating cash flow in 2025 and 2024 but part of investing cash flow in 2023, because the company changed how it presents it."],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746063145000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=38685" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746063145000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=38685" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746063145000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=25622" }
+    }
+  },
+  {
+    "ticker": "RAHT",
+    "name": "LOTTE Rakhat",
+    "legalName": "LOTTE Rakhat JSC",
+    "alsoKnownAs": ["Рахат", "ЛОТТЕ Рахат", "Rakhat"],
+    "sector": "Confectionery",
+    "bin": "920540000128",
+    "about": "Almaty-based maker of chocolate, sweets and biscuits, part of South Korea's Lotte group.",
+    "website": "https://www.rakhat.kz/en",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746077554000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=34684" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746077554000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=34684" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746077554000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=24868" }
+    }
+  },
+  {
+    "ticker": "BSUL",
+    "name": "Bayan Sulu",
+    "legalName": "Bayan Sulu JSC",
+    "alsoKnownAs": ["Баян Сулу", "Баян Сұлу"],
+    "sector": "Confectionery",
+    "bin": "930940000055",
+    "about": "Confectionery maker based in Kostanay.",
+    "website": "https://bayansulu.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746078712000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=39522" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746078712000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=39522" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746078712000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=29932" }
+    }
+  },
+  {
+    "ticker": "UTMK",
+    "name": "Ust-Kamenogorsk Titanium",
+    "legalName": "Ust-Kamenogorsk Titanium and Magnesium Plant JSC",
+    "alsoKnownAs": ["УКТМК", "Усть-Каменогорский титано-магниевый комбинат", "Өскемен титан-магний комбинаты", "UKTMP"],
+    "sector": "Metals",
+    "bin": "950940000178",
+    "about": "Produces titanium and magnesium in Ust-Kamenogorsk (Oskemen).",
+    "website": "https://www.uktmp.kz/en",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746065708000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=34881" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746065708000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=34881" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746065708000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=27518" }
+    }
+  },
+  {
+    "ticker": "MATN",
+    "name": "Maten Petroleum",
+    "legalName": "Maten Petroleum JSC",
+    "alsoKnownAs": ["Матен Петролеум"],
+    "sector": "Oil and gas",
+    "bin": "100940002277",
+    "about": "Oil producer in western Kazakhstan.",
+    "website": "https://matenpetroleum.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": ["Administrative expenses are positive in 2025 because the filing reports a small net credit for the year."],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746101468000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=37359" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746101468000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=37359" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746101468000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=28782" }
+    }
   }
 ]
