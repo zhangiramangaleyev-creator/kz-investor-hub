@@ -587,5 +587,71 @@
       "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKGR/akgrf6_2025_cons_rus.pdf" },
       "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKGR/akgrf6_2024_cons_rus.pdf" }
     }
+  },
+  {
+    "ticker": "TSBN",
+    "name": "Alatau City Bank",
+    "legalName": "Alatau City Bank JSC",
+    "alsoKnownAs": ["Алатау Сити Банк", "Jusan Bank", "Jýsan Bank", "First Heartland Jusan Bank", "Жусан Банк", "Джусан Банк", "Цеснабанк", "Tsesnabank"],
+    "sector": "Banking",
+    "bin": "920140000084",
+    "about": "Commercial bank based in Almaty, known as Jusan Bank until 2025, with insurance and brokerage subsidiaries and a bank in Kyrgyzstan.",
+    "website": "https://alataucitybank.kz/",
+    "unit": 1000000,
+    "headline": { "key": "net_interest_income", "label": "Net interest income" },
+    "notes": [
+      "Banks do not report revenue the way other companies do, so net interest income before credit losses is shown as the main income line.",
+      "All of the bank's ordinary shares in circulation have belonged to one holding company, United Group Alatau, since July 2025.",
+      "Net income fell in 2025 mainly because currency gains halved and income tax rose from KZT 16 billion to KZT 45 billion."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TSBN/tsbnf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TSBN/tsbnf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Reclassified comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TSBN/tsbnf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "INBN",
+    "name": "Bank RBK",
+    "legalName": "Bank RBK JSC",
+    "alsoKnownAs": ["Банк РБК", "РБК Банк", "RBK Bank", "Казахстанский Инновационный Коммерческий Банк"],
+    "sector": "Banking",
+    "bin": "920440001102",
+    "about": "Commercial bank based in Almaty, serving business and retail customers.",
+    "website": "https://bankrbk.kz/en",
+    "unit": 1000,
+    "headline": { "key": "net_interest_income", "label": "Net interest income" },
+    "notes": [
+      "Banks do not report revenue the way other companies do, so net interest income before credit losses is shown as the main income line.",
+      "KASE lists the bank's preferred shares, not its ordinary shares.",
+      "Two large one-off items nearly cancel out in 2025. The bank booked a KZT 94 billion accounting gain when one customer placed 10-year dollar deposits at 0.1% interest, and a KZT 101 billion loss from repaying state-held subordinated bonds early.",
+      "The 2024 figures use the bank's newer layout, which moved KZT 8.4 billion out of interest expense. The 2023 figures were not changed, so net interest income for 2023 is not fully comparable."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/INBN/inbnf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/INBN/inbnf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/INBN/inbnf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "NRBN",
+    "name": "Nurbank",
+    "legalName": "Nurbank JSC",
+    "alsoKnownAs": ["Нурбанк", "Нұрбанк", "Нур Банк"],
+    "sector": "Banking",
+    "bin": "930940000164",
+    "about": "Commercial bank based in Almaty, serving business and retail customers, with leasing and brokerage subsidiaries.",
+    "website": "https://nurbank.kz/",
+    "unit": 1000,
+    "headline": { "key": "net_interest_income", "label": "Net interest income" },
+    "notes": [
+      "Banks do not report revenue the way other companies do, so net interest income before credit losses is shown as the main income line.",
+      "Net income fell in 2025 although profit before tax rose, because income tax went from KZT 0.3 billion to KZT 5.9 billion."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/NRBN/nrbnf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/NRBN/nrbnf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/NRBN/nrbnf6_2024_cons_rus.pdf" }
+    }
   }
 ]
