@@ -75,5 +75,84 @@
       "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746061852000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=37645" },
       "2023": { "label": "Consolidated statements for 2023", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746061852000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=22475" }
     }
+  },
+  {
+    "ticker": "KZTK",
+    "name": "Kazakhtelecom",
+    "legalName": "Kazakhtelecom JSC",
+    "alsoKnownAs": ["Казахтелеком", "Қазақтелеком"],
+    "sector": "Telecommunications",
+    "bin": "941240000193",
+    "about": "Kazakhstan's largest fixed-line telecom operator, providing internet, telephone and TV services.",
+    "website": "https://telecom.kz/en",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Kazakhtelecom sold its mobile operator Mobile Telecom-Service (Tele2 and Altel) in January 2025. The income statement shows it as discontinued operations in all three years, so revenue covers only the remaining businesses.",
+      "Net income includes the discontinued operations. To see how the remaining business did, use profit from continuing operations.",
+      "The balance sheet is not restated. The mobile business is included line by line in 2023 and shown as held for sale in 2024."
+    ],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746111668000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=36171" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746111668000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=36171" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746111668000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=29147" }
+    }
+  },
+  {
+    "ticker": "KEGC",
+    "name": "KEGOC",
+    "legalName": "Kazakhstan Electricity Grid Operating Company (KEGOC) JSC",
+    "alsoKnownAs": ["КЕГОК", "Казахстанская компания по управлению электрическими сетями"],
+    "sector": "Electricity grid",
+    "bin": "970740000838",
+    "about": "Operates Kazakhstan's national electricity grid, covering power transmission and dispatch.",
+    "website": "https://www.kegoc.kz/en/for-investors-and-shareholders/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746111687000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=34558" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746111687000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=34558" },
+      "2023": { "label": "Consolidated statements for 2023", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746111687000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=19258" }
+    }
+  },
+  {
+    "ticker": "AIRA",
+    "name": "Air Astana",
+    "legalName": "Air Astana JSC",
+    "alsoKnownAs": ["Эйр Астана", "FlyArystan"],
+    "sector": "Airlines",
+    "bin": "010940000162",
+    "about": "Kazakhstan's largest airline group, operating Air Astana and the low-cost carrier FlyArystan.",
+    "website": "https://ir.airastana.com/en",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": ["The 2025 filing gives earnings per share without a decimal point (19823 and 73156). They are shown here as 19.82 and 73.16, which matches the 2024 filing and the reported profit."],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746066551000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=36623" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746066551000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=36623" },
+      "2023": { "label": "Consolidated statements for 2023", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746066551000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=21576" }
+    }
+  },
+  {
+    "ticker": "KZTO",
+    "name": "KazTransOil",
+    "legalName": "KazTransOil JSC",
+    "alsoKnownAs": ["КазТрансОйл", "ҚазТрансОйл", "KTO"],
+    "sector": "Oil and gas",
+    "bin": "970540000107",
+    "about": "Operates Kazakhstan's main oil pipeline network, transporting oil for producers and to export routes.",
+    "website": "https://www.kaztransoil.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "2023 figures come from the 2024 statements. The original 2023 form has an error in finance costs that makes its net income 200 million tenge too low; the later filing corrects it.",
+      "KazTransOil revised its 2024 tax and net income in its 2025 statements. The revised figures are shown."
+    ],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746078577000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=33894" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746078577000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=33894" },
+      "2023": { "label": "Comparative figures in the 2024 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746078577000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=26120" }
+    }
   }
 ]
