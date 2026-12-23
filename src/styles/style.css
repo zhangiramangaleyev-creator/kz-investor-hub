@@ -63,7 +63,6 @@ tbody th { font-weight: 400; }
 .list tbody tr:hover, .statement tbody tr:not(.heading):hover { background: var(--tint); }
 .n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 thead .n { white-space: normal; }
-td small { display: block; color: var(--muted); font-size: 13px; }
 .filters { display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
 .filters > div { flex: 0 1 260px; }
 label { font-weight: 600; display: block; margin-bottom: 4px; }
