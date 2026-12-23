@@ -29,7 +29,7 @@ const statements = [
     <dl class="facts">
       <div><dt>Legal name</dt><dd>{c.legalName}</dd></div>
       {c.bin && <div><dt>Business ID (BIN)</dt><dd>{c.bin}</dd></div>}
-      <div><dt>Investor relations</dt><dd><a href={c.website}>{new URL(c.website).hostname.replace('www.', '')}</a></dd></div>
+      {c.website && <div><dt>Investor relations</dt><dd><a href={c.website}>{new URL(c.website).hostname.replace('www.', '')}</a></dd></div>}
       <div><dt>On KASE</dt><dd><a href={`https://kase.kz/en/listing/issuers/${c.ticker}`}>Issuer page</a></dd></div>
     </dl>
   </section>
@@ -66,7 +66,7 @@ const statements = [
     {statements.map(([id, name, period]) => (
       <div class="panel" id={id} aria-labelledby={`h-${id}`}>
         <h2 id={`h-${id}`}>{name}</h2>
-        <p>{period}, consolidated, KZT millions. Costs and cash paid out are in brackets.</p>
+        <p>{period}, {c.companyOnly ? 'company only' : 'consolidated'}, KZT millions. Costs and cash paid out are in brackets.</p>
         <div class="scroll" tabindex="0" role="group" aria-labelledby={`h-${id}`}>
           <table class="statement">
             <thead><tr><th scope="col">Line</th>{YEARS.map((y) => <th scope="col" class="n">{y}</th>)}</tr></thead>
