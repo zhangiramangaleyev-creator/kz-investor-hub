@@ -1,32 +1,21 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { companies } from '../lib/companies';
+
+const issues = 'https://github.com/zhangiramangaleyev-creator/kz-investor-hub/issues';
+const newIssue = (title: string, body: string) => `${issues}/new?${new URLSearchParams({ title, body })}`;
+const mistake = newIssue('Mistake: ', 'Company:\nYear:\nStatement and line:\nFigure on the site:\nFigure in the filing (with page number if you have it):\n');
+const request = newIssue('Add company: ', 'Company name:\nKASE ticker:\n');
 ---
-<Layout title="Contacts" current="Contacts" description="Contact KZ Investor Hub or report a mistake in the figures.">
-  <section class="wrap two">
-    <div>
-      <h1>Contacts</h1>
-      <p>Questions, corrections and requests for companies to add are all welcome.</p>
-      <dl class="facts stackfacts">
-        <div><dt>Email</dt><dd><a href="mailto:contact@kzinvestorhub.kz">contact@kzinvestorhub.kz</a></dd></div>
-        <div><dt>Phone</dt><dd>+7 707 752 78 87</dd></div>
-        <div><dt>Address</dt><dd>Abay Street 2A, Almaty, Kazakhstan</dd></div>
-      </dl>
-    </div>
-    <form id="feedback">
-      <h2>Send feedback</h2>
-      <label for="name">Name</label><input id="name" type="text" autocomplete="name" />
-      <label for="message">Message</label><textarea id="message" rows="6" required></textarea>
-      <button type="submit">Open in my email app</button>
-    </form>
+<Layout title="Contacts" current="Contacts" description="Report a mistake in the figures on KZ Investor Hub or ask for a company to be added.">
+  <section class="wrap prose">
+    <h1>Contacts</h1>
+    <p>Found a figure that does not match the filing? Please report it with the company, year and line, so it can be checked against the source.</p>
+    <p class="actions">
+      <a class="button" href={mistake}>Report a mistake</a>
+      <a href={request}>Ask for a company to be added</a>
+    </p>
+    <p>Both open a form on GitHub, where this project is kept. You need a free GitHub account, and what you write there is public, so leave out personal details.</p>
+    <p><a href={issues}>See what has already been reported</a>. The site currently covers {companies.map((c) => c.name).join(', ')}.</p>
   </section>
 </Layout>
-<script>
-  // There is no server to receive messages, so this prepares an email for the visitor to send.
-  const form = document.querySelector<HTMLFormElement>('#feedback')!;
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const name = form.querySelector<HTMLInputElement>('#name')!.value.trim();
-    const message = form.querySelector<HTMLTextAreaElement>('#message')!.value.trim();
-    location.href = `mailto:contact@kzinvestorhub.kz?subject=${encodeURIComponent('KZ Investor Hub feedback')}&body=${encodeURIComponent(message + (name ? `\n\n${name}` : ''))}`;
-  });
-</script>

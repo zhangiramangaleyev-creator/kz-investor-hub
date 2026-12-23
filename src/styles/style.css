@@ -42,7 +42,7 @@ footer p { margin: 4px 0; }
 
 .search label { font-weight: 600; display: block; margin: 24px 0 6px; }
 .field { position: relative; display: flex; max-width: 520px; }
-input, select, textarea { font: inherit; color: var(--ink); background: #fff; border: 1px solid #8a9ba6; border-radius: 6px; padding: 10px 12px; min-height: 46px; width: 100%; }
+input, select { font: inherit; color: var(--ink); background: #fff; border: 1px solid #8a9ba6; border-radius: 6px; padding: 10px 12px; min-height: 46px; width: 100%; }
 button { font: inherit; font-weight: 600; min-height: 46px; padding: 0 20px; border: 0; border-radius: 6px; background: var(--navy); color: #fff; cursor: pointer; }
 button:hover { background: var(--blue); }
 .search input { border-radius: 6px 0 0 6px; border-color: #fff; min-height: 52px; }
@@ -75,7 +75,6 @@ label { font-weight: 600; display: block; margin-bottom: 4px; }
 .facts { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 20px 0 0; }
 dt { color: var(--muted); font-size: 14px; }
 dd { margin: 0; overflow-wrap: anywhere; }
-.stackfacts { display: grid; }
 
 .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 0 0 36px; }
 .tiles b { font-size: clamp(26px, 3vw, 36px); font-weight: 620; color: var(--navy); }
@@ -108,7 +107,9 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
 .sources li { padding: 6px 0; }
 .sources b { margin-right: 12px; }
 .sources span { color: var(--muted); font-size: 14px; margin-left: 6px; }
-form textarea, form#feedback input { margin-bottom: 16px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-block: 24px; }
+.button { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 6px; background: var(--navy); color: #fff; font-weight: 600; text-decoration: none; }
+.button:hover { background: var(--blue); color: #fff; }
 .prose h2 { margin-top: 32px; }
 
 @media (max-width: 820px) {
