@@ -1,0 +1,91 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,revenue,Revenue,,115454459,127371421,162520654
+income,item,,Cost of sales,,-38391829,-38976302,-45672599
+income,total,gross_profit,Gross profit,above,77062630,88395119,116848055
+income,item,,Selling expenses,,-40939677,-43019740,-52180079
+income,item,,Administrative expenses,,150881,-17545324,-7395229
+income,total,operating_profit,Operating profit,above,36273834,27830055,57272747
+income,item,,Finance income,,4526256,2822310,1904919
+income,item,,Finance costs,,-5774196,-7645949,-8732616
+income,item,,Other income,,20006703,18566733,17501625
+income,item,,Other expenses,,-23175717,-18088827,-17811114
+income,total,pretax,Profit before tax,above,31856880,23484322,50135561
+income,item,tax,Income tax,,-7174617,-11367510,-12134266
+income,total,net_income,Net income,above,24682263,12116812,38001295
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,24682263,12116812,38001295
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (KZT),,309,151,475
+balance,heading,,Current assets,,,,
+balance,item,cash,Cash and cash equivalents,,930464,5354725,1490068
+balance,item,,Financial assets at amortised cost,,58798792,63833545,59888694
+balance,item,,Trade and other receivables,,6760915,21342743,28395485
+balance,item,,Current income tax,,3298318,0,290762
+balance,item,,Inventories,,5874875,5871393,5308697
+balance,item,,Other current assets,,5010026,5011125,5983976
+balance,total,current_assets,Total current assets,above,80673390,101413531,101357682
+balance,heading,,Non-current assets,,,,
+balance,item,,Financial assets at amortised cost,,27720361,5908513,2884490
+balance,item,,Other financial assets,,46235,48165,41819
+balance,item,,Trade and other receivables,,3531858,2456151,3313828
+balance,item,,"Property, plant and equipment",,131871053,127223648,130224370
+balance,item,,Exploration and evaluation assets,,0,2763210,0
+balance,item,,Intangible assets,,1881895,1375069,1614188
+balance,item,,Other non-current assets,,6133783,4970959,11280692
+balance,total,noncurrent_assets,Total non-current assets,above,171185185,144745715,149359387
+balance,total,total_assets,Total assets,current_assets+noncurrent_assets,251858575,246159246,250717069
+balance,heading,,Current liabilities,,,,
+balance,item,,Financial liabilities at amortised cost,,9068707,53785823,19195329
+balance,item,,Trade and other payables,,5327530,14255081,8735574
+balance,item,,Provisions,,379029,379343,178776
+balance,item,,Current income tax payable,,0,2718604,0
+balance,item,,Employee benefits,,399241,646449,373441
+balance,item,,Other current liabilities,,6195462,9129946,28060779
+balance,total,current_liabilities,Total current liabilities,above,21369969,80915246,56543899
+balance,heading,,Non-current liabilities,,,,
+balance,item,,Financial liabilities at amortised cost,,40708170,0,41438171
+balance,item,,Provisions,,7122874,6846399,5555501
+balance,item,,Deferred tax liabilities,,15597919,16020221,16918930
+balance,total,noncurrent_liabilities,Total non-current liabilities,above,63428963,22866620,63912602
+balance,total,total_liabilities,Total liabilities,current_liabilities+noncurrent_liabilities,84798932,103781866,120456501
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,80000,80000,80000
+balance,item,,Retained earnings,,166979643,142297380,130180568
+balance,total,equity_owners,Equity attributable to owners,above,167059643,142377380,130260568
+balance,item,nci,Non-controlling interests,,0,0,0
+balance,total,total_equity,Total equity,equity_owners+nci,167059643,142377380,130260568
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,251858575,246159246,250717069
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Profit before tax,,31856880,23484322,50135561
+cashflow,item,,"Depreciation, amortisation and impairment",,15466272,15395466,15609254
+cashflow,item,,"Loss/(gain) on disposal of property, plant and equipment",,256587,1199,0
+cashflow,item,,Net finance costs,,1247940,4823639,6827697
+cashflow,item,,Unrealised exchange differences,,2941432,-395685,86000
+cashflow,item,,Other non-cash adjustments,,-8106177,8604975,1621142
+cashflow,item,,Change in inventories,,62675,-562696,-959311
+cashflow,item,,Change in trade and other receivables,,11471087,6997503,-17061805
+cashflow,item,,Change in trade and other payables,,-2065662,-2161250,21250
+cashflow,item,,Change in taxes payable,,-946054,-236082,-8752283
+cashflow,item,,Change in other current liabilities,,-2934484,-18930833,24674763
+cashflow,item,,Interest paid,,4848,0,0
+cashflow,item,,Income tax paid,,-13109682,-8615466,-19926879
+cashflow,total,op_cf,Net cash from operating activities,above,36145662,28405092,52275389
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,Interest received,,109977,0,0
+cashflow,item,,Other receipts,,6112334,11865440,0
+cashflow,item,,"Purchase of property, plant and equipment",,-1766020,-3046760,-233432
+cashflow,item,,Purchase of intangible assets,,-21178,0,-16899
+cashflow,item,,Purchase of other non-current assets,,-17116901,-6461388,-9393921
+cashflow,item,,Loans issued,,-20138664,-8495319,-28036881
+cashflow,item,,Other payments,,-199986,-332110,-235697
+cashflow,total,inv_cf,Net cash from investing activities,above,-33020438,-6470137,-37916830
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Repayment of borrowings,,-1027100,-13694000,-13729850
+cashflow,item,,Interest paid,,-5944609,-4551700,-5708679
+cashflow,total,fin_cf,Net cash from financing activities,above,-6971709,-18245700,-19438529
+cashflow,heading,,Change in cash,,,,
+cashflow,item,fx,Effect of exchange rate changes,,-577776,175402,-301570
+cashflow,item,cash_other,Change in carrying value of cash,,0,0,0
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf+fx+cash_other,-4424261,3864657,-5381540
+cashflow,item,cash_begin,Cash at start of year,,5354725,1490068,6871608
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change,930464,5354725,1490068
