@@ -1,0 +1,35 @@
+---
+import '@fontsource-variable/golos-text';
+import '../styles/style.css';
+import { link } from '../lib/companies';
+const { title, description, current } = Astro.props;
+const nav = [
+  ['index.html', 'Home'],
+  ['companies.html', 'Companies'],
+  ['about.html', 'About the data'],
+  ['contacts.html', 'Contacts'],
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? `${title} | KZ Investor Hub` : 'KZ Investor Hub'}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href={link('index.html')}>KZ Investor Hub</a>
+      <nav aria-label="Main">
+        {nav.map(([href, label]) => <a href={link(href)} aria-current={current === label ? 'page' : undefined}>{label}</a>)}
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer>
+      <p>Figures are taken from company filings and linked to their source. For information only, not investment advice.</p>
+      <p>© 2026 KZ Investor Hub · Student project · Not affiliated with KASE</p>
+    </footer>
+  </body>
+</html>

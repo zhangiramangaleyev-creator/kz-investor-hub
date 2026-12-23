@@ -1,0 +1,79 @@
+[
+  {
+    "ticker": "HSBK",
+    "name": "Halyk Bank",
+    "legalName": "Halyk Bank of Kazakhstan JSC",
+    "alsoKnownAs": ["Народный Банк Казахстана", "Халык Банк", "Halyk", "Қазақстан Халық Банкі"],
+    "sector": "Banking",
+    "bin": "940140000385",
+    "about": "Commercial bank serving retail, small business and corporate customers, with insurance and other financial subsidiaries.",
+    "website": "https://halykbank.kz/en/about/shareholders_investors/investoram",
+    "unit": 1000000,
+    "headline": { "key": "net_interest_income", "label": "Net interest income" },
+    "notes": [
+      "Banks do not report revenue the way other companies do, so net interest income before credit losses is shown as the main income line.",
+      "Halyk changed how it presents some insurance and credit loss items after 2023. Those lines are kept separate, and a dash means the line was not reported that year."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025", "publisher": "KASE", "url": "https://kase.kz/files/emitters/HSBK/8725-hsbk-fs-consolidated.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "KASE", "url": "https://kase.kz/files/emitters/HSBK/8725-hsbk-fs-consolidated.pdf" },
+      "2023": { "label": "Audited consolidated statements for 2023", "publisher": "KASE", "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2023_cons_eng_2.pdf" }
+    }
+  },
+  {
+    "ticker": "KSPI",
+    "name": "Kaspi.kz",
+    "legalName": "Kaspi.kz JSC",
+    "alsoKnownAs": ["Каспи", "Kaspi", "Kaspi Bank"],
+    "sector": "Fintech and banking",
+    "about": "Operates the Kaspi.kz app for consumers and Kaspi Pay for merchants, covering payments, marketplace and fintech. Since 2025 it also operates the Hepsiburada marketplace in Türkiye.",
+    "website": "https://ir.kaspi.kz/",
+    "unit": 1000000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "2025 includes the Hepsiburada marketplace in Türkiye, so growth from 2024 is not like for like.",
+      "Goodwill, inventory and trade liabilities were not shown separately for 2023. They are included in other assets and other liabilities for that year."
+    ],
+    "sources": {
+      "2025": { "label": "Form 20-F for 2025", "publisher": "Kaspi.kz", "url": "https://ir.kaspi.kz/media/Form_20-F_2025.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 Form 20-F", "publisher": "Kaspi.kz", "url": "https://ir.kaspi.kz/media/Form_20-F_2025.pdf" },
+      "2023": { "label": "Form 20-F for 2024 (balance sheet) and for 2025 (other statements)", "publisher": "Kaspi.kz", "url": "https://ir.kaspi.kz/media/Form_20-F_2024.pdf" }
+    }
+  },
+  {
+    "ticker": "KZAP",
+    "name": "Kazatomprom",
+    "legalName": "National Atomic Company Kazatomprom JSC",
+    "alsoKnownAs": ["Казатомпром", "Қазатомөнеркәсіп", "NAC Kazatomprom"],
+    "sector": "Uranium mining",
+    "bin": "970240000816",
+    "about": "Kazakhstan's national operator for the export and import of uranium and nuclear fuel.",
+    "website": "https://www.kazatomprom.kz/en/investors",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746067269000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=35873" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746067269000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=35873" },
+      "2023": { "label": "Consolidated statements for 2023", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746067269000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=18453" }
+    }
+  },
+  {
+    "ticker": "KMGZ",
+    "name": "KazMunayGas",
+    "legalName": "National Company KazMunayGas JSC",
+    "alsoKnownAs": ["КазМунайГаз", "ҚазМұнайГаз", "KMG", "КМГ"],
+    "sector": "Oil and gas",
+    "bin": "020240000555",
+    "about": "Kazakhstan's national oil and gas company, active in exploration, production, transport and refining.",
+    "website": "https://www.kmg.kz/en/investors/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": ["Earnings per share are filed in thousands of tenge to two decimals, so they are rounded to the nearest 10 tenge here."],
+    "sources": {
+      "2025": { "label": "Consolidated statements for 2025", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746061852000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=37645" },
+      "2024": { "label": "Comparative figures in the 2025 statements", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746061852000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=37645" },
+      "2023": { "label": "Consolidated statements for 2023", "publisher": "Financial reporting depository", "url": "https://opi.dfo.kz/ru/opi/list/278746061852000000/view?SelectedPluginId=11b5c074-0d41-45af-9943-1f7668662b7c&SelectedReportId=22475" }
+    }
+  }
+]

@@ -1,0 +1,52 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { companies, companyLink } from '../lib/companies';
+import { billions, YEARS } from '../lib/statements.mjs';
+const year = YEARS[0];
+const sectors = [...new Set(companies.map((c) => c.sector))].sort();
+---
+<Layout title="Companies" current="Companies" description="KASE-listed companies with financial statements on KZ Investor Hub.">
+  <section class="wrap">
+    <h1>Companies</h1>
+    <p>Consolidated figures for {year}, in billions of tenge.</p>
+    <div class="filters">
+      <div><label for="f-text">Name or ticker</label><input id="f-text" type="text" autocomplete="off" /></div>
+      <div><label for="f-sector">Sector</label>
+        <select id="f-sector"><option value="">All sectors</option>{sectors.map((s) => <option>{s}</option>)}</select></div>
+    </div>
+    <div class="scroll">
+      <table class="list" id="company-table">
+        <thead><tr>
+          <th scope="col">Company</th><th scope="col">Sector</th><th scope="col" class="n">Revenue</th>
+          <th scope="col" class="n">Net income</th><th scope="col" class="n">Total assets</th>
+        </tr></thead>
+        <tbody>
+          {companies.map((c) => (
+            <tr data-sector={c.sector} data-search={[c.ticker, c.name, c.legalName, ...c.alsoKnownAs].join('|').toLowerCase()}>
+              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}</span></th>
+              <td>{c.sector}</td>
+              <td class="n">{billions(c.get(c.headline.key, year), c.unit)}{c.headline.key !== 'revenue' && <small>{c.headline.label.toLowerCase()}</small>}</td>
+              <td class="n">{billions(c.get('net_income', year), c.unit)}</td>
+              <td class="n">{billions(c.get('total_assets', year), c.unit)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p id="f-status" role="status"></p>
+  </section>
+</Layout>
+<script>
+  const text = document.querySelector<HTMLInputElement>('#f-text')!;
+  const sector = document.querySelector<HTMLSelectElement>('#f-sector')!;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('#company-table tbody tr')];
+  const status = document.querySelector('#f-status')!;
+  function filter() {
+    const q = text.value.trim().toLowerCase();
+    rows.forEach((r) => (r.hidden = !(r.dataset.search!.includes(q) && (!sector.value || r.dataset.sector === sector.value))));
+    status.textContent = rows.every((r) => r.hidden) ? 'No companies match. Clear the filters to see all of them.' : '';
+  }
+  text.addEventListener('input', filter);
+  sector.addEventListener('change', filter);
+  filter();
+</script>

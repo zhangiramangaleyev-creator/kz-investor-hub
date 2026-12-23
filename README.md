@@ -1,2 +1,33 @@
-# kz-investor-hub
-Student project: a website collecting financial reports of companies listed on KASE.
+# KZ Investor Hub
+
+Student project: financial statements of companies listed on the Kazakhstan Stock Exchange (KASE), with a link to every source filing.
+
+## Run it
+
+Needs [Node.js](https://nodejs.org) 22 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run check` checks the figures. `npm run build` checks them, then writes the finished site to `dist/`.
+
+## Add a company
+
+1. Add an entry to `src/data/companies.json`.
+2. Add its figures as `src/data/statements/TICKER.csv`. You can edit these files in Excel or Google Sheets (save as CSV, UTF-8).
+3. Run `npm run check`. The page, search and table update by themselves.
+
+### Columns in a statement file
+
+| Column | Meaning |
+|---|---|
+| `statement` | `income`, `balance` or `cashflow` |
+| `type` | `heading`, `item`, `total` or `per_share` |
+| `key` | Fixed name for lines the site uses, such as `revenue`, `net_income`, `total_assets`. Copy these from an existing file |
+| `label` | What visitors see |
+| `sum_of` | For totals: `above` (all items since the last heading) or keys to add, such as `total_liabilities+total_equity` |
+| `2025`, `2024`, `2023` | Figures in the filing's own unit. Costs and payments are negative. Leave blank if not reported |
+
+`unit` in `companies.json` says what the figures are in: `1000` for thousands of tenge, `1000000` for millions.
