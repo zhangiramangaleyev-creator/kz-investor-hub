@@ -25,7 +25,7 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort();
             <tr data-sector={c.sector} data-search={[c.ticker, c.name, c.legalName, ...c.alsoKnownAs].join('|').toLowerCase()}>
               <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}</span></th>
               <td>{c.sector}</td>
-              <td class="n">{billions(c.get(c.headline.key, year), c.unit)}{c.headline.key !== 'revenue' && <small>{c.headline.label.toLowerCase()}</small>}</td>
+              <td class="n">{billions(c.get(c.headline.key, year), c.unit)}</td>
               <td class="n">{billions(c.get('net_income', year), c.unit)}</td>
               <td class="n">{billions(c.get('total_assets', year), c.unit)}</td>
             </tr>
