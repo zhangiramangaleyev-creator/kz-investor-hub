@@ -1,0 +1,85 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,revenue,Revenue,,73193744,24099061,17091977
+income,item,,Cost of sales,,-56989383,-12257777,-10632761
+income,total,gross_profit,Gross profit,above,16204361,11841284,6459216
+income,item,,Administrative expenses,,-1160036,-891130,-786079
+income,item,,Selling expenses,,-2126940,-492396,-445590
+income,item,,"Foreign exchange gain/(loss), net",,13122,-121231,21855
+income,item,,Other income,,1437935,679181,263926
+income,item,,Other expenses,,-470660,-408395,-41982
+income,item,,Expected credit losses,,-732151,2235,145629
+income,item,,Decrease in property value on revaluation,,0,-823471,0
+income,item,,Impairment of construction in progress,,0,-21529,-42156
+income,total,operating_profit,Operating profit,above,13165631,9764548,5574819
+income,item,,Finance income,,916773,147666,112194
+income,item,,Finance costs,,-1047377,-1382268,-2454780
+income,total,pretax,Profit before tax,above,13035027,8529946,3232233
+income,item,tax,Income tax,,-2607118,-2094852,-671412
+income,total,net_income,Net income,above,10427909,6435094,2560821
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,10427909,6435094,2560821
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (KZT),,4951.50,3055.59,1215.96
+balance,heading,,Current assets,,,,
+balance,item,cash,Cash and cash equivalents,,6872356,1178077,764764
+balance,item,,Trade receivables and other current assets,,7097917,2661650,1442171
+balance,item,,Prepaid income tax,,0,0,36148
+balance,item,,Inventories,,838576,391984,319226
+balance,total,current_assets,Total current assets,above,14808849,4231711,2562309
+balance,heading,,Non-current assets,,,,
+balance,item,,"Property, plant and equipment",,59630031,57029078,56163964
+balance,item,,Intangible assets,,437509,417691,492883
+balance,item,,Other non-current assets,,0,0,51224
+balance,total,noncurrent_assets,Total non-current assets,above,60067540,57446769,56708071
+balance,total,total_assets,Total assets,current_assets+noncurrent_assets,74876389,61678480,59270380
+balance,heading,,Current liabilities,,,,
+balance,item,,Borrowings,,2645137,7747562,12506678
+balance,item,,Trade and other payables,,6754358,1155715,1959918
+balance,item,,Advances from customers,,1142931,1009241,967990
+balance,item,,"Provision for purchase of property, plant and equipment",,0,0,53181
+balance,item,,Other taxes payable,,466553,464917,266203
+balance,item,,Income tax payable,,40484,68297,0
+balance,item,,Deferred income on loans from customers,,67128,67128,67128
+balance,total,current_liabilities,Total current liabilities,above,11116591,10512860,15821098
+balance,heading,,Non-current liabilities,,,,
+balance,item,,Borrowings,,2806278,71946,83788
+balance,item,,Deferred income on fair value of loan,,155753,170833,190733
+balance,item,,Deferred income on loans from customers,,795222,862350,929479
+balance,item,,Preferred shares,,44000,44000,44000
+balance,item,,Deferred tax liabilities,,6630575,6395898,5816400
+balance,item,,Employee benefits,,32528,28871,47802
+balance,total,noncurrent_liabilities,Total non-current liabilities,above,10464356,7573898,7112202
+balance,total,total_liabilities,Total liabilities,current_liabilities+noncurrent_liabilities,21580947,18086758,22933300
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,1712762,1712762,1712762
+balance,item,,Treasury shares,,-38924,-38924,-38924
+balance,item,,Revaluation reserve,,9445363,10519425,10684103
+balance,item,,Retained earnings,,42176241,31398459,23979139
+balance,total,total_equity,Total equity,above,53295442,43591722,36337080
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,74876389,61678480,59270380
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Received from customers,,81305305,25991629,19486380
+cashflow,item,,Other receipts,,770477,419593,166863
+cashflow,item,,Paid to suppliers and employees,,-60092667,-10676069,-8104054
+cashflow,item,,Short-term rent paid,,-487705,-403911,-351966
+cashflow,item,,Other payments,,-456232,-200396,-162486
+cashflow,item,,Income tax paid,,-2265000,-1596961,-226832
+cashflow,item,,Other taxes paid,,-3854675,-2882939,-2252772
+cashflow,total,op_cf,Net cash from operating activities,above,14919503,10650946,8555133
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,"Purchase of property, plant and equipment",,-5811630,-4058453,-3014529
+cashflow,item,,Change in restricted cash,,789,0,4359
+cashflow,item,,Interest received,,688306,101165,73276
+cashflow,total,inv_cf,Net cash from investing activities,above,-5122535,-3957288,-2936894
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Repayment of borrowings,,-2420867,-4749218,-2700012
+cashflow,item,,Interest paid,,-923221,-1525827,-2552635
+cashflow,item,,Dividends paid on ordinary shares,,-724189,0,0
+cashflow,item,,Dividends paid on preferred shares,,-34855,-5721,-5794
+cashflow,total,fin_cf,Net cash from financing activities,above,-4103132,-6280766,-5258441
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash before other effects,op_cf+inv_cf+fin_cf,5693836,412892,359798
+cashflow,item,fx,Effect of exchange rate changes,,172,83,3127
+cashflow,item,cash_other,Change in expected credit losses on cash,,271,338,-12
+cashflow,item,cash_begin,Cash at start of year,,1178077,764764,401851
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change+fx+cash_other,6872356,1178077,764764
