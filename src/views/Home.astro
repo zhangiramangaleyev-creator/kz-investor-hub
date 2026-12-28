@@ -1,0 +1,54 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Search from '../components/Search.astro';
+import { file, site } from '../lib/companies';
+import { formats, YEARS } from '../lib/statements.mjs';
+const { lang } = Astro.props;
+const { companies, companyLink, link, t } = site(lang);
+const { listAmount, yearName } = formats(lang);
+const year = YEARS[0];
+---
+<Layout lang={lang} path="index.html" current="Home" description={t('Free financial statements of companies listed on the Kazakhstan Stock Exchange, with a link to every source filing.', 'Бесплатная финансовая отчётность компаний, акции которых торгуются на Казахстанской фондовой бирже, со ссылками на источники.')}>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>{t('Financial statements of KASE-listed companies', 'Финансовая отчётность компаний на KASE')}</h1>
+      <p>{t('Look up a company to see its income statement, balance sheet and cash flow, in English, with a link to the original filing.', 'Найдите компанию, чтобы увидеть её прибыли и убытки, баланс и движение денежных средств со ссылкой на исходный отчёт.')}</p>
+      <Search lang={lang} />
+    </div>
+    <img src={file('images/banner.jpeg')} alt={t('Entrance of the Kazakhstan Stock Exchange building', 'Вход в здание Казахстанской фондовой биржи')} width="954" height="522" />
+  </section>
+
+  <section class="wrap">
+    <h2>{t('Companies covered so far', 'Компании на сайте')}</h2>
+    <div class="scroll">
+      <table class="list">
+        <thead><tr><th scope="col">{t('Company', 'Компания')}</th><th scope="col">{t('Sector', 'Отрасль')}</th><th scope="col" class="n">{t(`Net income ${year}, KZT bn`, `Чистая прибыль за ${year} год, млрд тенге`)}</th></tr></thead>
+        <tbody>
+          {companies.map((c) => (
+            <tr>
+              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{c.yearEnd && t(`, year to ${yearName(c, year)}`, `, год по ${yearName(c, year)}`)}{c.years[0] !== year && t(`, ${c.years[0]} figures`, `, данные за ${c.years[0]}`)}</span></th>
+              <td>{c.sector}</td>
+              <td class="n">{listAmount(c, c.get('net_income', c.years[0]))}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p>{t(`This first version covers ${companies.length} companies. Those that report in US dollars are shown in millions of dollars (US$m), and those without a 2025 report show their latest year.`, `Компаний на сайте: ${companies.length}. Для отчитывающихся в долларах США суммы указаны в миллионах долларов (млн $), а если отчёта за 2025 год нет, показан последний доступный год.`)} <a href={link('about.html')}>{t('See where the figures come from', 'Откуда взяты данные')}</a>.</p>
+  </section>
+
+  <section class="wrap two">
+    <div>
+      <h2>{t('Why this site exists', 'Зачем этот сайт')}</h2>
+      <p>{t('Listed companies in Kazakhstan publish their reports, but across many websites, often as long PDFs and often only in Russian. This site puts the main figures in one place.', 'Казахстанские компании публикуют отчётность, но на разных сайтах и часто в виде длинных PDF-файлов. Здесь основные показатели собраны в одном месте.')}</p>
+    </div>
+    <div>
+      <h2>{t('Who it is for', 'Для кого')}</h2>
+      <ul>
+        <li>{t('Retail investors buying Kazakh shares for the first time', 'Частные инвесторы, которые впервые покупают казахстанские акции')}</li>
+        <li>{t('Finance and economics students who need real company data', 'Студенты финансовых и экономических специальностей, которым нужны данные реальных компаний')}</li>
+        <li>{t('Foreign investors looking at opportunities in Kazakhstan', 'Иностранные инвесторы, которых интересует Казахстан')}</li>
+      </ul>
+    </div>
+  </section>
+</Layout>

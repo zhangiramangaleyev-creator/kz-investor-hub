@@ -1,13 +1,15 @@
 ---
-import { companies, companyLink } from '../lib/companies';
+import { site } from '../lib/companies';
+const { lang = 'en' } = Astro.props;
+const { companies, companyLink, t } = site(lang);
 ---
 <form class="search" role="search" id="company-search">
-  <label for="q">Company name or ticker</label>
+  <label for="q">{t('Company name or ticker', 'Название или тикер компании')}</label>
   <div class="field">
-    <input id="q" name="q" type="text" autocomplete="off" spellcheck="false" placeholder="Try Halyk or KZAP"
+    <input id="q" name="q" type="text" autocomplete="off" spellcheck="false" placeholder={t('Try Halyk or KZAP', 'Например, Халык или KZAP')}
       role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" />
-    <button type="submit">Search</button>
-    <ul id="results" role="listbox" aria-label="Matching companies" hidden>
+    <button type="submit">{t('Search', 'Найти')}</button>
+    <ul id="results" role="listbox" aria-label={t('Matching companies', 'Найденные компании')} hidden>
       {companies.map((c) => (
         <li role="option" id={`opt-${c.ticker}`} aria-selected="false" data-href={companyLink(c.ticker)}
           data-search={[c.ticker, c.name, c.legalName, c.bin ?? '', ...c.alsoKnownAs].join('|').toLowerCase()}>
@@ -43,7 +45,7 @@ import { companies, companyLink } from '../lib/companies';
     options.forEach((o) => (o.hidden = !o.dataset.search!.includes(q)));
     const n = shown().length;
     open(q !== '' && n > 0);
-    status.textContent = q && !n ? `No figures for “${input.value.trim()}” yet. This first version covers ${options.length} companies.` : '';
+    status.textContent = q && !n ? document.documentElement.lang === 'ru' ? `По запросу «${input.value.trim()}» ничего нет. На сайте ${options.length} компаний.` : `No figures for “${input.value.trim()}” yet. This first version covers ${options.length} companies.` : '';
     mark(q && n ? 0 : -1);
   }
   input.addEventListener('input', update);

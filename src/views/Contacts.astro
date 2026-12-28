@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { site } from '../lib/companies';
+const { lang } = Astro.props;
+const { companies, t } = site(lang);
+
+const issues = 'https://github.com/zhangiramangaleyev-creator/kz-investor-hub/issues';
+const newIssue = (title: string, body: string) => `${issues}/new?${new URLSearchParams({ title, body })}`;
+const mistake = t(
+  newIssue('Mistake: ', 'Company:\nYear:\nStatement and line:\nFigure on the site:\nFigure in the filing (with page number if you have it):\n'),
+  newIssue('Ошибка: ', 'Компания:\nГод:\nОтчёт и строка:\nЦифра на сайте:\nЦифра в отчёте (и номер страницы, если есть):\n'),
+);
+const request = t(newIssue('Add company: ', 'Company name:\nKASE ticker:\n'), newIssue('Добавить компанию: ', 'Название компании:\nТикер на KASE:\n'));
+---
+<Layout lang={lang} path="contacts.html" title={t('Contacts', 'Контакты')} current="Contacts" description={t('Report a mistake in the figures on KZ Investor Hub or ask for a company to be added.', 'Сообщите об ошибке в данных на KZ Investor Hub или попросите добавить компанию.')}>
+  <section class="wrap prose">
+    <h1>{t('Contacts', 'Контакты')}</h1>
+    <p>{t('Found a figure that does not match the filing? Please report it with the company, year and line, so it can be checked against the source.', 'Нашли цифру, которая не совпадает с отчётом? Напишите, пожалуйста, компанию, год и строку, чтобы её можно было сверить с источником.')}</p>
+    <p class="actions">
+      <a class="button" href={mistake}>{t('Report a mistake', 'Сообщить об ошибке')}</a>
+      <a href={request}>{t('Ask for a company to be added', 'Попросить добавить компанию')}</a>
+    </p>
+    <p>{t('Both open a form on GitHub, where this project is kept. You need a free GitHub account, and what you write there is public, so leave out personal details.', 'Обе ссылки открывают форму на GitHub, где хранится проект. Нужен бесплатный аккаунт GitHub. Всё написанное там видно всем, поэтому не указывайте личные данные.')}</p>
+    <p><a href={issues}>{t('See what has already been reported', 'Посмотреть, о чём уже сообщили')}</a>. {t('The site currently covers', 'Сейчас на сайте есть')} {companies.map((c) => c.name).join(', ')}.</p>
+  </section>
+</Layout>

@@ -1,0 +1,6 @@
+---
+import Company from '../../../views/Company.astro';
+import { companies } from '../../../lib/companies';
+export const getStaticPaths = () => companies.map((c) => ({ params: { ticker: c.ticker.toLowerCase() }, props: { ticker: c.ticker } }));
+---
+<Company lang="ru" ticker={Astro.props.ticker} />

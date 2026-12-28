@@ -1,0 +1,75 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { site } from '../lib/companies';
+const { lang } = Astro.props;
+const { link, t } = site(lang);
+---
+<Layout lang={lang} path="about.html" title={t('About the data', 'О данных')} current="About the data" description={t('Where the figures on KZ Investor Hub come from and how they are checked.', 'Откуда взяты данные на KZ Investor Hub и как они проверяются.')}>
+  {lang === 'en' ? (
+  <section class="wrap prose">
+    <h1>About the data</h1>
+    <p>Every figure comes from a published company filing, and each company page links to the filing used for each year.</p>
+
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://opi.dfo.kz/">Financial reporting depository</a>, the state archive where public-interest companies file their statements.</li>
+      <li><a href="https://kase.kz/en/listing/issuers">Kazakhstan Stock Exchange (KASE)</a>, for listings, tickers and filings published there.</li>
+      <li>The companies' own investor pages, where a filing is not available in the depository.</li>
+    </ul>
+    <p>Source documents stay on the publisher's website. This site links to them and does not host copies.</p>
+
+    <h2>How to read the figures</h2>
+    <ul>
+      <li>Statements are consolidated where the company files them that way: they cover the parent company and its subsidiaries. Pages marked “company only” cover a single company.</li>
+      <li>Amounts are in Kazakhstani tenge (KZT). Statements show millions, summaries show billions. Very small companies use thousands and millions instead.</li>
+      <li>Companies that report in US dollars are shown in dollars, not converted to tenge. Their summaries show millions.</li>
+      <li>Years end on 31 December unless the company page says otherwise. Freedom Holding's year ends on 31 March, so its year to March 2026 is listed with 2025.</li>
+      <li>Brackets mean a negative amount, such as a cost or cash paid out. A dash means the line was not reported that year.</li>
+      <li>The Excel file on each company page has the same figures in the units the company reported. An empty cell means the line was not reported.</li>
+      <li>A few companies have fewer than three years of reports. Their pages show the years available and say why the others are missing.</li>
+      <li>When a later filing restates a year, the restated figure is used if that later filing is the source shown.</li>
+      <li>Depository line names are translated from Russian, and lines that are zero in all years are left out.</li>
+      <li>For companies filing on the depository's standard form, total liabilities is calculated by adding current and non-current liabilities.</li>
+    </ul>
+
+    <h2>How they are checked</h2>
+    <p>An automatic check runs before each update. It confirms that subtotals add up, that assets equal liabilities plus equity, and that cash in the balance sheet matches the cash flow statement. It cannot catch every error, so use the original filing for any important decision.</p>
+
+    <h2>Not investment advice</h2>
+    <p>This is a student project for information and learning. It is not affiliated with KASE or the companies shown, and nothing here is a recommendation to buy or sell. If you spot a mistake, <a href={link('contacts.html')}>please report it</a>.</p>
+  </section>
+  ) : (
+  <section class="wrap prose">
+    <h1>О данных</h1>
+    <p>Каждая цифра взята из опубликованной отчётности, и на странице компании есть ссылка на отчёт за каждый год.</p>
+
+    <h2>Источники</h2>
+    <ul>
+      <li><a href="https://opi.dfo.kz/">Депозитарий финансовой отчётности</a> – государственный архив, куда сдают отчётность организации публичного интереса.</li>
+      <li><a href="https://kase.kz/ru/listing/issuers">Казахстанская фондовая биржа (KASE)</a> – листинг, тикеры и опубликованная там отчётность.</li>
+      <li>Сайты самих компаний, если отчёта нет в депозитарии.</li>
+    </ul>
+    <p>Исходные документы остаются на сайте издателя. Здесь есть только ссылки на них, копии не хранятся.</p>
+
+    <h2>Как читать показатели</h2>
+    <ul>
+      <li>Отчётность консолидированная, если компания публикует её в таком виде: она охватывает материнскую компанию и её дочерние организации. Пометка «отдельная отчётность» означает, что данные относятся к одной компании.</li>
+      <li>Суммы указаны в казахстанских тенге: в отчётах – в миллионах, в сводных показателях – в миллиардах. Для очень маленьких компаний используются тысячи и миллионы.</li>
+      <li>Показатели компаний, которые отчитываются в долларах США, даны в долларах, без пересчёта в тенге. Их сводные показатели – в миллионах.</li>
+      <li>Год заканчивается 31 декабря, если на странице компании не указано иное. У Freedom Holding год заканчивается 31 марта, поэтому её год по март 2026 года стоит рядом с 2025 годом.</li>
+      <li>Скобки означают отрицательную сумму, например расход или выплату. Прочерк означает, что в этом году строка не раскрывалась.</li>
+      <li>В файле Excel на странице компании – те же данные в тех единицах, в которых отчиталась компания. Пустая ячейка означает, что строка не раскрывалась.</li>
+      <li>У нескольких компаний есть отчёты меньше чем за три года. На их страницах показаны доступные годы и объяснено, почему нет остальных.</li>
+      <li>Если более поздний отчёт пересчитывает данные за год и именно он указан как источник, показаны пересчитанные данные.</li>
+      <li>Названия строк приведены к единому виду, поэтому могут немного отличаться от формулировок в отчёте. Строки, равные нулю во все годы, опущены.</li>
+      <li>Для компаний, которые сдают стандартную форму депозитария, общая сумма обязательств рассчитана как сумма краткосрочных и долгосрочных.</li>
+    </ul>
+
+    <h2>Как данные проверяются</h2>
+    <p>Перед каждым обновлением запускается автоматическая проверка. Она подтверждает, что промежуточные итоги сходятся, активы равны сумме обязательств и капитала, а денежные средства в балансе совпадают с отчётом о движении денежных средств. Все ошибки так найти нельзя, поэтому для важных решений используйте исходный отчёт.</p>
+
+    <h2>Не инвестиционная рекомендация</h2>
+    <p>Это студенческий проект для информации и обучения. Он не связан с KASE или представленными компаниями, и ничто здесь не является рекомендацией покупать или продавать. Если вы заметили ошибку, <a href={link('contacts.html')}>сообщите о ней</a>.</p>
+  </section>
+  )}
+</Layout>
