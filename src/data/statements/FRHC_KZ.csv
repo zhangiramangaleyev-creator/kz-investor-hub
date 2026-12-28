@@ -1,0 +1,117 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,heading,,Revenue,,,,
+income,item,,Interest income,,882478,864453,828224
+income,item,,Fee and commission income,,489765,505026,440333
+income,item,,Net insurance revenue,,402396,571224,245122
+income,item,,Net gain/(loss) on trading securities,,158824,-57810,133854
+income,item,,Net gain on foreign exchange operations,,67680,51684,72245
+income,item,,Net gain/(loss) on derivatives,,66772,12404,-103794
+income,item,,Sales of goods and services,,97446,40102,21576
+income,item,,Other income,,25930,17072,9696
+income,total,revenue,"Total revenue, net",above,2191291,2004155,1647256
+income,heading,,Expenses,,,,
+income,item,,Interest expense,,-489036,-535895,-501111
+income,item,,Payroll and bonuses,,-426471,-287347,-180283
+income,item,,"Insurance claims and policyholder benefits, net of reinsurance",,-259309,-260488,-117273
+income,item,,General and administrative expense,,-222339,-162474,-120888
+income,item,,Fee and commission expense,,-218565,-346502,-154716
+income,item,,Advertising and sponsorship expense,,-103304,-124627,-38327
+income,item,,Cost of sales,,-79632,-31278,-17538
+income,item,,Stock compensation expense,,-68047,-59592,-22719
+income,item,,Allowance for expected credit losses,,-52365,-62445,-21225
+income,item,,Professional services,,-46258,-28924,-34238
+income,total,expenses,Total expense,above,-1965326,-1899572,-1208318
+income,total,pretax,Profit before tax,revenue+expenses,225965,104583,438938
+income,item,tax,Income tax,,-72637,-28425,-60419
+income,total,net_income,Net income,pretax+tax,153328,76158,378519
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,153328,76287,379107
+income,item,ni_nci,Non-controlling interests,,0,-129,-588
+income,per_share,eps,Basic earnings per share (US$),,2.56,1.28,6.43
+balance,heading,,Assets,,,,
+balance,item,,Cash and cash equivalents,,966115,837302,545084
+balance,item,,Restricted cash,,1246312,807468,462637
+balance,total,cash,"Total cash, including restricted cash",above,2212427,1644770,1007721
+balance,item,,"Margin lending, brokerage and other receivables",,4690782,3319145,1660275
+balance,item,,Investment securities,,3342561,2814733,3905241
+balance,item,,Loans issued,,2077606,1595435,1381715
+balance,item,,Fixed assets,,358396,191103,83002
+balance,item,,Intangible assets,,73319,54186,47668
+balance,item,,Goodwill,,51099,49093,52648
+balance,item,,Right-of-use asset,,47579,39828,36324
+balance,item,,Insurance contract assets,,36849,37183,24922
+balance,item,,Other assets,,264621,169641,102414
+balance,total,total_assets,Total assets,above,13155239,9915117,8301930
+balance,heading,,Liabilities,,,,
+balance,item,,Customer liabilities,,7103984,4304999,2273830
+balance,item,,Debt securities issued,,1261120,469551,267251
+balance,item,,Securities repurchase agreement obligations,,1024923,1418443,2756596
+balance,item,,Margin lending and trade payables,,689641,1322241,867880
+balance,item,,Insurance contract liabilities,,653907,472433,297180
+balance,item,,Liability arising from continuing involvement,,554594,503705,521885
+balance,item,,Lease liability,,48843,40525,35794
+balance,item,,Current income tax liability,,43701,28919,32996
+balance,item,,Other liabilities,,285247,129737,81560
+balance,total,total_liabilities,Total liabilities,above,11665960,8690553,7134972
+balance,heading,,Equity,,,,
+balance,item,,Common stock,,61,61,60
+balance,item,,Additional paid-in capital,,314657,246610,183788
+balance,item,,Retained earnings,,1231500,1078172,998740
+balance,item,,Accumulated other comprehensive loss,,-56939,-100396,-18938
+balance,item,,Non-controlling interests,,0,117,3308
+balance,total,total_equity,Total equity,above,1489279,1224564,1166958
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,13155239,9915117,8301930
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Net income,,153328,76158,378519
+cashflow,item,,Depreciation and amortisation,,34560,17158,14603
+cashflow,item,,Amortisation of deferred acquisition costs,,127641,209689,49635
+cashflow,item,,Non-cash lease expense,,18104,14468,9980
+cashflow,item,,Change in deferred taxes,,-12297,-19705,800
+cashflow,item,,Stock compensation expense,,68047,59592,22719
+cashflow,item,,Unrealised loss/(gain) on trading securities,,5139,123665,-95729
+cashflow,item,,Unrealised (gain)/loss on derivatives,,-13894,-7415,3009
+cashflow,item,,Net realised (gain)/loss on available-for-sale securities,,-4937,681,-3209
+cashflow,item,,Gain from sale of subsidiaries,,-1636,-4201,0
+cashflow,item,,Net change in accrued interest,,35172,97286,-69289
+cashflow,item,,Change in insurance reserves,,147373,228568,95595
+cashflow,item,,Change in unused vacation reserve,,9635,2577,5860
+cashflow,item,,Allowance for expected credit losses,,52365,62445,21225
+cashflow,item,,Other non-cash items,,1056,-1139,-1040
+cashflow,item,,Trading securities,,24614,827157,-1048205
+cashflow,item,,"Margin lending, brokerage and other receivables",,-1203073,-1743595,-1272652
+cashflow,item,,Insurance contract assets,,-13899,-15319,-5930
+cashflow,item,,Other assets,,-175350,-268976,-74872
+cashflow,item,,Brokerage customer liabilities,,1597220,1516767,112258
+cashflow,item,,Current income tax liability,,14611,-4090,28432
+cashflow,item,,Margin lending and trade payables,,-730025,474087,734605
+cashflow,item,,Lease liabilities,,-17730,-13699,-10433
+cashflow,item,,Liabilities from insurance activity,,-988,4911,6927
+cashflow,item,,Other liabilities,,70185,43988,32830
+cashflow,total,op_cf,Net cash from operating activities,above,185221,1681058,-1064362
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,Purchase of fixed assets,,-198766,-80902,-36735
+cashflow,item,,Purchase of intangible assets,,-23375,-14426,-7016
+cashflow,item,,Net change in loans issued to customers,,-412193,-435759,-569151
+cashflow,item,,Purchase of available-for-sale securities,,-452062,-457698,-229912
+cashflow,item,,Proceeds from sale of available-for-sale securities,,382493,174428,260336
+cashflow,item,,Purchase of held-to-maturity securities,,-324311,-67550,0
+cashflow,item,,"Acquisitions, net of cash acquired",,-5519,-18691,-32049
+cashflow,item,,"Prepayments on acquisitions, net of refunds",,-17719,-3802,-21708
+cashflow,item,,Capital contribution to associate,,-100,-2530,0
+cashflow,item,,"Sale and deconsolidation of subsidiaries, net of cash disposed",,2397,1458,-1987
+cashflow,total,inv_cf,Net cash from investing activities,above,-1049155,-905472,-638222
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Net (repayment)/proceeds from securities repurchase agreements,,-431540,-1061430,1191219
+cashflow,item,,Proceeds from issuance of debt securities,,783515,201663,206344
+cashflow,item,,Settlement and repurchase of mortgage loans under the State Program,,-60031,-54717,-41768
+cashflow,item,,Funds received under state program for mortgage loans,,64712,81359,101926
+cashflow,item,,Net change in bank customer deposits,,770449,829072,217561
+cashflow,item,,Purchase of non-controlling interest in Arbuz,,0,0,-3228
+cashflow,item,,Net proceeds from loans received,,64524,2475,2518
+cashflow,total,fin_cf,Net cash from financing activities,above,1191629,-1578,1674572
+cashflow,heading,,Change in cash,,,,
+cashflow,item,fx,Effect of exchange rate changes,,241143,-137038,12194
+cashflow,item,ecl_cash,Effect of credit loss allowance on cash,,-1181,79,-3406
+cashflow,total,net_change,"Net change in cash, including restricted cash",op_cf+inv_cf+fin_cf+fx+ecl_cash,567657,637049,-19224
+cashflow,item,cash_begin,Cash at start of year,,1644770,1007721,1026945
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change,2212427,1644770,1007721

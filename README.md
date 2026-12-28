@@ -31,3 +31,5 @@ npm run dev
 | `2025`, `2024`, `2023` | Figures in the filing's own unit. Costs and payments are negative. Leave blank if not reported |
 
 `unit` in `companies.json` says what the figures are in: `1000` for thousands of tenge, `1000000` for millions.
+
+Companies that report in US dollars have `"currency": "USD"`. A company whose year ends on 31 March has `"yearEnd": "31 March"`: its year to March 2026 goes in the `2025` column.

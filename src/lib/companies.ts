@@ -3,7 +3,8 @@ import { parseStatements } from './statements.mjs';
 
 const files = import.meta.glob('../data/statements/*.csv', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
-export const companies = list
+type Company = (typeof list)[number] & { currency?: string; yearEnd?: string };
+export const companies = (list as Company[])
   .map((c) => {
     const rows = parseStatements(files[`../data/statements/${c.ticker}.csv`]);
     const get = (key: string, year: number): number => rows.find((r: any) => r.key === key)?.values[year];
