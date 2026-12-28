@@ -30,7 +30,7 @@ export const isTiny = (totalAssets, unit) => Math.abs(totalAssets * unit) < 1e9;
 // How figures are written in each language.
 const WORDS = {
   en: {
-    locale: 'en-US', up: 'Up', down: 'Down', march: 'Mar',
+    locale: 'en-US', change: (up, pct) => `${up ? 'Up' : 'Down'} ${pct}%`, march: (y) => `Mar ${y}`,
     units: { bn: 'KZT bn', million: 'KZT million', usd: 'US$ million' },
     amount: { bn: (v) => `KZT ${v} bn`, million: (v) => `KZT ${v} million`, usd: (v) => `US$${v} million` },
     table: { bn: 'KZT millions', million: 'KZT thousands', usd1000: 'US$ thousands', usd: 'US$ millions' },
@@ -38,10 +38,18 @@ const WORDS = {
     list: (v) => `US$\u200b${v}m`,
   },
   ru: {
-    locale: 'ru-RU', up: 'Рост на', down: 'Снижение на', march: 'март',
+    locale: 'ru-RU', change: (up, pct) => `${up ? 'Рост' : 'Снижение'} на ${pct}%`, march: (y) => `март ${y}`,
     units: { bn: 'млрд тенге', million: 'млн тенге', usd: 'млн долл. США' },
     amount: { bn: (v) => `${v} млрд тенге`, million: (v) => `${v} млн тенге`, usd: (v) => `${v} млн долл.` },
     table: { bn: 'млн тенге', million: 'тыс. тенге', usd1000: 'тыс. долларов США', usd: 'млн долларов США' },
+    list: (v) => `${v} млн $`,
+  },
+  kk: {
+    // Numbers are written as in Russian. Some browsers have no Kazakh number format of their own.
+    locale: 'ru-RU', change: (up, pct) => `${pct}%-\u2060ға ${up ? 'өсті' : 'төмендеді'}`, march: (y) => `${y} ж. наурыз`,
+    units: { bn: 'млрд теңге', million: 'млн теңге', usd: 'млн АҚШ доллары' },
+    amount: { bn: (v) => `${v} млрд теңге`, million: (v) => `${v} млн теңге`, usd: (v) => `${v} млн доллар` },
+    table: { bn: 'млн теңге', million: 'мың теңге', usd1000: 'мың АҚШ доллары', usd: 'млн АҚШ доллары' },
     list: (v) => `${v} млн $`,
   },
 };
@@ -80,14 +88,14 @@ export function formats(lang = 'en') {
     return value < 0 ? `(${text})` : text;
   }
   // Column heading for a year. A financial year ending 31 March 2026 sits in the 2025 column, because most of it falls in 2025.
-  const yearName = (c, y) => (c.yearEnd ? `${w.march} ${y + 1}` : String(y));
+  const yearName = (c, y) => (c.yearEnd ? w.march(y + 1) : String(y));
   const perShare = (v) => (v == null ? '–' : fmt(v, Number.isInteger(v) ? 0 : 2));
   const percent = (v) => (v == null ? '–' : v < 0 ? `(${fmt(-v, 1)}%)` : `${fmt(v, 1)}%`);
 
   function change(now, before) {
     if (now == null || before == null || before <= 0 || now < 0) return null;
     const pct = (now / before - 1) * 100;
-    return { up: pct >= 0, text: `${pct >= 0 ? w.up : w.down} ${fmt(Math.abs(pct), 1)}%` };
+    return { up: pct >= 0, text: w.change(pct >= 0, fmt(Math.abs(pct), 1)) };
   }
   return { units: w.units, money, billions, millions, scale, listAmount, yearName, perShare, percent, change };
 }
