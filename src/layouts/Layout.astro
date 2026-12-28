@@ -6,6 +6,7 @@ const { title, description, current } = Astro.props;
 const nav = [
   ['index.html', 'Home'],
   ['companies.html', 'Companies'],
+  ['compare.html', 'Compare'],
   ['about.html', 'About the data'],
   ['contacts.html', 'Contacts'],
 ];
@@ -23,7 +24,7 @@ const nav = [
     <header class="top">
       <a class="brand" href={link('index.html')}>KZ Investor Hub</a>
       <nav aria-label="Main">
-        {nav.map(([href, label]) => <a href={link(href)} aria-current={current === label ? 'page' : undefined}>{label}</a>)}
+        {nav.map(([href, label]) => <a href={link(href)} aria-current={current === label ? 'page' : undefined}>{label === 'About the data' ? <>About<span class="wide">&nbsp;the data</span></> : label}</a>)}
       </nav>
     </header>
     <main id="main"><slot /></main>
