@@ -1,0 +1,78 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,revenue,Insurance revenue,,32604128,22271726,15134202
+income,item,,Insurance service expenses,,-21366306,-16280371,-11596848
+income,item,,Net result from reinsurance contracts,,-1419429,-599580,-371638
+income,total,insurance_result,Insurance service result,above,9818393,5391775,3165716
+income,heading,,Investment income,,,,
+income,item,,Interest income,,7952108,4324282,1938644
+income,item,,Other investment income,,735288,1042979,24138
+income,item,,Impairment of financial assets,,0,-37328,-261741
+income,total,investment_income,Net investment income,above,8687396,5329933,1701041
+income,heading,,Expenses,,,,
+income,item,,Insurance finance expenses,,-3189832,-3214845,-1071346
+income,item,,Other operating expenses,,-1024154,-477697,-156740
+income,item,,"Other (expenses)/income, net",,-45467,-15952,137801
+income,total,expenses,Total other income and expenses,above,-4259453,-3708494,-1090285
+income,total,pretax,Profit before tax,insurance_result+investment_income+expenses,14246336,7013214,3776472
+income,item,tax,Income tax,,-2990474,-1357947,-786254
+income,total,net_income,Net income,pretax+tax,11255862,5655267,2990218
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,11255862,5655267,2990218
+income,item,ni_nci,Non-controlling interests,,0,0,0
+balance,heading,,Assets,,,,
+balance,item,cash,Cash and cash equivalents,,31616791,39293030,18034107
+balance,item,,Financial assets at fair value through profit or loss,,2939503,680065,317027
+balance,item,,Financial assets through other comprehensive income,,5638479,6517150,7019334
+balance,item,,Debt securities at amortised cost,,23115821,1174071,1050839
+balance,item,,"Property, equipment and intangible assets",,355734,163984,88027
+balance,item,,Current tax assets,,265755,0,1909
+balance,item,,Reinsurance contract assets,,513044,157568,0
+balance,item,,Other receivables,,55106,22088,228627
+balance,item,,Other assets,,345209,121964,145521
+balance,total,total_assets,Total assets,above,64845442,48129920,26885391
+balance,heading,,Liabilities,,,,
+balance,item,,Insurance contract liabilities,,33105527,28345380,16448487
+balance,item,,Reinsurance contract liabilities,,182428,252818,65182
+balance,item,,Advances received for insurance contracts,,477214,192501,966524
+balance,item,,Deferred tax liabilities,,360348,80618,87798
+balance,item,,Other liabilities,,378372,259126,115609
+balance,total,total_liabilities,Total liabilities,above,34503889,29130443,17683600
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,3705560,3150000,2600000
+balance,item,,Additional paid-in capital,,4217021,4772581,1342511
+balance,item,,Revaluation reserve,,-102035,-249425,-432166
+balance,item,,Stabilisation reserve,,931583,33479,0
+balance,item,,Retained earnings,,21589424,11292842,5691446
+balance,total,total_equity,Total equity,above,30341553,18999477,9201791
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,64845442,48129920,26885391
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Net income,,11255862,5655267,2990218
+cashflow,item,,"Adjustments for non-cash items, interest and tax",,-5408883,-3953509,-891157
+cashflow,item,,Change in reinsurance contract assets,,-355476,-157568,129069
+cashflow,item,,Change in other receivables,,-33018,206539,-213109
+cashflow,item,,Change in other assets,,-92567,16760,-103340
+cashflow,item,,Change in insurance contract liabilities,,4760147,11896893,11800137
+cashflow,item,,Change in reinsurance contract liabilities,,-70390,187636,65182
+cashflow,item,,Change in advances received for insurance contracts,,284713,-774023,855436
+cashflow,item,,Change in other liabilities,,-40184,143517,28500
+cashflow,item,,Income tax paid,,-3049400,-1343499,-648961
+cashflow,item,,Interest received,,6647046,4252896,1881173
+cashflow,total,op_cf,Net cash from operating activities,above,13897850,16130909,15893148
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,"Purchase of property, equipment and intangible assets",,-249827,-94434,-72566
+cashflow,item,,Purchase of financial assets through other comprehensive income,,-450176,-1730860,-2139794
+cashflow,item,,Sale of financial assets through other comprehensive income,,1308228,3169920,348116
+cashflow,item,,Purchase of debt securities at amortised cost,,-21925391,-1039686,-490987
+cashflow,item,,Redemption of debt securities at amortised cost,,1168956,920623,0
+cashflow,item,,Purchase of financial assets at fair value through profit or loss,,-1344985,0,0
+cashflow,total,inv_cf,Net cash from investing activities,above,-21493195,1225563,-2355231
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Shares issued,,0,1980000,997500
+cashflow,item,,Received for shares not yet issued,,0,2000070,0
+cashflow,item,,Dividends paid,,-61176,-20392,-35489
+cashflow,total,fin_cf,Net cash from financing activities,above,-61176,3959678,962011
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf,-7656521,21316150,14499928
+cashflow,item,fx,Effect of exchange rate changes,,-19718,-57227,-15475
+cashflow,item,cash_begin,Cash at start of year,,39293030,18034107,3549654
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change+fx,31616791,39293030,18034107

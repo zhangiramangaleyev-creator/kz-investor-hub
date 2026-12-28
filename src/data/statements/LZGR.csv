@@ -1,0 +1,97 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,,Interest income,,3677456,3381685,2525275
+income,item,,Interest expense,,-1560264,-1628774,-989864
+income,item,,Income from Islamic leasing (Ijara),,289185,375066,65735
+income,item,,Income from Islamic deposits (Wakala),,42083,30640,98919
+income,item,,Cost of Islamic financing (Murabaha),,-261333,-343444,-214344
+income,total,net_interest_income,Net interest income before credit losses,above,2187127,1815173,1485721
+income,item,,Foreign exchange gain/(loss),,108587,30169,-4558
+income,item,,Other income,,180016,438419,154511
+income,item,,Administrative expenses,,-933229,-1174592,-578264
+income,item,,Expected credit losses,,-376853,-133347,-44089
+income,item,,Impairment of other assets,,0,-8925,-6930
+income,total,pretax,Profit before tax,above,1165648,966897,1006391
+income,item,tax,Income tax,,0,0,0
+income,total,net_income,Net income,above,1165648,966897,1006391
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,1165648,966897,1006391
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (KZT),,282.16,234.05,243.61
+balance,heading,,Current assets,,,,
+balance,item,cash,Cash and cash equivalents,,668132,825206,2466006
+balance,item,,Bank deposits,,785812,446824,1595326
+balance,item,,Finance lease receivables,,2963210,3639344,3993888
+balance,item,,Islamic lease receivables (Ijara),,648843,597317,285359
+balance,item,,Other receivables,,2899870,2486177,1086034
+balance,item,,Loans given,,5297886,4474256,0
+balance,item,,Reverse repurchase agreements,,2500434,3224519,3683631
+balance,item,,Investment fund units,,1193796,0,0
+balance,item,,Advances to suppliers,,885,704315,805379
+balance,item,,Prepaid income tax,,8996,8996,8996
+balance,item,,Other tax assets,,275874,101580,217850
+balance,item,,Financial aid given,,0,0,236524
+balance,item,,Other current assets,,197937,182876,23370
+balance,total,current_assets,Total current assets,above,17441675,16691410,14402363
+balance,heading,,Non-current assets,,,,
+balance,item,,Property and equipment,,463989,526012,759699
+balance,item,,Investment property,,423258,391076,0
+balance,item,,Intangible assets,,23211,20420,16107
+balance,item,,Finance lease receivables,,2992908,3676688,3702028
+balance,item,,Islamic lease receivables (Ijara),,211011,863367,915825
+balance,item,,Tax assets,,0,429686,438785
+balance,item,,Repossessed leased assets,,20823,20823,62367
+balance,item,,Other non-current assets,,1525,3193,0
+balance,total,noncurrent_assets,Total non-current assets,above,4136725,5931265,5894811
+balance,total,total_assets,Total assets,current_assets+noncurrent_assets,21578400,22622675,20297174
+balance,heading,,Current liabilities,,,,
+balance,item,,Loans,,1355583,3519531,1422703
+balance,item,,Islamic financing (Murabaha),,450000,452222,454444
+balance,item,,Bonds issued,,5169276,2917700,454560
+balance,item,,Advances received,,174577,658546,566037
+balance,item,,Other current liabilities,,273028,309812,58237
+balance,total,current_liabilities,Total current liabilities,above,7422464,7857811,2955981
+balance,heading,,Non-current liabilities,,,,
+balance,item,,Loans,,3641169,4971290,8054905
+balance,item,,Islamic financing (Murabaha),,666667,1111111,1555556
+balance,item,,Other non-current liabilities,,0,0,15166
+balance,total,noncurrent_liabilities,Total non-current liabilities,above,4307836,6082401,9625627
+balance,total,total_liabilities,Total liabilities,current_liabilities+noncurrent_liabilities,11730300,13940212,12581608
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,4131158,4131158,4131158
+balance,item,,Additional paid-in capital,,98742,98742,98742
+balance,item,,Retained earnings,,5618200,4452563,3485666
+balance,total,total_equity,Total equity,above,9848100,8682463,7715566
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,21578400,22622675,20297174
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Received from customers,,11847704,11567172,10021809
+cashflow,item,,Interest received,,62297,3604156,2919221
+cashflow,item,,Paid to suppliers,,-7741197,-13033689,-12397441
+cashflow,item,,Bank deposits withdrawn,,12756956,20142011,7503928
+cashflow,item,,Bank deposits placed,,-13129441,-18977050,-8785143
+cashflow,item,,Interest paid,,-1690495,-1827043,-1052754
+cashflow,item,,Paid to employees,,-343776,-364379,-247008
+cashflow,item,,Taxes paid,,-420649,-445145,-275401
+cashflow,item,,Other (payments)/receipts,,-10891,57414,-27119
+cashflow,total,op_cf,Net cash from operating activities,above,1330508,723447,-2339908
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,Placed in reverse repurchase agreements,,0,-277013,-1470921
+cashflow,item,,Returned from reverse repurchase agreements,,1198412,763837,1249284
+cashflow,item,,Loans given,,-2519233,-6737328,-238000
+cashflow,item,,Loans returned,,2316168,3261376,65566
+cashflow,item,,Purchase of debt instruments,,-1197215,0,0
+cashflow,item,,Dividends received,,201234,0,0
+cashflow,item,,Purchase of property and equipment,,-7482,-21273,-777090
+cashflow,item,,Sale of property and equipment,,0,4600,0
+cashflow,total,inv_cf,Net cash from investing activities,above,-8116,-3005801,-1171161
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Loans received,,132400,1163700,8112260
+cashflow,item,,Loans repaid,,-4058631,-2581455,-1300844
+cashflow,item,,Bonds issued,,5428463,4506063,459690
+cashflow,item,,Bonds repaid,,-2989200,-2445300,-2000000
+cashflow,total,fin_cf,Net cash from financing activities,above,-1486968,643008,5271106
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf,-164576,-1639346,1760037
+cashflow,item,fx,Effect of exchange rate changes,,10101,772,0
+cashflow,item,ecl_cash,Effect of credit loss allowance on cash,,-2599,-2226,-2724
+cashflow,item,cash_begin,Cash at start of year,,825206,2466006,708693
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change+fx+ecl_cash,668132,825206,2466006
