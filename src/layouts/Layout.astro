@@ -1,36 +1,47 @@
 ---
 import '@fontsource-variable/golos-text';
 import '../styles/style.css';
-import { link } from '../lib/companies';
-const { title, description, current } = Astro.props;
+import { file, site } from '../lib/companies';
+// `path` is the page's address without the language, such as company/hsbk.html.
+const { lang = 'en', path, title, description, current } = Astro.props;
+const { t, link } = site(lang);
+const other = lang === 'ru' ? file(path) : file(`ru/${path}`);
+const full = (p: string) => new URL(p, Astro.site).href;
 const nav = [
-  ['index.html', 'Home'],
-  ['companies.html', 'Companies'],
-  ['compare.html', 'Compare'],
-  ['about.html', 'About the data'],
-  ['contacts.html', 'Contacts'],
+  ['index.html', 'Home', t('Home', 'Главная')],
+  ['companies.html', 'Companies', t('Companies', 'Компании')],
+  ['compare.html', 'Compare', t('Compare', 'Сравнение')],
+  ['about.html', 'About the data', t('About', 'О данных')],
+  ['contacts.html', 'Contacts', t('Contacts', 'Контакты')],
 ];
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title ? `${title} | KZ Investor Hub` : 'KZ Investor Hub'}</title>
     <meta name="description" content={description} />
+    <link rel="alternate" hreflang="en" href={full(file(path))} />
+    <link rel="alternate" hreflang="ru" href={full(file(`ru/${path}`))} />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip" href="#main">{t('Skip to content', 'Перейти к содержанию')}</a>
     <header class="top">
       <a class="brand" href={link('index.html')}>KZ Investor Hub</a>
-      <nav aria-label="Main">
-        {nav.map(([href, label]) => <a href={link(href)} aria-current={current === label ? 'page' : undefined}>{label === 'About the data' ? <>About<span class="wide">&nbsp;the data</span></> : label}</a>)}
+      <nav aria-label={t('Main', 'Главное меню')}>
+        {nav.map(([href, id, label]) => <a href={link(href)} aria-current={current === id ? 'page' : undefined}>{id === 'About the data' && lang === 'en' ? <>About<span class="wide">&nbsp;the data</span></> : label}</a>)}
       </nav>
+      <a class="language" href={other} lang={t('ru', 'en')} hreflang={t('ru', 'en')}>{t('Русский', 'English')}</a>
     </header>
     <main id="main"><slot /></main>
     <footer>
-      <p>Figures are taken from company filings and linked to their source. For information only, not investment advice.</p>
-      <p>© 2026 KZ Investor Hub · Student project · Not affiliated with KASE</p>
+      <p>{t('Figures are taken from company filings and linked to their source. For information only, not investment advice.', 'Данные взяты из отчётности компаний, у каждой цифры есть ссылка на источник. Только для информации, не является инвестиционной рекомендацией.')}</p>
+      <p>© 2026 KZ Investor Hub · {t('Student project · Not affiliated with KASE', 'Студенческий проект · Не связан с KASE')}</p>
     </footer>
+    <script>
+      // Keeps the chosen companies or the open tab when switching language.
+      document.querySelector<HTMLAnchorElement>('.language')!.addEventListener('click', function () { this.search = location.search; this.hash = location.hash; });
+    </script>
   </body>
 </html>

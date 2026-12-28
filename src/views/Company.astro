@@ -1,0 +1,122 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Columns from '../components/Columns.astro';
+import { site } from '../lib/companies';
+import { YEARS, formats } from '../lib/statements.mjs';
+const { lang, ticker } = Astro.props;
+const { companies, link, t } = site(lang);
+const { scale, yearName, money, perShare, change } = formats(lang);
+const c = companies.find((x) => x.ticker === ticker)!;
+const [now, before] = c.years;
+const s = scale(c, c.get('total_assets', now));
+const yearLabel = (y: number) => yearName(c, y);
+// The only other year end so far is 31 March.
+const yearEnd = t(c.yearEnd ?? '31 December', c.yearEnd ? '31 марта' : '31 декабря');
+const series = (key: string, label: string) => ({ label, values: Object.fromEntries(c.years.map((y) => [y, c.get(key, y)])) });
+const old = [...c.years].reverse();
+const tiles = [
+  [c.headline.key, c.headline.label], ['net_income', t('Net income', 'Чистая прибыль')],
+  ['total_assets', t('Total assets', 'Активы')], ['total_equity', t('Total equity', 'Капитал')],
+];
+const statements = [
+  ['income', t('Income statement', 'Отчёт о прибылях и убытках'), t(`Year ended ${yearEnd}`, `За год, закончившийся ${yearEnd}`), t('Income statement', 'Прибыли и убытки')],
+  ['balance', t('Balance sheet', 'Бухгалтерский баланс'), t(`As at ${yearEnd}`, `На ${yearEnd}`), t('Balance sheet', 'Баланс')],
+  ['cashflow', t('Cash flow', 'Движение денежных средств'), t(`Year ended ${yearEnd}`, `За год, закончившийся ${yearEnd}`), t('Cash flow', 'Денежные потоки')],
+];
+---
+<Layout lang={lang} path={`company/${ticker.toLowerCase()}.html`} title={`${c.name} (${c.ticker})`} current="Companies" description={t(`${c.name} income statement, balance sheet and cash flow for ${old.length > 1 ? `${yearLabel(old[0])} to ` : ''}${yearLabel(now)}, with source filings.`, `${c.name}: прибыли и убытки, баланс и движение денежных средств (${old.length > 1 ? `${yearLabel(old[0])} – ` : ''}${yearLabel(now)}), со ссылками на отчёты.`)}>
+  <section class="company-head">
+    <p class="crumb"><a href={link('companies.html')}>{t('Companies', 'Компании')}</a> / {c.sector}</p>
+    <h1>{c.name} <span class="tick">{c.ticker}</span></h1>
+    <p>{c.about}</p>
+    <dl class="facts">
+      <div><dt>{t('Legal name', 'Юридическое название')}</dt><dd>{c.legalName}</dd></div>
+      {c.bin && <div><dt>{t('Business ID (BIN)', 'БИН')}</dt><dd>{c.bin}</dd></div>}
+      {c.website && <div><dt>{t('Investor relations', 'Для инвесторов')}</dt><dd><a href={c.website}>{new URL(c.website).hostname.replace('www.', '')}</a></dd></div>}
+      <div><dt>{t('On KASE', 'На KASE')}</dt><dd><a href={`https://kase.kz/${lang}/listing/issuers/${c.ticker}`}>{t('Issuer page', 'Страница эмитента')}</a></dd></div>
+      <div><dt>{t('Side by side', 'Рядом с другими')}</dt><dd><a href={link(`compare.html?c=${c.ticker}`)}>{t('Compare with another company', 'Сравнить с другой компанией')}</a></dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap">
+    <h2>{t('Key figures', 'Ключевые показатели')}, {c.yearEnd ? t(`year to ${yearEnd} ${now + 1}`, `год по ${yearEnd} ${now + 1} года`) : now}</h2>
+    <dl class="tiles">
+      {tiles.map(([key, label]) => {
+        const d = before && change(c.get(key, now), c.get(key, before));
+        return (
+          <div>
+            <dt>{label}</dt>
+            <dd><b>{s.summary(c.get(key, now))}</b> {s.unit}</dd>
+            {d && <dd class="delta">{d.text} {t(`from ${yearLabel(before)}`, c.yearEnd ? `к году по ${yearLabel(before)}` : `к ${before} году`)}</dd>}
+          </div>
+        );
+      })}
+    </dl>
+    <div class="charts">
+      <Columns caption={`${c.headline.label} ${t('and net income', 'и чистая прибыль')}, ${s.unit}`} scale={s} yearName={yearLabel} years={old}
+        series={[series(c.headline.key, c.headline.label), series('net_income', t('Net income', 'Чистая прибыль'))]} />
+      <Columns caption={`${t('What it owns and owes', 'Активы и обязательства')}, ${s.unit}`} scale={s} yearName={yearLabel} years={old}
+        series={[series('total_assets', t('Total assets', 'Активы')), series('total_liabilities', t('Total liabilities', 'Обязательства'))]} />
+    </div>
+    {c.notes.length > 0 && <div class="notes"><h3>{t('Reading these figures', 'Как читать эти показатели')}</h3><ul>{c.notes.map((n) => <li>{n}</li>)}</ul></div>}
+  </section>
+
+  <section class="wrap">
+    <p class="download"><a class="button" href={link(`company/${c.ticker.toLowerCase()}.xlsx`)} download={`${c.ticker}-statements${t('', '-ru')}.xlsx`}>{t('Download as Excel', 'Скачать в Excel')}</a> {t('All three statements, with sources and notes.', 'Все три отчёта, источники и примечания.')}</p>
+    <div class="tabs" role="tablist" aria-label={t('Financial statements', 'Финансовая отчётность')} hidden>
+      {statements.map(([id, , , name], i) => (
+        <button role="tab" id={`tab-${id}`} aria-controls={id} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{name}</button>
+      ))}
+    </div>
+    {statements.map(([id, name, period]) => (
+      <div class="panel" id={id} aria-labelledby={`h-${id}`}>
+        <h2 id={`h-${id}`}>{name}</h2>
+        <p>{period}, {c.companyOnly ? t('company only', 'отдельная отчётность') : t('consolidated', 'консолидированная отчётность')}, {s.table}. {t('Costs and cash paid out are in brackets.', 'Расходы и выплаты указаны в скобках.')}</p>
+        <div class="scroll" tabindex="0" role="group" aria-labelledby={`h-${id}`}>
+          <table class="statement">
+            <thead><tr><th scope="col">{t('Line', 'Строка')}</th>{c.years.map((y) => <th scope="col" class="n">{yearLabel(y)}</th>)}</tr></thead>
+            <tbody>
+              {c.rows.filter((r: any) => r.statement === id).map((r: any) =>
+                r.type === 'heading' ? (
+                  <tr class="heading"><th scope="colgroup" colspan={c.years.length + 1}>{r.label}</th></tr>
+                ) : (
+                  <tr class={r.type}><th scope="row">{r.label}</th>
+                    {c.years.map((y) => <td class="n">{r.type === 'per_share' ? perShare(r.values[y]) : money(r.values[y], c.unit, s.divisor)}</td>)}
+                  </tr>
+                )
+              )}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    ))}
+    <h2>{t('Sources', 'Источники')}</h2>
+    <ul class="sources">
+      {YEARS.map((y) => { const src = (c.sources as any)[y]; return !src ? <li><b>{yearLabel(y)}</b> {c.missing?.[y]}</li> : <li><b>{yearLabel(y)}</b> <a href={src.url}>{src.label}</a> <span>{src.publisher}</span></li>; })}
+    </ul>
+  </section>
+</Layout>
+<script>
+  // Without JavaScript all three statements simply show one after another.
+  const bar = document.querySelector<HTMLElement>('.tabs')!;
+  const tabs = [...bar.querySelectorAll<HTMLButtonElement>('button')];
+  const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')!)!);
+  function show(i: number, focus = false) {
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', String(k === i));
+      t.tabIndex = k === i ? 0 : -1;
+      panels[k].hidden = k !== i;
+    });
+    if (focus) tabs[i].focus();
+  }
+  bar.hidden = false;
+  panels.forEach((p) => p.setAttribute('role', 'tabpanel'));
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => { show(i); history.replaceState(null, '', `#${panels[i].id}`); });
+    t.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') show((i + 1) % tabs.length, true);
+      if (e.key === 'ArrowLeft') show((i - 1 + tabs.length) % tabs.length, true);
+    });
+  });
+  show(Math.max(0, panels.findIndex((p) => `#${p.id}` === location.hash)));
+</script>
