@@ -35,6 +35,7 @@ const statements = [
       {c.bin && <div><dt>Business ID (BIN)</dt><dd>{c.bin}</dd></div>}
       {c.website && <div><dt>Investor relations</dt><dd><a href={c.website}>{new URL(c.website).hostname.replace('www.', '')}</a></dd></div>}
       <div><dt>On KASE</dt><dd><a href={`https://kase.kz/en/listing/issuers/${c.ticker}`}>Issuer page</a></dd></div>
+      <div><dt>Side by side</dt><dd><a href={link(`compare.html?c=${c.ticker}`)}>Compare with another company</a></dd></div>
     </dl>
   </section>
 
