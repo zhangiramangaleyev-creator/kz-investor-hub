@@ -18,7 +18,7 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.lo
       <div><label for="f-sector">{t('Sector', 'Отрасль', 'Сала')}</label>
         <select id="f-sector"><option value="">{t('All sectors', 'Все отрасли', 'Барлық салалар')}</option>{sectors.map((s) => <option>{s}</option>)}</select></div>
     </div>
-    <div class="scroll">
+    <div class="scroll" id="company-list" tabindex="-1">
       <table class="list" id="company-table">
         <thead><tr>
           <th scope="col" data-sort="name">{t('Company', 'Компания', 'Компания')}</th><th scope="col">{t('Sector', 'Отрасль', 'Сала')}</th><th scope="col" class="n" data-sort="income">{t('Revenue', 'Выручка', 'Түсім')}</th>
@@ -40,6 +40,11 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.lo
       </table>
     </div>
     <p id="f-status" role="status"></p>
+    <nav class="pager" id="pager" aria-label={t('Pages of the list', 'Страницы списка', 'Тізім беттері')} hidden>
+      <button type="button" id="page-back">{t('Previous', 'Назад', 'Алдыңғы')}</button>
+      <span id="page-now"></span>
+      <button type="button" id="page-next">{t('Next', 'Вперёд', 'Келесі')}</button>
+    </nav>
   </section>
 </Layout>
 <script>
@@ -49,14 +54,42 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.lo
   const sector = document.querySelector<HTMLSelectElement>('#f-sector')!;
   const rows = [...document.querySelectorAll<HTMLTableRowElement>('#company-table tbody tr')];
   const status = document.querySelector('#f-status')!;
-  function filter() {
+  // The list shows 50 companies at a time. Without JavaScript the whole list shows.
+  const SIZE = 50;
+  const pager = document.querySelector<HTMLElement>('#pager')!;
+  const back = document.querySelector<HTMLButtonElement>('#page-back')!;
+  const next = document.querySelector<HTMLButtonElement>('#page-next')!;
+  let page = Number(new URLSearchParams(location.search).get('page')) || 1;
+  function show() {
     const q = text.value.trim().toLowerCase();
-    rows.forEach((r) => (r.hidden = !(r.dataset.search!.includes(q) && (!sector.value || r.dataset.sector === sector.value))));
-    status.textContent = rows.every((r) => r.hidden) ? t('No companies match. Clear the filters to see all of them.', 'Ничего не найдено. Очистите фильтры, чтобы увидеть все компании.', 'Ештеңе табылмады. Барлық компанияны көру үшін сүзгілерді тазалаңыз.') : '';
+    const found = rows.filter((r) => r.dataset.search!.includes(q) && (!sector.value || r.dataset.sector === sector.value));
+    const pages = Math.max(1, Math.ceil(found.length / SIZE));
+    page = Math.min(Math.max(1, Math.floor(page)), pages);
+    const first = (page - 1) * SIZE;
+    const visible = new Set(found.slice(first, first + SIZE));
+    rows.forEach((r) => (r.hidden = !visible.has(r)));
+    const range = `${first + 1}–${first + visible.size}`;
+    status.textContent = !found.length
+      ? t('No companies match. Clear the filters to see all of them.', 'Ничего не найдено. Очистите фильтры, чтобы увидеть все компании.', 'Ештеңе табылмады. Барлық компанияны көру үшін сүзгілерді тазалаңыз.')
+      : pages > 1 ? t(`Companies ${range} of ${found.length}`, `Компании ${range} из ${found.length}`, `${found.length} компанияның ${range} аралығы`) : '';
+    pager.hidden = pages === 1;
+    document.querySelector('#page-now')!.textContent = t(`Page ${page} of ${pages}`, `Страница ${page} из ${pages}`, `${page}-бет, барлығы ${pages}`);
+    back.disabled = page === 1;
+    next.disabled = page === pages;
+    // The address keeps the page, so going back from a company returns to the same place.
+    history.replaceState(null, '', page > 1 ? `?page=${page}` : location.pathname);
   }
+  function filter() { page = 1; show(); }
+  function turn(by: number) {
+    page += by;
+    show();
+    document.querySelector<HTMLElement>('#company-list')!.focus();
+    document.querySelector('.filters')!.scrollIntoView();
+  }
+  back.addEventListener('click', () => turn(-1));
+  next.addEventListener('click', () => turn(1));
   text.addEventListener('input', filter);
   sector.addEventListener('change', filter);
-  filter();
 
   // Sorting. Amounts start with the largest, names with A.
   const body = document.querySelector('#company-table tbody')!;
@@ -75,13 +108,14 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.lo
       // Dollar amounts cannot be ranked against tenge, so those companies always go last.
       : Number('usd' in a.dataset) - Number('usd' in b.dataset) || sign * (Number(a.dataset[key]) - Number(b.dataset[key])) || byName(a, b));
     body.append(...rows);
+    show();
   }
   for (const head of heads) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'sort';
     button.textContent = head.textContent;
-    button.addEventListener('click', () => sort(head));
+    button.addEventListener('click', () => { page = 1; sort(head); });
     head.replaceChildren(button);
   }
   sort(heads[0]);
