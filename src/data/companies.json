@@ -1284,5 +1284,176 @@
       "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/FHRP/fhrpf6_2025_rus.pdf" },
       "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/FHRP/fhrpf6_2024_rus.pdf" }
     }
+  },
+  {
+    "ticker": "FRHC_KZ",
+    "name": "Freedom Holding",
+    "legalName": "Freedom Holding Corp.",
+    "alsoKnownAs": [
+      "FRHC",
+      "Фридом Холдинг",
+      "Freedom Holding Corp",
+      "Freedom Broker"
+    ],
+    "sector": "Brokerage and banking",
+    "about": "US parent of the Freedom group, with its head office in New York and most of its business in Kazakhstan. Also listed on Nasdaq. It owns brokerage, banking, insurance and lifestyle businesses, including Freedom Finance.",
+    "website": "https://ir.freedomholdingcorp.com/",
+    "unit": 1000,
+    "currency": "USD",
+    "yearEnd": "31 March",
+    "headline": {
+      "key": "revenue",
+      "label": "Total revenue, net"
+    },
+    "notes": [
+      "Amounts are in US dollars and follow US accounting rules (US GAAP), so they are not directly comparable with the IFRS figures of other companies here.",
+      "The financial year runs from April to March. The latest year shown ended on 31 March 2026.",
+      "The company adjusted its two earlier years after changing how it accounts for long-term insurance. The adjusted figures are shown, except in the March 2024 balance sheet, which was only published in its original form. Equity at that date is US$1,167 million there and US$1,179 million after the adjustment.",
+      "Freedom Finance, also on this site, is part of this group, so its figures are already included here.",
+      "The 2026 report says that in March 2026 staff of the US securities regulator (SEC) told the company they had made a preliminary decision to recommend a civil case against it. The company disputes this. The report notes that such a notice is not a finding that any law was broken."
+    ],
+    "sources": {
+      "2025": {
+        "label": "Annual report (10-K) for the year to March 2026",
+        "publisher": "Freedom Holding",
+        "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0000924805-26-000012/0000924805-26-000012.pdf"
+      },
+      "2024": {
+        "label": "Comparative figures in the report for the year to March 2026",
+        "publisher": "Freedom Holding",
+        "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0000924805-26-000012/0000924805-26-000012.pdf"
+      },
+      "2023": {
+        "label": "Balance sheet from the report for the year to March 2025. Income and cash flow are from the March 2026 report above",
+        "publisher": "Freedom Holding",
+        "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0000924805-25-000012/0000924805-25-000012.pdf"
+      }
+    }
+  },
+  {
+    "ticker": "CORE_KZ",
+    "name": "Solidcore Resources",
+    "legalName": "Solidcore Resources plc",
+    "alsoKnownAs": [
+      "CORE",
+      "Солидкор",
+      "Polymetal",
+      "Polymetal International",
+      "Полиметалл"
+    ],
+    "sector": "Gold mining",
+    "about": "Gold producer based in Astana, with the Kyzyl and Varvara mines in Kazakhstan. It was called Polymetal International until 2024.",
+    "website": "https://www.solidcore-resources.com/en/investors-and-media/",
+    "unit": 1000000,
+    "currency": "USD",
+    "headline": {
+      "key": "revenue",
+      "label": "Revenue"
+    },
+    "notes": [
+      "Amounts are in US dollars.",
+      "The company sold its Russian business in 2024. That sale caused the net loss of US$1.5 billion for the year. The continuing business in Kazakhstan made a profit of US$533 million.",
+      "Revenue and costs for all three years cover only the continuing business. The 2023 balance sheet and the 2023 and 2024 cash flows still include Russia, so they are not comparable with 2025."
+    ],
+    "sources": {
+      "2025": {
+        "label": "Annual report for 2025",
+        "publisher": "Solidcore Resources",
+        "url": "https://cdn.solidcore-resources.com/upload/ib/705464/Solidcore_integrated_report_2025_eng.pdf"
+      },
+      "2024": {
+        "label": "Comparative figures in the 2025 annual report",
+        "publisher": "Solidcore Resources",
+        "url": "https://cdn.solidcore-resources.com/upload/ib/705464/Solidcore_integrated_report_2025_eng.pdf"
+      },
+      "2023": {
+        "label": "Comparative figures in the 2024 annual report",
+        "publisher": "Solidcore Resources",
+        "url": "https://cdn.solidcore-resources.com/upload/ib/696602/Solidcore_integrated_report_2024_en.pdf"
+      }
+    }
+  },
+  {
+    "ticker": "GB_ALTN",
+    "name": "AltynGold",
+    "legalName": "AltynGold plc",
+    "alsoKnownAs": [
+      "ALTN",
+      "Алтынголд",
+      "АлтынГолд",
+      "Altyn plc",
+      "GoldBridges"
+    ],
+    "sector": "Gold mining",
+    "about": "London-listed gold producer that owns the Sekisovskoye mine and the Teren-Sai exploration site in north-east Kazakhstan.",
+    "website": "https://altyngold.uk/investor-relations/",
+    "unit": 1000,
+    "currency": "USD",
+    "headline": {
+      "key": "revenue",
+      "label": "Revenue"
+    },
+    "notes": [
+      "Amounts are in US dollars. Earnings per share are in US cents."
+    ],
+    "sources": {
+      "2025": {
+        "label": "Annual report for 2025",
+        "publisher": "AltynGold",
+        "url": "https://altyngold.uk/wp-content/uploads/2026/04/178025-Altyn-Report-Accounts-as-printed.pdf"
+      },
+      "2024": {
+        "label": "Comparative figures in the 2025 annual report",
+        "publisher": "AltynGold",
+        "url": "https://altyngold.uk/wp-content/uploads/2026/04/178025-Altyn-Report-Accounts-as-printed.pdf"
+      },
+      "2023": {
+        "label": "Comparative figures in the 2024 annual report",
+        "publisher": "AltynGold",
+        "url": "https://altyngold.uk/wp-content/uploads/2025/04/177520-Altyn-Report-Accounts-AS-PRINTED.pdf"
+      }
+    }
+  },
+  {
+    "ticker": "KASE",
+    "name": "Kazakhstan Stock Exchange",
+    "legalName": "Kazakhstan Stock Exchange JSC",
+    "alsoKnownAs": [
+      "KASE",
+      "Казахстанская фондовая биржа",
+      "Қазақстан қор биржасы",
+      "КФБ"
+    ],
+    "sector": "Exchanges",
+    "bin": "931240000220",
+    "about": "The stock exchange itself, based in Almaty. The National Bank of Kazakhstan owns 47% of it.",
+    "website": "https://kase.kz/en/about/stockholders",
+    "unit": 1000,
+    "headline": {
+      "key": "revenue",
+      "label": "Fee and commission income"
+    },
+    "notes": [
+      "Fees are shown as the main income line. The exchange earned more from interest (KZT 18.2 billion in 2025) than from fees.",
+      "Total assets are large because the exchange stands between buyer and seller in many trades. Those open trades (KZT 5.6 trillion at the end of 2025) appear in both assets and liabilities and cancel out.",
+      "The 2023 cash flow statement uses a different layout, so a dash marks lines that were not given that year."
+    ],
+    "sources": {
+      "2025": {
+        "label": "Audited consolidated statements for 2025",
+        "publisher": "KASE",
+        "url": "https://kase.kz/uploads/kasef6_2025_cons_eng_131c1e992a.pdf"
+      },
+      "2024": {
+        "label": "Comparative figures in the 2025 statements",
+        "publisher": "KASE",
+        "url": "https://kase.kz/uploads/kasef6_2025_cons_eng_131c1e992a.pdf"
+      },
+      "2023": {
+        "label": "Audited consolidated statements for 2023",
+        "publisher": "KASE",
+        "url": "https://kase.kz/uploads/kasef6_2023_cons_eng_ba22cad9b2.pdf"
+      }
+    }
   }
 ]

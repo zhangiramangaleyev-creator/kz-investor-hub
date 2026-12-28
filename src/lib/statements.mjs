@@ -42,6 +42,24 @@ export function billions(value, unit) {
 // A company with under KZT 100 million in assets: billions and millions would read as zeros.
 export const isTiny = (totalAssets, unit) => Math.abs(totalAssets * unit) < 1e8;
 export const millions = (value, unit) => money(value, unit, 1e6, value ? 1 : 0);
+
+// How one company's amounts are shown. `summary` is for tiles, charts and lists; `divisor` is for the full statements.
+export function scale({ currency = 'KZT', unit }, totalAssets) {
+  if (currency === 'USD') {
+    const big = totalAssets * unit >= 1e9;
+    return { sign: 'US$', size: 'million', divisor: big ? 1e6 : 1e3, summary: (v) => money(v, unit) };
+  }
+  const tiny = isTiny(totalAssets, unit);
+  return { sign: 'KZT', size: tiny ? 'million' : 'bn', divisor: tiny ? 1e3 : 1e6, summary: (v) => (tiny ? millions : billions)(v, unit) };
+}
+// A table cell in a list headed "billions of tenge": dollar amounts carry their own unit.
+export function listAmount({ currency, unit }, value) {
+  if (currency !== 'USD') return billions(value, unit);
+  const text = `US$${money(Math.abs(value), unit)}m`;
+  return value < 0 ? `(${text})` : text;
+}
+// Column heading for a year. A financial year ending 31 March 2026 sits in the 2025 column, because most of it falls in 2025.
+export const yearName = (c, y) => (c.yearEnd === '31 March' ? `Mar ${y + 1}` : String(y));
 export const perShare = (v) => (v == null ? '–' : fmt(v, Number.isInteger(v) ? 0 : 2));
 
 export function change(now, before) {

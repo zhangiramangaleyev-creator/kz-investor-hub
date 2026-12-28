@@ -1,14 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { companies, companyLink } from '../lib/companies';
-import { billions, YEARS } from '../lib/statements.mjs';
+import { listAmount, yearName, YEARS } from '../lib/statements.mjs';
 const year = YEARS[0];
 const sectors = [...new Set(companies.map((c) => c.sector))].sort();
 ---
 <Layout title="Companies" current="Companies" description="KASE-listed companies with financial statements on KZ Investor Hub.">
   <section class="wrap">
     <h1>Companies</h1>
-    <p>Figures for {year}, in billions of tenge. Some companies belong to others in this list, so do not add them up.</p>
+    <p>Figures for {year}, in billions of tenge. Companies that report in US dollars are shown in millions of dollars (US$m). Some companies belong to others in this list, so do not add them up.</p>
     <div class="filters">
       <div><label for="f-text">Name or ticker</label><input id="f-text" type="text" autocomplete="off" /></div>
       <div><label for="f-sector">Sector</label>
@@ -23,11 +23,11 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort();
         <tbody>
           {companies.map((c) => (
             <tr data-sector={c.sector} data-search={[c.ticker, c.name, c.legalName, ...c.alsoKnownAs].join('|').toLowerCase()}>
-              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}</span></th>
+              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{c.yearEnd && `, year to ${yearName(c, year)}`}</span></th>
               <td>{c.sector}</td>
-              <td class="n">{billions(c.get(c.headline.key, year), c.unit)}</td>
-              <td class="n">{billions(c.get('net_income', year), c.unit)}</td>
-              <td class="n">{billions(c.get('total_assets', year), c.unit)}</td>
+              <td class="n">{listAmount(c, c.get(c.headline.key, year))}</td>
+              <td class="n">{listAmount(c, c.get('net_income', year))}</td>
+              <td class="n">{listAmount(c, c.get('total_assets', year))}</td>
             </tr>
           ))}
         </tbody>

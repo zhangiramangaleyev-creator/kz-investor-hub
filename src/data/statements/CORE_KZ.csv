@@ -1,0 +1,93 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,revenue,Revenue,,1500,1328,893
+income,item,cos,Cost of sales,,-513,-621,-441
+income,total,gross_profit,Gross profit,revenue+cos,987,707,452
+income,item,sga,"General, administrative and selling expenses",,-70,-65,-71
+income,item,oopex,"Other operating expenses, net",,-27,-31,-18
+income,item,imp,Impairment of non-current assets,,0,-2,-16
+income,item,jv,Share of loss in joint ventures,,-1,0,0
+income,total,operating_profit,Operating profit,gross_profit+sga+oopex+imp+jv,889,609,347
+income,item,fxg,"Foreign exchange (loss)/gain, net",,-16,31,170
+income,item,fv,Change in fair value of financial instruments,,-32,0,-2
+income,item,ifa,Impairment losses on financial assets,,-2,0,0
+income,item,fc,Finance costs,,-21,-21,-29
+income,item,fi,Finance income,,43,30,16
+income,total,pretax,"Profit before tax, continuing operations",operating_profit+fxg+fv+ifa+fc+fi,861,649,502
+income,item,tax,Income tax,,-199,-116,-230
+income,total,ni_cont,Profit from continuing operations,pretax+tax,662,533,272
+income,item,disc,(Loss)/profit from discontinued operations (Russian business),,0,-2045,256
+income,total,net_income,Net income,ni_cont+disc,662,-1512,528
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,662,-1512,528
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (US$),,1.4,-3.19,1.11
+balance,heading,,Assets,,,,
+balance,item,,"Property, plant and equipment",,1034,819,2998
+balance,item,,Right-of-use assets,,0,2,76
+balance,item,,Goodwill,,0,0,11
+balance,item,,Investments in associates and joint ventures,,82,80,129
+balance,item,,Non-current inventories,,44,41,115
+balance,item,,Non-current receivables and other financial assets,,161,129,107
+balance,item,,Non-current financial assets at fair value,,28,5,9
+balance,item,,Deferred tax assets,,7,5,192
+balance,item,,Current inventories,,295,178,1178
+balance,item,,Prepayments to suppliers,,48,34,180
+balance,item,,Income tax prepaid,,9,12,46
+balance,item,,VAT receivable,,70,42,131
+balance,item,,Accounts receivable and other financial assets,,85,26,266
+balance,item,,Time deposits over three months,,105,0,0
+balance,item,cash,Cash and cash equivalents,,731,696,842
+balance,total,total_assets,Total assets,above,2699,2069,6280
+balance,heading,,Liabilities,,,,
+balance,item,,Non-current borrowings,,162,143,2220
+balance,item,,"Deferred and contingent consideration, non-current",,0,16,29
+balance,item,,"Provisions, non-current",,37,40,77
+balance,item,,"Lease liabilities, non-current",,0,2,52
+balance,item,,Other non-current liabilities,,0,0,18
+balance,item,,Deferred tax liabilities,,37,47,252
+balance,item,,Accounts payable and accrued liabilities,,66,68,240
+balance,item,,Current borrowings,,105,179,1005
+balance,item,,Income tax payable,,30,25,20
+balance,item,,Other taxes payable,,55,31,81
+balance,item,,"Contingent consideration, current",,0,0,15
+balance,item,,"Provisions, current",,5,2,0
+balance,item,,"Lease liabilities, current",,0,1,18
+balance,total,total_liabilities,Total liabilities,above,497,554,4027
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,14,14,14
+balance,item,,Share premium,,2436,2436,2436
+balance,item,,Treasury shares,,-79,0,0
+balance,item,,Share-based compensation reserve,,0,4,33
+balance,item,,Cash flow hedging reserve,,2,5,8
+balance,item,,Fair value reserve,,11,0,0
+balance,item,,Translation reserve,,-1192,-1288,-2063
+balance,item,,Retained earnings,,1010,344,1825
+balance,total,total_equity,Total equity,above,2202,1515,2253
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,2699,2069,6280
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Continuing operations,,603,650,126
+cashflow,item,,Discontinued operations,,0,173,449
+cashflow,total,op_cf,Net cash from operating activities,above,603,823,575
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,"Purchases of property, plant and equipment",,-255,-279,-679
+cashflow,item,,Acquisition of interest in joint venture,,0,-82,0
+cashflow,item,,Acquisition of financial assets,,-15,0,0
+cashflow,item,,Investment in time deposits,,-105,0,0
+cashflow,item,,"Disposal of subsidiaries, net of cash disposed",,0,-215,21
+cashflow,item,,Asset acquisitions,,0,-6,-24
+cashflow,item,,Loans advanced,,-44,-193,-60
+cashflow,item,,Repayment of loans provided,,12,16,29
+cashflow,item,,Contingent consideration received,,0,0,7
+cashflow,total,inv_cf,Net cash from investing activities,above,-407,-759,-706
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Borrowings obtained,,135,359,1324
+cashflow,item,,Repayments of borrowings,,-190,-539,-944
+cashflow,item,,Repayments of principal under lease liabilities,,-1,-1,-21
+cashflow,item,,Purchase of shares through mandatory buyback,,-79,0,0
+cashflow,item,,Deferred consideration released,,-46,0,0
+cashflow,total,fin_cf,Net cash from financing activities,above,-181,-181,359
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf,15,-117,228
+cashflow,item,fx,Effect of exchange rate changes,,20,-29,-19
+cashflow,item,cash_begin,Cash at start of year,,696,842,633
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change+fx,731,696,842

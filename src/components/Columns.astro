@@ -1,9 +1,7 @@
 ---
 // Grouped columns on one scale. Every column carries its value, so nothing depends on colour or hover.
-import { billions, millions } from '../lib/statements.mjs';
-const { series, years, unit, caption, tiny = false } = Astro.props;
-const show = tiny ? millions : billions;
-const size = tiny ? 'million' : 'bn';
+const { series, years, caption, scale, yearName } = Astro.props;
+const { summary: show, sign, size } = scale;
 const all = series.flatMap((s: any) => years.map((y: number) => s.values[y]));
 const max = Math.max(...all.map(Math.abs));
 // Losses hang below the baseline on the same scale. 205px is the drawing height of .bars in the stylesheet.
@@ -18,8 +16,8 @@ const px = (v: number) => (Math.abs(v) / max) * 205;
       <div class="group">
         <div class="bars">
           {series.map((s: any, i: number) => (
-            <div class="bar" title={`${s.label}, ${y}: KZT ${show(s.values[y], unit)} ${size}`}>
-              {s.values[y] >= 0 && <span class="val">{show(s.values[y], unit)}</span>}
+            <div class="bar" title={`${s.label}, ${yearName(y)}: ${sign} ${show(s.values[y])} ${size}`}>
+              {s.values[y] >= 0 && <span class="val">{show(s.values[y])}</span>}
               {s.values[y] >= 0 && <i class={`s${i}`} style={`height:${Math.max((s.values[y] / max) * 100, 0.5)}%`}></i>}
             </div>
           ))}
@@ -27,14 +25,14 @@ const px = (v: number) => (Math.abs(v) / max) * 205;
         {loss > 0 && (
           <div class="below" style={`height:${px(loss) + 22}px`}>
             {series.map((s: any, i: number) => (
-              <div class="bar" title={`${s.label}, ${y}: KZT ${show(s.values[y], unit)} ${size}`}>
+              <div class="bar" title={`${s.label}, ${yearName(y)}: ${sign} ${show(s.values[y])} ${size}`}>
                 {s.values[y] < 0 && <i class={`s${i}`} style={`height:${Math.max(px(s.values[y]), 1)}px`}></i>}
-                {s.values[y] < 0 && <span class="val">{show(s.values[y], unit)}</span>}
+                {s.values[y] < 0 && <span class="val">{show(s.values[y])}</span>}
               </div>
             ))}
           </div>
         )}
-        <span class="year">{y}</span>
+        <span class="year">{yearName(y)}</span>
       </div>
     ))}
   </div>
