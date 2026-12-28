@@ -39,8 +39,8 @@ export function billions(value, unit) {
   if (size) while (decimals < 4 && size < 0.95 / 10 ** decimals) decimals++;
   return money(value, unit, 1e9, decimals);
 }
-// A company with under KZT 100 million in assets: billions and millions would read as zeros.
-export const isTiny = (totalAssets, unit) => Math.abs(totalAssets * unit) < 1e8;
+// A company with under KZT 1 billion in assets: billions and millions would mostly read as zeros.
+export const isTiny = (totalAssets, unit) => Math.abs(totalAssets * unit) < 1e9;
 export const millions = (value, unit) => money(value, unit, 1e6, value ? 1 : 0);
 
 // How one company's amounts are shown. `summary` is for tiles, charts and lists; `divisor` is for the full statements.

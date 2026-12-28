@@ -1,0 +1,50 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,revenue,Revenue,,,0,0
+income,item,ii,Interest income,,,5882,11768
+income,item,ie,Interest expense,,,0,-3417
+income,item,adm,Administrative expenses,,,-10788,-7727
+income,item,oth,"Other income, net",,,0,1582
+income,total,pretax,(Loss)/profit before tax,revenue+ii+ie+adm+oth,,-4906,2206
+income,item,tax,Income tax,,,0,0
+income,total,net_income,Net income,pretax+tax,,-4906,2206
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,,-4906,2206
+income,item,ni_nci,Non-controlling interests,,,0,0
+balance,heading,,Assets,,,,
+balance,item,cash,Cash and cash equivalents,,,3662,79609
+balance,item,,Other receivables,,,70000,0
+balance,item,,Income tax recoverable,,,4405,3523
+balance,item,,Other current assets,,,3590,3242
+balance,total,total_assets,Total assets,above,,81657,86374
+balance,heading,,Liabilities,,,,
+balance,item,,Trade and other payables,,,81,79
+balance,item,,Other current liabilities,,,439,252
+balance,total,total_liabilities,Total liabilities,above,,520,331
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,,106050,106050
+balance,item,,Accumulated loss,,,-24913,-20007
+balance,total,total_equity,Total equity,above,,81137,86043
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,,81657,86374
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,(Loss)/profit before tax,,,-4906,2206
+cashflow,item,,Reversal of credit losses,,,0,-1582
+cashflow,item,,Finance income,,,-5882,-11768
+cashflow,item,,Finance costs,,,0,3417
+cashflow,item,,Other receivables,,,-70000,131
+cashflow,item,,Other current assets,,,-348,-233
+cashflow,item,,Trade and other payables,,,2,5
+cashflow,item,,Other current liabilities,,,187,200
+cashflow,total,op_cf,Net cash from operating activities,above,,-80947,-7624
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,Interest received,,,5000,9983
+cashflow,item,,Interest paid,,,0,-3417
+cashflow,total,inv_cf,Net cash from investing activities,above,,5000,6566
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Loans received,,,0,1000000
+cashflow,item,,Loans repaid,,,0,-1000000
+cashflow,total,fin_cf,Net cash from financing activities,above,,0,0
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf,,-75947,-1058
+cashflow,item,ecl_cash,Effect of credit loss allowance on cash,,,0,1582
+cashflow,item,cash_begin,Cash at start of year,,,79609,79085
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change+ecl_cash,,3662,79609

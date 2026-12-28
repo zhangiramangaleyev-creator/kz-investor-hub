@@ -11,7 +11,7 @@ const px = (v: number) => (Math.abs(v) / max) * 205;
 <figure class="chart">
   <figcaption>{caption}</figcaption>
   <div class="legend">{series.map((s: any, i: number) => <span><i class={`s${i}`}></i>{s.label}</span>)}</div>
-  <div class="plot">
+  <div class="plot" style={years.length < 3 ? `grid-template-columns:repeat(${years.length},1fr)` : undefined}>
     {years.map((y: number) => (
       <div class="group">
         <div class="bars">
