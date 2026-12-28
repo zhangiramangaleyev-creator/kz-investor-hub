@@ -1051,5 +1051,238 @@
       "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ADLA/adlaf6_2025_rus.pdf" },
       "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ADLA/adlaf6_2024_rus.pdf" }
     }
+  },
+  {
+    "ticker": "FFIN",
+    "name": "Freedom Finance",
+    "legalName": "Freedom Finance JSC",
+    "alsoKnownAs": ["Фридом Финанс", "Freedom Broker", "Freedom Finance Kazakhstan"],
+    "sector": "Brokerage and banking",
+    "about": "Brokerage and financial group owned by Freedom Holding Corp. It includes Freedom Bank Kazakhstan, Freedom Life and Freedom Finance Insurance.",
+    "website": "https://almaty-ffin.kz/",
+    "unit": 1000,
+    "headline": { "key": "net_interest_income", "label": "Net interest income" },
+    "notes": [
+      "The group earns from banking, insurance and trading. Net interest income before credit losses is shown as the main income line, as for the banks on this site. Insurance revenue (KZT 187.9 billion in 2025) has its own line.",
+      "The 2025 statements moved purchases of bonds held at amortised cost from operating to investing cash flow, and changed 2024 to match. The 2023 cash flow uses the old layout, so it is not fully comparable.",
+      "The filing prints 2023 earnings per share in thousands of tenge. It is shown here in tenge."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/FFIN/ffinf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/FFIN/ffinf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/FFIN/ffinf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "ASLF",
+    "name": "Freedom Life",
+    "legalName": "Freedom Life JSC",
+    "alsoKnownAs": ["Freedom Finance Life", "Фридом Лайф", "Фридом Финанс Лайф", "Азия Life", "Asia Life"],
+    "sector": "Insurance",
+    "about": "Life insurer owned by Freedom Finance. It sells life, pension annuity, accident and travel insurance.",
+    "companyOnly": true,
+    "website": "https://ffin.life/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Insurance revenue" },
+    "notes": [
+      "The 2023 figures are the restated ones given in the 2024 statements.",
+      "Net investment income for 2023 includes foreign exchange results, to match the layout of the later years. The filing shows them on a separate line. Net income is not affected.",
+      "The 2023 cash flow statement uses a different layout, so a dash marks lines that were not given that year."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASLF/aslff6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASLF/aslff6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASLF/aslff6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "SKSL",
+    "name": "Standard Life",
+    "legalName": "Standard Life JSC",
+    "alsoKnownAs": ["Стандарт Лайф", "Стандард Лайф", "Standard Life Kazakhstan"],
+    "sector": "Insurance",
+    "bin": "070940015052",
+    "about": "Life insurer based in Almaty. It sells life, pension annuity, accident and health insurance.",
+    "companyOnly": true,
+    "website": "https://standardlife.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Insurance revenue" },
+    "notes": [
+      "The insurance business itself lost KZT 1.3 billion in 2025. The profit came from KZT 9.3 billion of investment income, mostly interest.",
+      "Insurance revenue fell 42% in 2025."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SKSL/skslf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SKSL/skslf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SKSL/skslf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "SABR",
+    "name": "Sinoasia B&R",
+    "legalName": "Sinoasia B&R Insurance Company JSC",
+    "alsoKnownAs": ["Синоазия БиЭндАр", "Синоазия", "Sinoasia", "Archimedes Kazakhstan", "Архимедес Казахстан"],
+    "sector": "Insurance",
+    "about": "General insurer covering health, property and vehicles. Bank CenterCredit owns 92% of the ordinary shares.",
+    "companyOnly": true,
+    "website": "http://www.sinoasia.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Insurance revenue" },
+    "notes": [
+      "Net income doubled in 2025, to KZT 11.3 billion.",
+      "The statements do not give earnings per share."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SABR/sabrf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SABR/sabrf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SABR/sabrf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "CSEC",
+    "name": "Centras Securities",
+    "legalName": "Centras Securities JSC",
+    "alsoKnownAs": ["Сентрас Секьюритиз", "Centras", "Сентрас"],
+    "sector": "Brokerage",
+    "about": "Broker and asset manager based in Almaty, part of the Centras group.",
+    "companyOnly": true,
+    "website": "http://www.cesec.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Fee and commission income" },
+    "notes": [
+      "Fees are shown as the main income line. In 2025 the company earned about the same from gains on its own investments (KZT 1.6 billion) as from fees."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/CSEC/csecf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/CSEC/csecf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/CSEC/csecf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "TCIB",
+    "name": "Teniz Capital",
+    "legalName": "Teniz Capital Investment Banking JSC",
+    "alsoKnownAs": ["Тениз Капитал", "Teniz Capital Investment Banking", "YURTA", "Инвестиционный Финансовый Дом YURTA", "IFDR"],
+    "sector": "Brokerage",
+    "about": "Broker, asset manager and investment bank based in Almaty. It was called Investment Financial House YURTA until 2023.",
+    "companyOnly": true,
+    "website": "https://tenizcap.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Fee and commission income" },
+    "notes": [
+      "Fees are shown as the main income line. The company also made KZT 2.2 billion from trading foreign currency in 2025.",
+      "The company's shares trade on KASE under the older code IFDR."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TCIB/tcibf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TCIB/tcibf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TCIB/tcibf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "TPIB",
+    "name": "Tencor Securities",
+    "legalName": "Tencor Securities JSC",
+    "alsoKnownAs": ["Тенкор Секьюритиз", "Tengri Partners", "Tengri Partners Investment Banking (Kazakhstan)", "Тенгри Партнерс"],
+    "sector": "Brokerage",
+    "about": "Broker and investment bank based in Almaty. Its reports for these years are under its former name, Tengri Partners Investment Banking (Kazakhstan).",
+    "website": "https://tengripartners.com/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Fee and commission income" },
+    "notes": [
+      "The auditors qualified their opinion in both the 2025 and 2024 reports. The company treats its office lease as short-term, and they could not establish whether a lease asset and debt should have been recorded.",
+      "The 2025 filing prints the change in cash with a minus sign, but its own figures only add up if it is an increase of KZT 93 million, so it is shown here as an increase."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TPIB/tpibf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TPIB/tpibf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TPIB/tpibf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "TMLZ",
+    "name": "ForteLeasing",
+    "legalName": "ForteLeasing JSC",
+    "alsoKnownAs": ["ФортеЛизинг", "Forte Leasing", "Форте Лизинг"],
+    "sector": "Leasing",
+    "about": "Leasing company owned by ForteBank.",
+    "companyOnly": true,
+    "website": "http://www.forteleasing.kz/",
+    "unit": 1000,
+    "headline": { "key": "net_interest_income", "label": "Net interest income" },
+    "notes": [
+      "Net interest income before credit losses is shown as the main income line, because leasing income is a form of interest.",
+      "Leases to customers grew from KZT 16.7 billion at the end of 2023 to KZT 42.6 billion at the end of 2025, funded mostly by loans. This is why operating cash flow is negative."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TMLZ/tmlzf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TMLZ/tmlzf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/TMLZ/tmlzf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "LZGR",
+    "name": "Leasing Group",
+    "legalName": "Leasing Group JSC",
+    "alsoKnownAs": ["Лизинг Групп", "Лизинг Груп"],
+    "sector": "Leasing",
+    "about": "Leasing company based in Almaty. It leases vehicles, machinery and equipment, and since 2023 also offers Islamic leasing.",
+    "companyOnly": true,
+    "website": "https://lease.kz/",
+    "unit": 1000,
+    "headline": { "key": "net_interest_income", "label": "Net interest income" },
+    "notes": [
+      "Net interest income before credit losses is shown as the main income line, because leasing income is a form of interest. It includes income from and costs of Islamic finance.",
+      "The 2024 operating cash flow comes from the 2025 statements. The 2024 report prints a different figure that does not match its own lines."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LZGR/lzgrf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LZGR/lzgrf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/LZGR/lzgrf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "KZIK",
+    "name": "Kazakhstan Housing Company",
+    "legalName": "Kazakhstan Housing Company JSC",
+    "alsoKnownAs": ["Казахстанская Жилищная Компания", "Қазақстандық тұрғын үй компаниясы", "КЖК", "KHC", "Kazakhstan Mortgage Company", "Казахстанская Ипотечная Компания"],
+    "sector": "Housing finance",
+    "bin": "001240001720",
+    "about": "State-owned housing finance company, part of Baiterek National Investment Holding. It leases and funds housing, and guarantees that apartment buildings under construction will be finished.",
+    "companyOnly": true,
+    "website": "https://khc.kz/",
+    "unit": 1000,
+    "headline": { "key": "net_interest_income", "label": "Net interest income" },
+    "notes": [
+      "Net interest income before credit losses is shown as the main income line, as for the banks on this site.",
+      "Income tax was KZT 17.5 billion in 2025. In 2024 and 2023 it was a small gain instead of a cost.",
+      "The statements do not give earnings per share."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZIK/kzikf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZIK/kzikf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KZIK/kzikf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "FHRP",
+    "name": "Respublika Financial Holding",
+    "legalName": "Respublika Financial Holding JSC",
+    "alsoKnownAs": ["Финансовый Холдинг Республика", "Республика", "Respublika"],
+    "sector": "Investment holding",
+    "bin": "170340006637",
+    "about": "Investment company that owns four software developers in Kazakhstan and Kyrgyzstan.",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": { "key": "investment_gains", "label": "Net gains on investments" },
+    "notes": [
+      "The company has no sales revenue. Gains on its investments are shown as the main income line. Most of these come from estimates of what its companies are worth, not from selling them.",
+      "The four companies it owns are shown as investments, so their own sales and costs are not included here."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/FHRP/fhrpf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/FHRP/fhrpf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/FHRP/fhrpf6_2024_rus.pdf" }
+    }
   }
 ]

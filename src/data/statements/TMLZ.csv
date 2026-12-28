@@ -1,0 +1,82 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,,Interest income from leasing,,9314133,5642071,3472914
+income,item,,Other interest income,,86123,3055,66592
+income,item,,Interest expense on loans,,-5091000,-2929116,-1553788
+income,item,,Other interest expense,,-32133,1022,-6323
+income,total,net_interest_income,Net interest income before credit losses,above,4277123,2717032,1979395
+income,item,ecl,Credit losses,,-20286,107187,-1980
+income,total,nii_after,Net interest income,net_interest_income+ecl,4256837,2824219,1977415
+income,heading,,Other income,,,,
+income,item,,Operating lease income,,87343,34722,38872
+income,item,,Income from sale of investment property,,436906,0,0
+income,item,,Other income,,160216,334966,230784
+income,total,other_income,Total other income,above,684465,369688,269656
+income,heading,,Operating expenses,,,,
+income,item,,Staff costs,,-1084795,-744631,-593437
+income,item,,Depreciation and amortisation,,-101480,-63841,-45584
+income,item,,Net foreign exchange loss,,-5839,-13,0
+income,item,,Other impairment,,0,0,-18875
+income,item,,Loss on initial recognition of receivables,,-133847,0,0
+income,item,,Other operating expenses,,-278460,-216712,-150888
+income,total,expenses,Total operating expenses,above,-1604421,-1025197,-808784
+income,total,pretax,Profit before tax,nii_after+other_income+expenses,3336881,2168710,1438287
+income,item,tax,Income tax,,6908,26570,1618
+income,total,net_income,Net income,pretax+tax,3343789,2195280,1439905
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,3343789,2195280,1439905
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (KZT),,733.29,1407.23,923.02
+balance,heading,,Assets,,,,
+balance,item,cash,Cash and cash equivalents,,1544371,571904,357130
+balance,item,,Net investment in finance leases,,42574079,27966974,16697870
+balance,item,,Assets to be leased out,,1311468,0,0
+balance,item,,Advances paid for equipment,,1435796,2804143,1745103
+balance,item,,Recoverable VAT and other taxes,,2734050,1677443,1022551
+balance,item,,Investment property,,1421,34190,43283
+balance,item,,"Property, equipment and right-of-use assets",,226702,104473,35773
+balance,item,,Intangible assets,,5683,219,478
+balance,item,,Current tax assets,,73022,24392,41339
+balance,item,,Deferred tax assets,,72267,65359,28331
+balance,item,,Other assets,,1952161,691097,350294
+balance,total,total_assets,Total assets,above,51931020,33940194,20322152
+balance,heading,,Liabilities,,,,
+balance,item,,Due to credit institutions,,35501622,23670559,12397662
+balance,item,,Advances received,,598369,898795,837948
+balance,item,,Other liabilities,,369064,252664,163646
+balance,total,total_liabilities,Total liabilities,above,36469055,24822018,13399256
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,4684113,1684113,1684113
+balance,item,,Retained earnings,,10777852,7434063,5238783
+balance,total,total_equity,Total equity,above,15461965,9118176,6922896
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,51931020,33940194,20322152
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Interest received,,9174579,5475157,3401823
+cashflow,item,,Interest paid,,-5054025,-2765388,-1523377
+cashflow,item,,Operating lease income received,,82288,40832,46751
+cashflow,item,,Received from sale of investment property,,472709,8393,0
+cashflow,item,,Other income received,,160216,326573,230480
+cashflow,item,,Staff costs paid,,-1063228,-759497,-560671
+cashflow,item,,Other operating expenses paid,,-264692,-174194,-132403
+cashflow,item,,Change in net investment in finance leases,,-15523764,-10994033,-5579139
+cashflow,item,,Change in assets to be leased out,,-1311468,0,0
+cashflow,item,,Change in recoverable VAT and other taxes,,-1056607,-654892,-427488
+cashflow,item,,Change in advances paid,,1368347,-1059040,-1398871
+cashflow,item,,Change in other assets,,-274911,-337748,181510
+cashflow,item,,Change in advances received,,-300426,60847,576355
+cashflow,item,,Change in other liabilities,,-4803,15874,-7211
+cashflow,total,op_cf,Net cash from operating activities,above,-13595785,-10817116,-5192241
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,Purchase of property and equipment,,-96225,-8997,-15164
+cashflow,total,inv_cf,Net cash from investing activities,above,-96225,-8997,-15164
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Loans received,,32876373,25151057,11134489
+cashflow,item,,Loans repaid,,-21082285,-14041888,-6097947
+cashflow,item,,Shares issued,,3000000,0,0
+cashflow,item,,Lease payments,,-123760,-67333,-29149
+cashflow,total,fin_cf,Net cash from financing activities,above,14670328,11041836,5007393
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf,978318,215723,-200012
+cashflow,item,fx,Effect of exchange rate changes,,-5860,22,0
+cashflow,item,ecl_cash,Effect of credit loss allowance on cash,,10,-971,3470
+cashflow,item,cash_begin,Cash at start of year,,571904,357130,553671
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change+fx+ecl_cash,1544371,571904,357130

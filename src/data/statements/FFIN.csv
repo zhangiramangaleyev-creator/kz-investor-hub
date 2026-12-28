@@ -1,0 +1,121 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,,Interest income (effective interest method),,223384207,152819671,103100393
+income,item,,Other interest income,,78341723,166019609,152949183
+income,item,,Interest expense,,-188804314,-213807803,-181923335
+income,total,net_interest_income,Net interest income before credit losses,above,112921616,105031477,74126241
+income,item,ecl,Credit losses,,-13289490,-15880063,-13935318
+income,total,nii_after,Net interest income,net_interest_income+ecl,99632126,89151414,60190923
+income,heading,,Insurance,,,,
+income,item,,Insurance revenue,,187933063,179399381,68673581
+income,item,,Insurance service expenses,,-167066097,-156139499,-54275359
+income,item,,Net result from reinsurance contracts,,-6173777,-4472359,-3377252
+income,total,insurance_result,Insurance service result,above,14693189,18787523,11020970
+income,item,,Insurance finance expenses,,-16064748,-19865988,-4868730
+income,item,,Reinsurance finance income,,45766,117389,31859
+income,total,insurance_net,Insurance result after finance expenses,above,-1325793,-961076,6184099
+income,heading,,Fees and other income,,,,
+income,item,,Fee and commission income,,24544523,16772512,26621780
+income,item,,Fee and commission expense,,-50158595,-8481623,-13569115
+income,item,,Net (loss)/gain on financial assets through other comprehensive income,,-996919,1066259,6937970
+income,item,,Net gain/(loss) on financial assets at fair value through profit or loss,,27210559,36705324,-20060402
+income,item,,Net foreign exchange gain,,30136565,19840303,38033521
+income,item,,Compensation for losses,,17140283,0,0
+income,item,,Loss on derecognition of financial assets,,-6059865,0,0
+income,item,,Dividend income,,2075510,2122225,1464439
+income,item,,Other income,,1222231,297610,515352
+income,total,other_income,Total fees and other income,above,45114292,68322610,39943545
+income,heading,,Operating expenses,,,,
+income,item,,Operating expenses,,-94838799,-76116150,-48686935
+income,item,,Other expenses,,-503942,0,0
+income,total,expenses,Total operating expenses,above,-95342741,-76116150,-48686935
+income,total,pretax,Profit before tax,nii_after+insurance_net+other_income+expenses,48077884,80396798,57631632
+income,item,tax,Income tax,,-9965317,-1308502,-787908
+income,total,net_income,Net income,pretax+tax,38112567,79088296,56843724
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,38112567,79088296,56843724
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (KZT),,2587,6132,4780
+balance,heading,,Assets,,,,
+balance,item,cash,Cash and cash equivalents,,407738013,275797979,236278909
+balance,item,,Due from financial institutions,,50125691,47518955,45803762
+balance,item,,Derivative financial assets,,0,397649,0
+balance,item,,Financial assets at fair value through profit or loss,,649881760,1325981948,1428997529
+balance,item,,Debt securities at amortised cost,,470088657,254009792,101521611
+balance,item,,Financial assets through other comprehensive income,,349183709,284912362,169669055
+balance,item,,Loans to customers,,996238393,766625863,608445229
+balance,item,,Receivables,,5175282,4881484,3758185
+balance,item,,Claims on a microfinance organisation,,9627264,0,0
+balance,item,,Reinsurance contract assets,,3284967,2224898,1508300
+balance,item,,Insurance contract assets,,185834,31930,347885
+balance,item,,Current tax assets,,1061947,352250,259820
+balance,item,,Deferred tax assets,,1717995,0,0
+balance,item,,Right-of-use assets,,4811286,6608926,6152073
+balance,item,,Property and equipment,,46336447,29536533,15719348
+balance,item,,Intangible assets,,16668708,9373442,5091052
+balance,item,,Goodwill,,739520,739520,739520
+balance,item,,Other assets,,10422375,7751476,5984992
+balance,total,total_assets,Total assets,above,3023287848,3016745007,2630277270
+balance,heading,,Liabilities,,,,
+balance,item,,Derivative financial liabilities,,101039,14365,373717
+balance,item,,Repurchase agreements,,501054035,1128966633,1281048382
+balance,item,,Customer accounts,,1510368439,1082643374,750478105
+balance,item,,Due to financial institutions,,63199834,26535020,21822653
+balance,item,,Trade payables,,1214436,1370948,1646224
+balance,item,,Reinsurance contract liabilities,,25564,23175,172687
+balance,item,,Insurance contract liabilities,,276782989,186737690,96472257
+balance,item,,Liability to mortgage organisation,,263076372,248307105,224613598
+balance,item,,Lease liabilities,,6099938,7583540,6518954
+balance,item,,Current tax liabilities,,280639,0,0
+balance,item,,Deferred tax liabilities,,705154,1421774,1245661
+balance,item,,Other liabilities,,19354709,15533737,7798728
+balance,total,total_liabilities,Total liabilities,above,2642263148,2699137361,2392190966
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,128014819,103510819,98510824
+balance,item,,Additional paid-in capital,,11406927,11406927,11406927
+balance,item,,Fair value reserve,,3271322,3153163,2793565
+balance,item,,Other reserves,,1260203,142659,117516
+balance,item,,Retained earnings,,237071429,199394078,125257472
+balance,total,total_equity,Total equity,above,381024700,317607646,238086304
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,3023287848,3016745007,2630277270
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Profit before tax,,48077884,80396798,57631632
+cashflow,item,,Adjustments for non-cash items and interest,,-45665719,-81926194,-61348813
+cashflow,item,,Change in due from financial institutions,,-3725350,721618,5377
+cashflow,item,,Change in financial assets at fair value through profit or loss,,613436570,134559153,-580397343
+cashflow,item,,Change in debt securities at amortised cost,,,,-93400381
+cashflow,item,,Change in loans to customers,,-233363163,-170774036,-319821543
+cashflow,item,,Change in receivables,,484193,1582564,-2064820
+cashflow,item,,Change in insurance and reinsurance contract assets,,-1006817,-748721,1369873
+cashflow,item,,Change in other assets,,-573857,-2316912,-1671154
+cashflow,item,,Change in derivatives,,78081,574009,393726
+cashflow,item,,Change in repurchase agreements,,-626536724,-153322097,743553987
+cashflow,item,,Change in customer accounts,,408958628,278684358,127303874
+cashflow,item,,Change in due to financial institutions,,36238438,4395950,-174474
+cashflow,item,,Change in trade payables,,-171846,-348897,830862
+cashflow,item,,Change in liability to mortgage organisation,,14769267,23693507,76707045
+cashflow,item,,Change in insurance and reinsurance contract liabilities,,74647974,70873110,26577734
+cashflow,item,,Change in other liabilities,,3003890,6218435,3638832
+cashflow,item,,Interest received,,288952154,302850488,
+cashflow,item,,Interest paid,,-185248572,-210650871,
+cashflow,item,,Dividends received,,2150737,2122225,
+cashflow,item,,Income tax paid,,-12445601,-1132639,-90917
+cashflow,total,op_cf,Net cash from operating activities,above,382060167,285451848,-20956503
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,"Purchase of property, equipment and intangible assets",,-31486878,-21372868,-9873339
+cashflow,item,,Sale of property and equipment,,382180,9432,9036
+cashflow,item,,Purchase of financial assets through other comprehensive income,,-317508011,-254946863,-134170394
+cashflow,item,,Sale of financial assets through other comprehensive income,,257733848,159001237,119547329
+cashflow,item,,Purchase of debt securities at amortised cost,,-193500309,-139616839,
+cashflow,item,,Purchase of Freedom Finance Insurance,,0,0,-5988020
+cashflow,total,inv_cf,Net cash from investing activities,above,-284379170,-256925901,-30475388
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Repayment of lease liabilities,,-2291057,-2616602,-1997939
+cashflow,item,,Shares issued,,24504000,4999995,25988027
+cashflow,item,,Dividends paid,,0,-4800000,0
+cashflow,total,fin_cf,Net cash from financing activities,above,22212943,-2416607,23990088
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf,119893940,26109340,-27441803
+cashflow,item,fx,Effect of exchange rate changes,,12157014,13409730,372236
+cashflow,item,ecl_cash,Effect of credit loss allowance on cash,,-110920,0,0
+cashflow,item,cash_begin,Cash at start of year,,275797979,236278909,263348476
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change+fx+ecl_cash,407738013,275797979,236278909
