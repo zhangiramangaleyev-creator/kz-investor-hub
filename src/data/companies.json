@@ -653,5 +653,171 @@
       "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/NRBN/nrbnf6_2025_cons_rus.pdf" },
       "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/NRBN/nrbnf6_2024_cons_rus.pdf" }
     }
+  },
+  {
+    "ticker": "SHZN",
+    "name": "ShalkiyaZinc",
+    "legalName": "ShalkiyaZinc LTD JSC",
+    "alsoKnownAs": ["ШалкияЦинк", "ШалқияЦинк", "Shalkiya Zinc", "Shalkiya"],
+    "sector": "Metals",
+    "bin": "010440003931",
+    "about": "Developer of the Shalkiya zinc and lead deposit in the Kyzylorda region, owned by the state mining company Tau-Ken Samruk.",
+    "companyOnly": true,
+    "website": "https://zinc.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "ShalkiyaZinc is still building its mine and processing plant, so its statements report no revenue. Its running costs are shown as losses.",
+      "The 2025 loss includes a KZT 10.5 billion write-down of assets.",
+      "The auditors warn of material uncertainty about whether the company can keep operating without further funding, in both the 2025 and 2024 reports."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SHZN/shznf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SHZN/shznf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SHZN/shznf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "CRMG",
+    "name": "Crystal Management",
+    "legalName": "Crystal Management JSC",
+    "alsoKnownAs": ["Кристалл Менеджмент", "Kristall Management"],
+    "sector": "Power generation",
+    "about": "Electricity producer with a gas-fired power plant at the Akshabulak field in the Kyzylorda region. It also produces oil at the Karakol field.",
+    "website": "http://www.crystal-management.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The auditors qualified their opinion in every year shown. Plant and equipment was not revalued on time, and no provision was made for the future cost of dismantling the power plant. They could not work out the effect on the figures.",
+      "The auditors also warn of material uncertainty about whether the company can keep operating, because at the end of 2025 its short-term debts were KZT 26.9 billion more than its short-term assets.",
+      "KASE's file named as the 2024 report is actually the 2023 report, so the 2023 figures come straight from that year's statements.",
+      "The statements do not give earnings per share."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Kazakh)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/CRMG/crmgf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Kazakh)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/CRMG/crmgf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Audited consolidated statements for 2023 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/CRMG/crmgf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "AMAN",
+    "name": "Altay Resources",
+    "legalName": "Altay Resources JSC",
+    "alsoKnownAs": ["Алтай Ресорсиз", "Altai Resources"],
+    "sector": "Oil and gas",
+    "about": "Oil producer at the Vostochny Akzhar block in the Aktobe region.",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The 2025 statements corrected errors in 2024, turning a reported loss of KZT 0.5 billion into a profit of KZT 4.4 billion. The corrected 2024 figures are shown here.",
+      "The 2023 figures are from the 2024 statements and were not corrected line by line. The correction lowered equity at the end of 2023 from KZT 58.5 billion to KZT 52.2 billion, so 2023 is not fully comparable.",
+      "Most of the 2025 profit does not come from selling oil. Accounting entries on loans to related companies added KZT 11.5 billion to finance income and KZT 10.8 billion to impairment losses.",
+      "The auditors warn of material uncertainty about whether the company can keep operating, in both the 2025 and 2024 reports."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AMAN/amanf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AMAN/amanf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AMAN/amanf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "AAFD",
+    "name": "AsiaAgroFood",
+    "legalName": "AsiaAgroFood JSC",
+    "alsoKnownAs": ["АзияАгроФуд", "Asia Agro Food"],
+    "sector": "Food and drinks",
+    "about": "Producer of flour, corn starch, glucose syrup and animal feed in the Almaty region.",
+    "website": "https://aaf.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Profit rose in 2025 although operating profit fell, because net finance costs turned into net finance income."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AAFD/aafdf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AAFD/aafdf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AAFD/aafdf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "AMXP",
+    "name": "Asker Munai Exploration",
+    "legalName": "Asker Munai Exploration JSC",
+    "alsoKnownAs": ["Аскер Мунай Эксплорэйшн", "Асқер Мұнай", "Asker Munay"],
+    "sector": "Oil and gas",
+    "about": "Oil company developing the Burbaital field in the Atyrau region.",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The statements report no revenue. Money from selling test oil (KZT 0.9 billion in 2025) is deducted from exploration costs and appears in the cash flow statement.",
+      "The company owes KZT 23.3 billion more than it owns, so equity is negative.",
+      "The auditors warn of material uncertainty about whether the company can keep operating without support from its owners, in both the 2025 and 2024 reports.",
+      "Much of the change in results from year to year comes from exchange rate movements on the company's debt."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AMXP/amxpf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AMXP/amxpf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AMXP/amxpf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "ALTV",
+    "name": "AlmaTel Kazakhstan",
+    "legalName": "Alma Telecommunications Kazakhstan JSC",
+    "alsoKnownAs": ["Алма Телекоммуникейшнс Казахстан", "АлмаТел", "AlmaTV", "Alma TV", "Алма ТВ"],
+    "sector": "Telecommunications",
+    "about": "Provider of internet, cable and satellite television across Kazakhstan.",
+    "website": "https://alma.plus/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The auditors qualified their opinion in 2025 and 2024. Share capital was formed partly by revaluing intangible assets, which the accounting rules do not allow. Share capital and other losses should each be KZT 31.4 billion smaller. Total equity would not change.",
+      "The filing prints the 2023 impairment line as a loss, but its own totals only add up if it is a gain of KZT 0.15 billion, so it is shown here as a gain."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ALTV/altvf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ALTV/altvf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ALTV/altvf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "ASTL",
+    "name": "Astel",
+    "legalName": "ASTEL JSC",
+    "alsoKnownAs": ["АСТЕЛ", "ASTEL"],
+    "sector": "Telecommunications",
+    "about": "Provider of data, internet and telephone services, based in Almaty.",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The 2025 and 2024 figures are for the company alone. The 2023 figures also include subsidiaries, which Astel has since closed, sold or given away.",
+      "The statements do not give an operating profit figure."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASTL/astlf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASTL/astlf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASTL/astlf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "ULBS",
+    "name": "Ulmus Besshoky",
+    "legalName": "ULMUS BESSHOKY JSC",
+    "alsoKnownAs": ["Улмус Бесшокы", "Ұлмұс Бесшоқы", "Besshoky"],
+    "sector": "Metals",
+    "about": "Explorer for non-ferrous and precious metals at the Besshoky area in the Karaganda region, majority-owned by Bai Tau Minerals.",
+    "companyOnly": true,
+    "website": "https://baitauminerals.com/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Ulmus Besshoky is still exploring and has no revenue yet."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ULBS/ulbsf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ULBS/ulbsf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ULBS/ulbsf6_2024_rus.pdf" }
+    }
   }
 ]
