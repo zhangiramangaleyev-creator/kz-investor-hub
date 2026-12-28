@@ -130,6 +130,12 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
 .download { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 20px; }
 .prose h2 { margin-top: 32px; }
 
+.pager { display: flex; align-items: center; gap: 16px; }
+.pager[hidden] { display: none; }
+.pager button { min-height: 44px; padding: 0 18px; border: 1px solid var(--navy); border-radius: 4px; background: #fff; color: var(--navy); font: inherit; font-weight: 600; cursor: pointer; }
+.pager button:hover:enabled { background: var(--tint); }
+.pager button:disabled { opacity: 0.4; cursor: default; }
+#company-list:focus { outline: none; }
 @media (max-width: 900px) {
   .top nav { order: 3; flex-basis: 100%; }
 }
