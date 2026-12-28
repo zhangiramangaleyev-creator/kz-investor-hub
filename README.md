@@ -33,3 +33,5 @@ npm run dev
 `unit` in `companies.json` says what the figures are in: `1000` for thousands of tenge, `1000000` for millions.
 
 Companies that report in US dollars have `"currency": "USD"`. A company whose year ends on 31 March has `"yearEnd": "31 March"`: its year to March 2026 goes in the `2025` column.
+
+If a company has no report for a year, leave that year blank in the CSV, leave it out of `sources`, and give the reason in `missing`, such as `"missing": { "2025": "No annual report found" }`.

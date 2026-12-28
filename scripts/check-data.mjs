@@ -20,6 +20,13 @@ for (const c of companies) {
     if (!(Math.abs(a - b) <= 3)) errors.push(`${c.ticker} ${what}: expected ${a}, found ${b}`);
   };
   for (const y of YEARS) {
+    if (!c.sources[y]) {
+      // A year without a report needs an explanation, and must not carry figures.
+      checks++;
+      if (!c.missing?.[y]) errors.push(`${c.ticker} ${y}: no source link and no reason given`);
+      if (rows.some((r) => r.values[y] != null)) errors.push(`${c.ticker} ${y}: figures without a source`);
+      continue;
+    }
     const byKey = Object.fromEntries(rows.filter((r) => r.key).map((r) => [r.key, r.values[y]]));
     for (const st of ['income', 'balance', 'cashflow']) {
       let sum = 0;

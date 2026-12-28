@@ -1455,5 +1455,155 @@
         "url": "https://kase.kz/uploads/kasef6_2023_cons_eng_ba22cad9b2.pdf"
       }
     }
+  },
+  {
+    "ticker": "TRRX",
+    "name": "Terrox Metals",
+    "legalName": "Terrox Metals JSC",
+    "alsoKnownAs": [
+      "Террокс Металс",
+      "Terrox"
+    ],
+    "sector": "Metals",
+    "bin": "250740032271",
+    "about": "Early-stage mineral exploration company based in Astana.",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": {
+      "key": "revenue",
+      "label": "Revenue"
+    },
+    "notes": [
+      "The company was registered on 29 July 2025, so its first report covers only five months.",
+      "It is still exploring and has no sales. The small profit comes from finance income.",
+      "The report's cash flow leaves KZT 363 thousand unexplained. That equals the income tax prepaid on the balance sheet. It has its own line here so that the totals add up."
+    ],
+    "sources": {
+      "2025": {
+        "label": "Audited statements for 29 July to 31 December 2025 (in Russian)",
+        "publisher": "KASE",
+        "url": "https://kase.kz/files/emitters/TRRX/trrxf6_2025_rus.pdf"
+      }
+    },
+    "missing": {
+      "2024": "The company did not exist yet.",
+      "2023": "The company did not exist yet."
+    }
+  },
+  {
+    "ticker": "ALMT",
+    "name": "AltaMet Minerals",
+    "legalName": "AltaMet Minerals JSC",
+    "alsoKnownAs": [
+      "Алтамет Минералс",
+      "AltaMet"
+    ],
+    "sector": "Metals",
+    "bin": "191140023190",
+    "about": "Early-stage mineral exploration company based in Almaty.",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": {
+      "key": "revenue",
+      "label": "Revenue"
+    },
+    "notes": [
+      "The company is still exploring and has no sales.",
+      "The auditors say there is significant doubt about whether the company can keep operating.",
+      "Shareholder funding of KZT 203 million in 2025 makes up most of its assets."
+    ],
+    "sources": {
+      "2025": {
+        "label": "Audited statements for 2025 (in Russian)",
+        "publisher": "KASE",
+        "url": "https://kase.kz/files/emitters/ALMT/almtf6_2025_rus.pdf"
+      },
+      "2024": {
+        "label": "Comparative figures in the 2025 statements (in Russian)",
+        "publisher": "KASE",
+        "url": "https://kase.kz/files/emitters/ALMT/almtf6_2025_rus.pdf"
+      }
+    },
+    "missing": {
+      "2023": "No annual report found on KASE. The company became a joint-stock company in 2025."
+    }
+  },
+  {
+    "ticker": "EXPA",
+    "name": "Green Power Generation",
+    "legalName": "Green Power Generation JSC",
+    "alsoKnownAs": [
+      "Грин Пауэр Генерейшн",
+      "GPG"
+    ],
+    "sector": "Power generation",
+    "bin": "160840008174",
+    "about": "Almaty company that plans to produce electricity. It had not started doing so by the end of 2024.",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": {
+      "key": "revenue",
+      "label": "Revenue"
+    },
+    "notes": [
+      "The company has no sales yet. Its only regular income in these years was interest.",
+      "The auditors qualified their opinion on the 2024 report because it does not name the person who ultimately controls the company.",
+      "They also say there is significant doubt about whether the company can keep operating.",
+      "The statements do not give earnings per share."
+    ],
+    "sources": {
+      "2024": {
+        "label": "Audited statements for 2024 (in Russian)",
+        "publisher": "KASE",
+        "url": "https://kase.kz/files/emitters/EXPA/expaf6_2024_rus.pdf"
+      },
+      "2023": {
+        "label": "Comparative figures in the 2024 statements (in Russian)",
+        "publisher": "KASE",
+        "url": "https://kase.kz/files/emitters/EXPA/expaf6_2024_rus.pdf"
+      }
+    },
+    "missing": {
+      "2025": "No audited annual report found on KASE."
+    }
+  },
+  {
+    "ticker": "SAS_",
+    "name": "S.A.S.",
+    "legalName": "S.A.S. JSC",
+    "alsoKnownAs": [
+      "САС",
+      "С.А.С.",
+      "SAS"
+    ],
+    "sector": "Real estate",
+    "bin": "031240000532",
+    "about": "Almaty company that rents out offices, shops and warehouses.",
+    "unit": 1000,
+    "headline": {
+      "key": "revenue",
+      "label": "Revenue"
+    },
+    "notes": [
+      "The company owes KZT 5.1 billion more than it owns, so equity is negative.",
+      "The auditors say there is significant doubt about whether the company can keep operating, in both the 2024 and 2023 reports.",
+      "It repaid KZT 7.7 billion of loans in 2024, and received KZT 9.2 billion in advances that year.",
+      "The filing prints earnings per share in thousands of tenge. They are shown here in tenge."
+    ],
+    "sources": {
+      "2024": {
+        "label": "Audited consolidated statements for 2024 (in Russian)",
+        "publisher": "KASE",
+        "url": "https://kase.kz/files/emitters/SAS_/sas_f6_2024_cons_rus.pdf"
+      },
+      "2023": {
+        "label": "Comparative figures in the 2024 statements (in Russian)",
+        "publisher": "KASE",
+        "url": "https://kase.kz/files/emitters/SAS_/sas_f6_2024_cons_rus.pdf"
+      }
+    },
+    "missing": {
+      "2025": "No audited annual report found on KASE."
+    }
   }
 ]

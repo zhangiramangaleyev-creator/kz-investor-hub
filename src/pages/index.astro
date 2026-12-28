@@ -23,15 +23,15 @@ const year = YEARS[0];
         <tbody>
           {companies.map((c) => (
             <tr>
-              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{c.yearEnd && `, year to ${yearName(c, year)}`}</span></th>
+              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{c.yearEnd && `, year to ${yearName(c, year)}`}{c.years[0] !== year && `, ${c.years[0]} figures`}</span></th>
               <td>{c.sector}</td>
-              <td class="n">{listAmount(c, c.get('net_income', year))}</td>
+              <td class="n">{listAmount(c, c.get('net_income', c.years[0]))}</td>
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-    <p>This first version covers {companies.length} companies. Those that report in US dollars are shown in millions of dollars (US$m). <a href={link('about.html')}>See where the figures come from</a>.</p>
+    <p>This first version covers {companies.length} companies. Those that report in US dollars are shown in millions of dollars (US$m), and those without a 2025 report show their latest year. <a href={link('about.html')}>See where the figures come from</a>.</p>
   </section>
 
   <section class="wrap two">
