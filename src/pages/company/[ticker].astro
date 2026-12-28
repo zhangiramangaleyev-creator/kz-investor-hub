@@ -2,13 +2,15 @@
 import Layout from '../../layouts/Layout.astro';
 import Columns from '../../components/Columns.astro';
 import { companies, link } from '../../lib/companies';
-import { YEARS, billions, money, perShare, change } from '../../lib/statements.mjs';
+import { YEARS, billions, millions, isTiny, money, perShare, change } from '../../lib/statements.mjs';
 
 export function getStaticPaths() {
   return companies.map((c) => ({ params: { ticker: c.ticker.toLowerCase() }, props: { ticker: c.ticker } }));
 }
 const c = companies.find((x) => x.ticker === Astro.props.ticker)!;
 const [now, before] = YEARS;
+const tiny = isTiny(c.get('total_assets', now), c.unit);
+const size = tiny ? 'KZT million' : 'KZT bn';
 const series = (key: string, label: string) => ({ label, values: Object.fromEntries(YEARS.map((y) => [y, c.get(key, y)])) });
 const old = [...YEARS].reverse();
 const tiles = [
@@ -42,16 +44,16 @@ const statements = [
         return (
           <div>
             <dt>{label}</dt>
-            <dd><b>{billions(c.get(key, now), c.unit)}</b> KZT bn</dd>
+            <dd><b>{(tiny ? millions : billions)(c.get(key, now), c.unit)}</b> {size}</dd>
             {d && <dd class="delta">{d.text} from {before}</dd>}
           </div>
         );
       })}
     </dl>
     <div class="charts">
-      <Columns caption={`${c.headline.label} and net income, KZT bn`} unit={c.unit} years={old}
+      <Columns caption={`${c.headline.label} and net income, ${size}`} unit={c.unit} tiny={tiny} years={old}
         series={[series(c.headline.key, c.headline.label), series('net_income', 'Net income')]} />
-      <Columns caption="What it owns and owes, KZT bn" unit={c.unit} years={old}
+      <Columns caption={`What it owns and owes, ${size}`} unit={c.unit} tiny={tiny} years={old}
         series={[series('total_assets', 'Total assets'), series('total_liabilities', 'Total liabilities')]} />
     </div>
     {c.notes.length > 0 && <div class="notes"><h3>Reading these figures</h3><ul>{c.notes.map((n) => <li>{n}</li>)}</ul></div>}
@@ -66,7 +68,7 @@ const statements = [
     {statements.map(([id, name, period]) => (
       <div class="panel" id={id} aria-labelledby={`h-${id}`}>
         <h2 id={`h-${id}`}>{name}</h2>
-        <p>{period}, {c.companyOnly ? 'company only' : 'consolidated'}, KZT millions. Costs and cash paid out are in brackets.</p>
+        <p>{period}, {c.companyOnly ? 'company only' : 'consolidated'}, KZT {tiny ? 'thousands' : 'millions'}. Costs and cash paid out are in brackets.</p>
         <div class="scroll" tabindex="0" role="group" aria-labelledby={`h-${id}`}>
           <table class="statement">
             <thead><tr><th scope="col">Line</th>{YEARS.map((y) => <th scope="col" class="n">{y}</th>)}</tr></thead>
@@ -76,7 +78,7 @@ const statements = [
                   <tr class="heading"><th scope="colgroup" colspan="4">{r.label}</th></tr>
                 ) : (
                   <tr class={r.type}><th scope="row">{r.label}</th>
-                    {YEARS.map((y) => <td class="n">{r.type === 'per_share' ? perShare(r.values[y]) : money(r.values[y], c.unit)}</td>)}
+                    {YEARS.map((y) => <td class="n">{r.type === 'per_share' ? perShare(r.values[y]) : money(r.values[y], c.unit, tiny ? 1e3 : 1e6)}</td>)}
                   </tr>
                 )
               )}

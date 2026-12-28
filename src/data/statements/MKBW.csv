@@ -1,0 +1,97 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,revenue,Revenue,,12452017,13891564,21462889
+income,item,,Cost of sales,,-9150107,-9510464,-16123812
+income,total,gross_profit,Gross profit,above,3301910,4381100,5339077
+income,item,,Selling expenses,,-1118462,-937784,-1324310
+income,item,,Administrative expenses,,-1387421,-1313889,-924767
+income,item,,Expected credit losses,,0,-3524,8854
+income,item,,Other operating income,,291270,300430,238564
+income,item,,Other operating expenses,,-45594,-44758,-9546
+income,total,operating_profit,Operating profit,above,1041703,2381575,3327872
+income,item,,Finance income,,327614,5770,10515
+income,item,,Finance costs,,-466111,-649463,-1654111
+income,item,,Foreign exchange gain/(loss),,-95773,11681,6328
+income,total,pretax,Profit before tax,above,807433,1749563,1690604
+income,item,tax,Income tax,,-445090,-578695,-479029
+income,total,net_income,Net income,above,362343,1170868,1211575
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,362343,1170868,1211575
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (KZT),,3623,11709,12116
+balance,heading,,Current assets,,,,
+balance,item,cash,Cash and cash equivalents,,14686,80483,53684
+balance,item,,Loans given,,18767495,18756137,19613037
+balance,item,,Trade and other receivables,,1012021,766284,715655
+balance,item,,Advances paid,,906152,470651,635896
+balance,item,,Inventories,,1403271,1512888,1540636
+balance,item,,Prepaid income tax,,423330,205540,498265
+balance,item,,Other current assets,,154987,2751,2577
+balance,total,current_assets,Total current assets,above,22681942,21794734,23059750
+balance,heading,,Non-current assets,,,,
+balance,item,,"Property, plant and equipment",,3938769,4964392,5144207
+balance,item,,Mining assets,,1156892,730576,1101927
+balance,item,,Intangible assets,,11687,21846,27322
+balance,item,,Right-of-use assets,,201726,213763,225800
+balance,item,,Restricted cash,,0,0,74580
+balance,item,,Other non-current assets,,52794,55047,85797
+balance,total,noncurrent_assets,Total non-current assets,above,5361868,5985624,6659633
+balance,total,total_assets,Total assets,current_assets+noncurrent_assets,28043810,27780358,29719383
+balance,heading,,Current liabilities,,,,
+balance,item,,Borrowings,,2117066,3474480,6806226
+balance,item,,Trade and other payables,,4761936,3286948,3441416
+balance,item,,Contract liabilities to customers,,3534101,3288837,2049479
+balance,item,,Lease liabilities,,34102,32283,34457
+balance,item,,Employee benefits,,41537,36826,30078
+balance,item,,Other current non-financial liabilities,,629260,945376,1220690
+balance,total,current_liabilities,Total current liabilities,above,11118002,11064750,13582346
+balance,heading,,Non-current liabilities,,,,
+balance,item,,Borrowings,,0,150732,629409
+balance,item,,Other payables,,191344,201410,378481
+balance,item,,Lease liabilities,,157423,160945,194946
+balance,item,,Site restoration provision,,159785,270201,270201
+balance,item,,Employee benefits,,166147,147455,134901
+balance,item,,Deferred tax liabilities,,394427,295336,212088
+balance,total,noncurrent_liabilities,Total non-current liabilities,above,1069126,1226079,1820026
+balance,total,total_liabilities,Total liabilities,current_liabilities+noncurrent_liabilities,12187128,12290829,15402372
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,5266462,5266462,5266462
+balance,item,,Retained earnings,,10590220,10223067,9050549
+balance,total,total_equity,Total equity,above,15856682,15489529,14317011
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,28043810,27780358,29719383
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Profit before tax,,807433,1749563,1690604
+cashflow,item,,Depreciation and amortisation,,1048539,1202594,863089
+cashflow,item,,Finance income,,-327614,-5770,-10515
+cashflow,item,,Finance costs,,466111,649463,1654111
+cashflow,item,,Expected credit losses,,0,3524,-8854
+cashflow,item,,Change in employee benefits and holiday pay provisions,,0,0,52622
+cashflow,item,,Change in impairment of non-financial assets,,0,0,-221
+cashflow,item,,Change in inventory write-downs,,-1113,0,26545
+cashflow,item,,"Gain on disposal of property, plant and equipment",,0,0,-80772
+cashflow,item,,Gain on write-off of trade payables,,0,0,-91308
+cashflow,item,,Exchange differences,,39544,4401,143
+cashflow,item,,Change in inventories,,108176,-183112,101721
+cashflow,item,,Change in trade and other receivables,,-1226676,-254717,-290620
+cashflow,item,,Change in advances paid and other current assets,,-577689,165323,347860
+cashflow,item,,Change in trade and other payables,,1888414,-553132,822814
+cashflow,item,,Change in non-financial liabilities,,-1759871,-564240,-3142793
+cashflow,item,,Interest paid,,-809,-177093,-408787
+cashflow,item,,Income tax paid,,-390672,-232379,-1416837
+cashflow,total,op_cf,Net cash from operating activities,above,73773,1804425,108802
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,Repayment of loans given to related parties,,0,1430,5473
+cashflow,item,,"Sale of property, plant and equipment",,0,1029,118175
+cashflow,item,,"Purchase of property, plant and equipment",,-3311,-144472,-326825
+cashflow,item,,Loans given to related parties,,0,0,-888131
+cashflow,item,,Change in site restoration fund deposits,,0,74580,-10000
+cashflow,total,inv_cf,Net cash from investing activities,above,-3311,-67433,-1101308
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Borrowings received,,0,734659,7488578
+cashflow,item,,Repayment of borrowings,,-100000,-2374056,-6502485
+cashflow,item,,Lease payments,,-36262,-71098,-40514
+cashflow,total,fin_cf,Net cash from financing activities,above,-136262,-1710495,945579
+cashflow,heading,,Change in cash,,,,
+cashflow,item,fx,Effect of exchange rate changes,,3,302,-143
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf+fx,-65797,26799,-47070
+cashflow,item,cash_begin,Cash at start of year,,80483,53684,100754
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change,14686,80483,53684
