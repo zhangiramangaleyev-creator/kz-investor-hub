@@ -63,6 +63,7 @@ const statements = [
   </section>
 
   <section class="wrap">
+    <p class="download"><a class="button" href={link(`company/${c.ticker.toLowerCase()}.xlsx`)} download={`${c.ticker}-statements.xlsx`}>Download as Excel</a> All three statements, with sources and notes.</p>
     <div class="tabs" role="tablist" aria-label="Financial statements" hidden>
       {statements.map(([id, name], i) => (
         <button role="tab" id={`tab-${id}`} aria-controls={id} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{name}</button>

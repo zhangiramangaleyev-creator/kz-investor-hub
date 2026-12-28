@@ -124,6 +124,7 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-block: 24px; }
 .button { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 6px; background: var(--navy); color: #fff; font-weight: 600; text-decoration: none; }
 .button:hover { background: var(--blue); color: #fff; }
+.download { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 20px; }
 .prose h2 { margin-top: 32px; }
 
 @media (max-width: 820px) {
