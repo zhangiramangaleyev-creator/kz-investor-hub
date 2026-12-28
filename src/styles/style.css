@@ -60,9 +60,16 @@ th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--li
 thead th { color: var(--muted); font-weight: 600; font-size: 14px; border-bottom: 2px solid var(--navy); vertical-align: bottom; }
 tbody th { font-weight: 400; }
 .list tbody th { font-weight: 600; }
+.list .tick { white-space: normal; }
 .list tbody tr:hover, .statement tbody tr:not(.heading):hover { background: var(--tint); }
 .n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 thead .n { white-space: normal; }
+.sort { min-height: 44px; padding: 0; background: none; color: inherit; font-size: inherit; text-align: inherit; border-radius: 0; }
+.sort:hover { background: none; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.sort::after { content: '↕'; margin-left: 4px; opacity: .55; }
+[aria-sort] .sort { color: var(--navy); }
+[aria-sort] .sort::after { content: '↑'; opacity: 1; }
+[aria-sort='descending'] .sort::after { content: '↓'; }
 .filters { display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
 .filters > div { flex: 0 1 260px; }
 label { font-weight: 600; display: block; margin-bottom: 4px; }
@@ -125,6 +132,16 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
   .hero img { height: 200px; order: -1; }
   .tiles { grid-template-columns: 1fr 1fr; }
 }
+@media (max-width: 740px) {
+  .list { font-size: 14px; }
+  .list th, .list td { padding-inline: 4px; }
+  .list thead th { font-size: 13px; }
+  .list td:nth-child(2), .list thead th:nth-child(2) { display: none; }
+  .list .n { white-space: normal; }
+  .list .sort::after { content: none; }
+  .list [aria-sort] .sort::after { content: '↑'; margin-left: 1px; }
+  .list [aria-sort='descending'] .sort::after { content: '↓'; }
+}
 @media (max-width: 560px) {
   .top nav { column-gap: clamp(10px, 3.6vw, 18px); font-size: 14px; white-space: nowrap; }
   .top a { min-height: 44px; }
@@ -134,7 +151,6 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
   .statement { font-size: 12.5px; letter-spacing: -.01em; }
   .statement th, .statement td { padding-inline: 3px; }
   .statement tbody th { line-height: 1.35; }
-  .list td:nth-child(2), .list thead th:nth-child(2) { display: none; }
   .tabs { gap: 0; justify-content: space-between; }
   .tabs button { padding: 0 6px; font-size: 14px; }
 }

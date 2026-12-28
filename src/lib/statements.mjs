@@ -55,7 +55,8 @@ export function scale({ currency = 'KZT', unit }, totalAssets) {
 // A table cell in a list headed "billions of tenge": dollar amounts carry their own unit.
 export function listAmount({ currency, unit }, value) {
   if (currency !== 'USD') return billions(value, unit);
-  const text = `US$${money(Math.abs(value), unit)}m`;
+  // The zero-width space lets the amount wrap after "US$" on phones.
+  const text = `US$\u200b${money(Math.abs(value), unit)}m`;
   return value < 0 ? `(${text})` : text;
 }
 // Column heading for a year. A financial year ending 31 March 2026 sits in the 2025 column, because most of it falls in 2025.
