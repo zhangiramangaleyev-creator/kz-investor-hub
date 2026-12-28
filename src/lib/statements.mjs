@@ -32,11 +32,16 @@ export function money(value, unit, divisor = 1e6, decimals = 0) {
   const text = fmt(Math.abs((value * unit) / divisor), decimals);
   return value < 0 && Number(text.replaceAll(',', '')) !== 0 ? `(${text})` : text;
 }
-// Whole billions, with a decimal or two for amounts that would otherwise round to 0 or 1.
+// Whole billions, with decimals for amounts that would otherwise round to 0 or 1.
 export function billions(value, unit) {
   const size = Math.abs((value ?? 0) * unit) / 1e9;
-  return money(value, unit, 1e9, size === 0 || size >= 0.95 ? 0 : size >= 0.095 ? 1 : 2);
+  let decimals = 0;
+  if (size) while (decimals < 4 && size < 0.95 / 10 ** decimals) decimals++;
+  return money(value, unit, 1e9, decimals);
 }
+// A company with under KZT 100 million in assets: billions and millions would read as zeros.
+export const isTiny = (totalAssets, unit) => Math.abs(totalAssets * unit) < 1e8;
+export const millions = (value, unit) => money(value, unit, 1e6, value ? 1 : 0);
 export const perShare = (v) => (v == null ? '–' : fmt(v, Number.isInteger(v) ? 0 : 2));
 
 export function change(now, before) {

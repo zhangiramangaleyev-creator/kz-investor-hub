@@ -1,0 +1,91 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,revenue,Revenue,,309465,0,0
+income,item,,Cost of sales,,-288479,0,0
+income,total,gross_profit,Gross profit,above,20986,0,0
+income,item,,Administrative expenses,,-203190,-10283,-36302
+income,item,,"Other operating income/(expenses), net",,6227,-1422,37
+income,total,operating_profit,Operating profit,above,-175977,-11705,-36265
+income,item,,"Finance income/(costs), net",,-127225,0,1657
+income,item,,Foreign exchange gain/(loss),,181188,-22748,0
+income,total,pretax,Profit before tax,above,-122014,-34453,-34608
+income,item,tax,Income tax,,0,0,0
+income,total,net_income,Net income,above,-122014,-34453,-34608
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,-122014,-34453,-34608
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (KZT),,-317,-89,
+balance,heading,,Current assets,,,,
+balance,item,cash,Cash and cash equivalents,,524235,345145,41391
+balance,item,,Advances paid and other current assets,,175634,9659,49256
+balance,item,,Inventories,,26696,39506,193
+balance,total,current_assets,Total current assets,above,726565,394310,90840
+balance,heading,,Non-current assets,,,,
+balance,item,,"Property, plant and equipment, including construction in progress",,1625206,992458,399859
+balance,item,,Mining assets,,787573,0,0
+balance,item,,Exploration and evaluation assets,,0,216999,7789
+balance,item,,Goodwill,,0,0,9195
+balance,item,,Intangible assets,,3420,0,0
+balance,item,,Advances paid,,455148,450108,0
+balance,total,noncurrent_assets,Total non-current assets,above,2871347,1659565,416843
+balance,total,total_assets,Total assets,current_assets+noncurrent_assets,3597912,2053875,507683
+balance,heading,,Current liabilities,,,,
+balance,item,,Bonds issued,,2745148,0,0
+balance,item,,Borrowings,,0,0,19104
+balance,item,,Trade and other payables,,233795,31453,4817
+balance,item,,Taxes payable,,36571,711,0
+balance,item,,Employee benefits,,1909,1912,0
+balance,item,,Other current liabilities,,53,627,428
+balance,total,current_liabilities,Total current liabilities,above,3017476,34703,24349
+balance,heading,,Non-current liabilities,,,,
+balance,item,,Bonds issued,,0,1337408,36592
+balance,item,,Site restoration provision,,20686,0,0
+balance,total,noncurrent_liabilities,Total non-current liabilities,above,20686,1337408,36592
+balance,total,total_liabilities,Total liabilities,current_liabilities+noncurrent_liabilities,3038162,1372111,60941
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,481350,481350,481350
+balance,item,,Additional paid-in capital,,240250,240250,0
+balance,item,,Accumulated losses,,-161850,-39836,-34608
+balance,total,total_equity,Total equity,above,559750,681764,446742
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,3597912,2053875,507683
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Profit before tax,,-122014,-34453,
+cashflow,item,,Depreciation and amortisation,,46472,395,
+cashflow,item,,Finance costs,,277757,45200,
+cashflow,item,,"Disposal of property, plant and equipment",,-178882,0,
+cashflow,item,,Exchange differences,,-253861,102601,
+cashflow,item,,Other adjustments,,-42481,-29470,
+cashflow,item,,Change in inventories,,12810,-39313,
+cashflow,item,,Change in advances paid,,-154041,-400220,
+cashflow,item,,Change in taxes paid in advance,,-4539,-189,
+cashflow,item,,Change in other current assets,,-12435,-9205,
+cashflow,item,,Change in trade payables,,202342,27489,
+cashflow,item,,Change in taxes payable,,35860,711,
+cashflow,item,,Change in employee benefits,,-3,1912,
+cashflow,item,,Change in provisions,,20686,0,
+cashflow,item,,Change in other current liabilities,,-574,502,
+cashflow,item,,Other receipts,,,,225
+cashflow,item,,Paid to suppliers,,,,-9964
+cashflow,item,,Advances paid,,,,-77543
+cashflow,item,,Paid to employees,,,,-4949
+cashflow,item,,Taxes paid,,,,-3399
+cashflow,item,,Other payments,,,,-13
+cashflow,total,op_cf,Net cash from operating activities,above,-172903,-334040,-95643
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,"Purchase of property, plant and equipment, mining, exploration and intangible assets",,-1074332,-531506,-306
+cashflow,item,,"Loans, net",,0,-19104,-2033
+cashflow,item,,Income from reverse repo agreements,,0,0,1875
+cashflow,item,,Cash acquired with a subsidiary,,0,0,40
+cashflow,total,inv_cf,Net cash from investing activities,above,-1074332,-550610,-424
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Issue of bonds,,1644043,1234689,36643
+cashflow,item,,Coupon paid on bonds,,-217718,-46251,0
+cashflow,item,,Issue of shares,,0,0,98270
+cashflow,item,,Borrowings received from related parties,,0,0,27199
+cashflow,item,,Repayment of borrowings to related parties,,0,0,-24369
+cashflow,total,fin_cf,Net cash from financing activities,above,1426325,1188438,137743
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf,179090,303788,41676
+cashflow,item,fx,Effect of exchange rate changes,,0,0,-285
+cashflow,item,cash_begin,Cash at start of year,,345145,41391,0
+cashflow,item,cash_adj,Difference in opening cash in the filing,,0,-34,0
+cashflow,total,cash_end,Cash at end of year,cash_begin+cash_adj+net_change+fx,524235,345145,41391

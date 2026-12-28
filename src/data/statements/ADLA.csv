@@ -1,0 +1,47 @@
+statement,type,key,label,sum_of,2025,2024,2023
+income,item,revenue,Revenue,,0,0,0
+income,item,,Administrative expenses,,-5368,-5333,-5252
+income,total,pretax,Profit before tax,above,-5368,-5333,-5252
+income,item,tax,Income tax,,0,0,0
+income,total,net_income,Net income,above,-5368,-5333,-5252
+income,heading,,Net income attributable to,,,,
+income,item,ni_owners,Owners of the company,,-5368,-5333,-5252
+income,item,ni_nci,Non-controlling interests,,0,0,0
+income,per_share,eps,Basic earnings per share (KZT),,-44,-44,-43
+balance,heading,,Current assets,,,,
+balance,item,cash,Cash and cash equivalents,,405,643,1165
+balance,item,,Prepaid income tax,,334,334,335
+balance,item,,Other current assets,,79,200,0
+balance,total,current_assets,Total current assets,above,818,1177,1500
+balance,heading,,Non-current assets,,,,
+balance,item,,"Property, plant and equipment",,0,2,6
+balance,total,noncurrent_assets,Total non-current assets,above,0,2,6
+balance,total,total_assets,Total assets,current_assets+noncurrent_assets,818,1179,1506
+balance,heading,,Current liabilities,,,,
+balance,item,,Borrowings,,47788,42788,37788
+balance,item,,Trade and other payables,,148,141,135
+balance,total,current_liabilities,Total current liabilities,above,47936,42929,37923
+balance,total,total_liabilities,Total liabilities,current_liabilities,47936,42929,37923
+balance,heading,,Equity,,,,
+balance,item,,Share capital,,122518,122518,122518
+balance,item,,Accumulated losses,,-169636,-164268,-158935
+balance,total,total_equity,Total equity,above,-47118,-41750,-36417
+balance,total,total_liabilities_equity,Total liabilities and equity,total_liabilities+total_equity,818,1179,1506
+cashflow,heading,,Operating activities,,,,
+cashflow,item,,Other receipts,,200,0,0
+cashflow,item,,Paid to suppliers,,-1938,-1698,-784
+cashflow,item,,Advances paid,,0,0,-723
+cashflow,item,,Paid to employees,,-2400,-2546,-2553
+cashflow,item,,Taxes paid,,-428,-450,-452
+cashflow,item,,Other payments,,-672,-828,-585
+cashflow,total,op_cf,Net cash from operating activities,above,-5238,-5522,-5097
+cashflow,heading,,Investing activities,,,,
+cashflow,item,,"Purchase of property, plant and equipment",,0,0,0
+cashflow,total,inv_cf,Net cash from investing activities,above,0,0,0
+cashflow,heading,,Financing activities,,,,
+cashflow,item,,Borrowings received,,5000,5000,5498
+cashflow,total,fin_cf,Net cash from financing activities,above,5000,5000,5498
+cashflow,heading,,Change in cash,,,,
+cashflow,total,net_change,Net change in cash,op_cf+inv_cf+fin_cf,-238,-522,401
+cashflow,item,cash_begin,Cash at start of year,,643,1165,764
+cashflow,total,cash_end,Cash at end of year,cash_begin+net_change,405,643,1165

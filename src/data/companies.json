@@ -819,5 +819,237 @@
       "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ULBS/ulbsf6_2025_rus.pdf" },
       "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ULBS/ulbsf6_2024_rus.pdf" }
     }
+  },
+  {
+    "ticker": "SATC",
+    "name": "Fincraft Resources",
+    "legalName": "Fincraft Resources JSC",
+    "alsoKnownAs": ["Финкрафт Ресорсиз", "Fincraft", "SAT & Company", "САТ энд Компани"],
+    "sector": "Investment holding",
+    "about": "Investment holding company, part of Fincraft Group. Its assets include a nickel business that it plans to sell.",
+    "website": "https://www.fincraftresources.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Fincraft Resources has no sales revenue. Its income comes mostly from interest on loans it has given.",
+      "The auditors say there is significant doubt about whether the company can keep operating, in both the 2025 and 2024 reports.",
+      "The line for cash included in assets held for sale is worked out from the other figures, because the line printed in the filing does not make the 2025 and 2024 totals add up.",
+      "The statements give earnings per share separately for continuing and discontinued operations, with no single figure, so none is shown."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SATC/satcf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SATC/satcf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/SATC/satcf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "KMGD",
+    "name": "KM Gold",
+    "legalName": "KM GOLD JSC",
+    "alsoKnownAs": ["КМ Голд", "KM GOLD"],
+    "sector": "Gold mining",
+    "about": "Explorer for gold and other minerals, working through several subsidiaries in Kazakhstan.",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The company owes KZT 6.1 billion more than it owns, so equity is negative.",
+      "The auditors say there is significant doubt about whether the company can keep operating, in both the 2025 and 2024 reports.",
+      "Operating cash flow was positive in 2025 because the company received KZT 7.6 billion in advance payments. These are not yet counted as revenue."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KMGD/kmgdf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KMGD/kmgdf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/KMGD/kmgdf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "EKTN",
+    "name": "Ekoton+",
+    "legalName": "EKOTON+ JSC",
+    "alsoKnownAs": ["Экотон+", "Экотон", "Ecoton", "Ecoton+"],
+    "sector": "Building materials",
+    "about": "Producer of cellular concrete blocks and other products for house-building, based in Astana.",
+    "website": "https://ecoton.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Ekoton+ is selling its business in Uzbekistan, so its 2025 and 2024 results appear on one line as discontinued operations. The 2023 figures were not split this way and still include it in revenue and costs, so they are not fully comparable.",
+      "Before this change, 2024 revenue was reported as KZT 16.7 billion."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/EKTN/ektnf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/EKTN/ektnf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/EKTN/ektnf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "MKBW",
+    "name": "Maikuben-West",
+    "legalName": "Maikuben-West JSC",
+    "alsoKnownAs": ["Майкубен-Вест", "Майкөбен-Вест", "Maykuben-West", "Maikuben"],
+    "sector": "Coal mining",
+    "about": "Brown coal producer at the Shoptykol deposit in the Pavlodar region.",
+    "companyOnly": true,
+    "website": "https://maikuben.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Two-thirds of the assets (KZT 18.8 billion) are loans the company has given, almost all to related companies."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/MKBW/mkbwf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/MKBW/mkbwf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/MKBW/mkbwf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "BAST",
+    "name": "BAST",
+    "legalName": "BAST JSC",
+    "alsoKnownAs": ["БАСТ", "Bast Mining"],
+    "sector": "Metals",
+    "about": "Owner of the Maksut copper and nickel deposit in the Abai region.",
+    "website": "https://www.bast-mining.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "BAST stopped its processing plant in February 2024 because the equipment was worn out. It had no revenue in 2025.",
+      "The auditors list the ability to keep operating as a key issue in both the 2025 and 2024 reports, because the company has losses and no operating income of its own.",
+      "The 2023 figures were corrected in the 2024 statements, which added KZT 0.3 billion of interest costs. The corrected figures are shown here."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/BAST/bastf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/BAST/bastf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/BAST/bastf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "AZNO",
+    "name": "Aktobe Oil Equipment Plant",
+    "legalName": "Aktobe Oil Equipment Plant JSC",
+    "alsoKnownAs": ["Актюбинский завод нефтяного оборудования", "АЗНО", "Ақтөбе мұнай жабдықтары зауыты", "AZNO"],
+    "sector": "Industrial equipment",
+    "about": "Manufacturer of oilfield equipment, including pumps and hydraulics, in Aktobe.",
+    "companyOnly": true,
+    "website": "https://azno.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Three customers brought in 79% of revenue in 2024 and 82% in 2023.",
+      "The auditors qualified their opinion on 2023 because of uncertainty over whether the company met its loan conditions. The 2024 and 2025 opinions were not qualified."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AZNO/aznof6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AZNO/aznof6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AZNO/aznof6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "EXCS",
+    "name": "Caspy Commodity Exchange",
+    "legalName": "Caspy Commodity Exchange JSC",
+    "alsoKnownAs": ["Товарная биржа Каспий", "Каспий тауар биржасы", "CCX", "Caspiy Commodity Exchange"],
+    "sector": "Exchanges",
+    "bin": "111140012963",
+    "about": "Commodity exchange based in Astana.",
+    "website": "https://ccx.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The company earns more from interest than from its exchange services. Interest is shown on its own line and is not part of revenue.",
+      "Cash fell by KZT 4.7 billion in 2025, about the same as the fall in refundable guarantee deposits it holds.",
+      "In the 2025 and 2024 cash flow statements, cash at the start of the year is slightly lower than the closing balance of the year before. The gap has its own line here."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/EXCS/excsf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/EXCS/excsf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/EXCS/excsf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "ASKQ",
+    "name": "Altyn Samruk Qazaqstan",
+    "legalName": "Altyn Samruk Qazaqstan JSC",
+    "alsoKnownAs": ["Алтын Самрук Казахстан", "Алтын Самұрық Қазақстан", "Altyn Samruk Kazakhstan"],
+    "sector": "Gold mining",
+    "bin": "230140011858",
+    "about": "Gold producer at the Rodnikovoye deposit in the Abai region. Mining began in August 2025.",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The 2025 statements corrected errors in 2024, cutting the reported loss from KZT 257 million to KZT 34 million. The corrected 2024 figures are shown here. The 2023 figures were not corrected.",
+      "Bonds worth KZT 2.7 billion are due in December 2026. The 2025 statements say there is significant doubt about whether the company can keep operating without more funding. Management plans to refinance.",
+      "The 2025 and 2024 cash flow statements use a different layout from 2023, so a dash marks lines that were not given that year."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASKQ/askqf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASKQ/askqf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ASKQ/askqf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "AKRL",
+    "name": "Ai Karaauyl",
+    "legalName": "Ai Karaauyl JSC",
+    "alsoKnownAs": ["Ай Караул", "Ай Карааул", "Ai Karaaul"],
+    "sector": "Metals",
+    "bin": "080740006246",
+    "about": "Explorer for copper in the Abai region.",
+    "website": "https://ai-karaaul.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Ai Karaauyl is still exploring and has almost no revenue. The 2025 profit comes from finance income, not from selling copper.",
+      "The company owes KZT 0.6 billion more than it owns, so equity is negative.",
+      "The auditors say there is significant doubt about whether the company can keep operating, in both the 2025 and 2024 reports."
+    ],
+    "sources": {
+      "2025": { "label": "Audited consolidated statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKRL/akrlf6_2025_cons_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKRL/akrlf6_2025_cons_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKRL/akrlf6_2024_cons_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "AKZM",
+    "name": "Aktobe Metalware Plant",
+    "legalName": "Aktobe Metalware Plant JSC",
+    "alsoKnownAs": ["Актюбинский завод металлоконструкций", "АЗМ", "Ақтөбе металлқұрастыру зауыты", "Aktobe Steel Structures Plant", "AZM"],
+    "sector": "Building materials",
+    "bin": "010540003201",
+    "about": "Manufacturer of steel structures, sandwich panels, storage tanks and modular buildings in Aktobe.",
+    "companyOnly": true,
+    "website": "https://www.azm.kz/",
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "The 2025 statements corrected errors in 2024, lowering revenue from KZT 409 million to KZT 336 million. The corrected 2024 figures are shown here.",
+      "The auditors say in the 2025 report that there is significant doubt about whether the company can keep operating."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKZM/akzmf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKZM/akzmf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/AKZM/akzmf6_2024_rus.pdf" }
+    }
+  },
+  {
+    "ticker": "ADLA",
+    "name": "Aidala Munai",
+    "legalName": "Aidala Munai JSC",
+    "alsoKnownAs": ["Айдала Мунай", "Айдала Мұнай", "Aidala Munay"],
+    "sector": "Oil and gas",
+    "about": "Small company set up to invest in oil and gas projects.",
+    "companyOnly": true,
+    "unit": 1000,
+    "headline": { "key": "revenue", "label": "Revenue" },
+    "notes": [
+      "Aidala Munai has no revenue and pays its running costs with loans. It owes KZT 47 million more than it owns.",
+      "The company is so small that its key figures are shown in millions of tenge, and its statements in thousands.",
+      "The filing prints the loss per share in thousands of tenge. It is shown here in tenge."
+    ],
+    "sources": {
+      "2025": { "label": "Audited statements for 2025 (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ADLA/adlaf6_2025_rus.pdf" },
+      "2024": { "label": "Comparative figures in the 2025 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ADLA/adlaf6_2025_rus.pdf" },
+      "2023": { "label": "Comparative figures in the 2024 statements (in Russian)", "publisher": "KASE", "url": "https://kase.kz/files/emitters/ADLA/adlaf6_2024_rus.pdf" }
+    }
   }
 ]
