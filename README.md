@@ -17,12 +17,12 @@ npm run dev
 
 1. Add an entry to `src/data/companies.json`.
 2. Add its figures as `src/data/statements/TICKER.csv`. You can edit these files in Excel or Google Sheets (save as CSV, UTF-8).
-3. Add the Russian name, description and notes under `companies` in `src/data/ru.json`, and any new line names under `labels`.
-4. Run `npm run build`. The pages, search and tables update by themselves, in both languages. The build stops if Russian text is missing.
+3. Add the Russian and Kazakh name, description and notes under `companies` in `src/data/ru.json` and `src/data/kk.json`, and any new line names under `labels`.
+4. Run `npm run build`. The pages, search and tables update by themselves, in all three languages. The build stops if a translation is missing.
 
 ## Languages
 
-Pages are written once in `src/views/`, with the English and Russian wording side by side: `t('Companies', 'Компании')`. English pages keep their addresses and Russian ones are under `/ru/`.
+Pages are written once in `src/views/`, with the English, Russian and Kazakh wording side by side: `t('Companies', 'Компании', 'Компаниялар')`. English pages keep their addresses, Russian ones are under `/ru/` and Kazakh ones under `/kk/`.
 
 ### Columns in a statement file
 

@@ -8,28 +8,28 @@ const { listAmount, yearName } = formats(lang);
 const year = YEARS[0];
 const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.localeCompare(b, lang));
 ---
-<Layout lang={lang} path="companies.html" title={t('Companies', 'Компании')} current="Companies" description={t('KASE-listed companies with financial statements on KZ Investor Hub.', 'Компании на KASE, финансовая отчётность которых есть на KZ Investor Hub.')}>
+<Layout lang={lang} path="companies.html" title={t('Companies', 'Компании', 'Компаниялар')} current="Companies" description={t('KASE-listed companies with financial statements on KZ Investor Hub.', 'Компании на KASE, финансовая отчётность которых есть на KZ Investor Hub.', 'KZ Investor Hub сайтында қаржылық есептілігі бар KASE компаниялары.')}>
   <section class="wrap">
-    <h1>{t('Companies', 'Компании')}</h1>
-    <p>{t(`Figures for ${year}, in billions of tenge. Companies that report in US dollars are shown in millions of dollars (US$m). Companies without a 2025 report show their latest year. Some companies belong to others in this list, so do not add them up.`, `Данные за ${year} год, в миллиардах тенге. Для компаний, отчитывающихся в долларах США, суммы указаны в миллионах долларов (млн $). Если отчёта за 2025 год нет, показан последний доступный год. Некоторые компании принадлежат другим компаниям из списка, поэтому не складывайте их показатели.`)}</p>
-    <p id="sort-hint" hidden>{t('Select a column heading to sort the list. When sorted by an amount, companies that report in US dollars come last, in their own order.', 'Нажмите на заголовок столбца, чтобы отсортировать список. При сортировке по сумме компании, отчитывающиеся в долларах США, идут в конце, в своём порядке.')}</p>
+    <h1>{t('Companies', 'Компании', 'Компаниялар')}</h1>
+    <p>{t(`Figures for ${year}, in billions of tenge. Companies that report in US dollars are shown in millions of dollars (US$m). Companies without a 2025 report show their latest year. Some companies belong to others in this list, so do not add them up.`, `Данные за ${year} год, в миллиардах тенге. Для компаний, отчитывающихся в долларах США, суммы указаны в миллионах долларов (млн $). Если отчёта за 2025 год нет, показан последний доступный год. Некоторые компании принадлежат другим компаниям из списка, поэтому не складывайте их показатели.`, `${year} жылғы деректер, миллиард теңгемен. АҚШ долларымен есеп беретін компаниялардың сомалары миллион доллармен (млн $) көрсетілген. 2025 жылғы есебі жоқ болса, соңғы қолжетімді жыл берілген. Кейбір компаниялар тізімдегі басқа компанияларға тиесілі, сондықтан олардың көрсеткіштерін қоспаңыз.`)}</p>
+    <p id="sort-hint" hidden>{t('Select a column heading to sort the list. When sorted by an amount, companies that report in US dollars come last, in their own order.', 'Нажмите на заголовок столбца, чтобы отсортировать список. При сортировке по сумме компании, отчитывающиеся в долларах США, идут в конце, в своём порядке.', 'Тізімді сұрыптау үшін баған тақырыбын басыңыз. Сома бойынша сұрыптағанда АҚШ долларымен есеп беретін компаниялар соңында өз ретімен тұрады.')}</p>
     <div class="filters">
-      <div><label for="f-text">{t('Name or ticker', 'Название или тикер')}</label><input id="f-text" type="text" autocomplete="off" /></div>
-      <div><label for="f-sector">{t('Sector', 'Отрасль')}</label>
-        <select id="f-sector"><option value="">{t('All sectors', 'Все отрасли')}</option>{sectors.map((s) => <option>{s}</option>)}</select></div>
+      <div><label for="f-text">{t('Name or ticker', 'Название или тикер', 'Атауы немесе тикері')}</label><input id="f-text" type="text" autocomplete="off" /></div>
+      <div><label for="f-sector">{t('Sector', 'Отрасль', 'Сала')}</label>
+        <select id="f-sector"><option value="">{t('All sectors', 'Все отрасли', 'Барлық салалар')}</option>{sectors.map((s) => <option>{s}</option>)}</select></div>
     </div>
     <div class="scroll">
       <table class="list" id="company-table">
         <thead><tr>
-          <th scope="col" data-sort="name">{t('Company', 'Компания')}</th><th scope="col">{t('Sector', 'Отрасль')}</th><th scope="col" class="n" data-sort="income">{t('Revenue', 'Выручка')}</th>
-          <th scope="col" class="n" data-sort="profit">{t('Net income', 'Чистая прибыль')}</th><th scope="col" class="n" data-sort="assets">{t('Total assets', 'Активы')}</th>
+          <th scope="col" data-sort="name">{t('Company', 'Компания', 'Компания')}</th><th scope="col">{t('Sector', 'Отрасль', 'Сала')}</th><th scope="col" class="n" data-sort="income">{t('Revenue', 'Выручка', 'Түсім')}</th>
+          <th scope="col" class="n" data-sort="profit">{t('Net income', 'Чистая прибыль', 'Таза пайда')}</th><th scope="col" class="n" data-sort="assets">{t('Total assets', 'Активы', 'Активтер')}</th>
         </tr></thead>
         <tbody>
           {companies.map((c) => (
-            <tr data-sector={c.sector} data-name={c.name} data-usd={c.currency === 'USD' ? '' : undefined}
+            <tr data-sector={c.sector} data-usd={c.currency === 'USD' ? '' : undefined}
               data-income={c.get(c.headline.key, c.years[0]) * c.unit} data-profit={c.get('net_income', c.years[0]) * c.unit} data-assets={c.get('total_assets', c.years[0]) * c.unit}
               data-search={[c.ticker, c.name, c.legalName, ...c.alsoKnownAs].join('|').toLowerCase()}>
-              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{c.yearEnd && t(`, year to ${yearName(c, year)}`, `, год по ${yearName(c, year)}`)}{c.years[0] !== year && t(`, ${c.years[0]} figures`, `, данные за ${c.years[0]}`)}</span></th>
+              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{c.yearEnd && t(`, year to ${yearName(c, year)}`, `, год по ${yearName(c, year)}`, `, ${yearName(c, year)}да аяқталған жыл`)}{c.years[0] !== year && t(`, ${c.years[0]} figures`, `, данные за ${c.years[0]}`, `, ${c.years[0]} жылғы деректер`)}</span></th>
               <td>{c.sector}</td>
               <td class="n">{listAmount(c, c.get(c.headline.key, c.years[0]))}</td>
               <td class="n">{listAmount(c, c.get('net_income', c.years[0]))}</td>
@@ -43,6 +43,8 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.lo
   </section>
 </Layout>
 <script>
+  import { say } from '../lib/lang';
+  const t = say(document.documentElement.lang);
   const text = document.querySelector<HTMLInputElement>('#f-text')!;
   const sector = document.querySelector<HTMLSelectElement>('#f-sector')!;
   const rows = [...document.querySelectorAll<HTMLTableRowElement>('#company-table tbody tr')];
@@ -50,7 +52,7 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.lo
   function filter() {
     const q = text.value.trim().toLowerCase();
     rows.forEach((r) => (r.hidden = !(r.dataset.search!.includes(q) && (!sector.value || r.dataset.sector === sector.value))));
-    status.textContent = rows.every((r) => r.hidden) ? document.documentElement.lang === 'ru' ? 'Ничего не найдено. Очистите фильтры, чтобы увидеть все компании.' : 'No companies match. Clear the filters to see all of them.' : '';
+    status.textContent = rows.every((r) => r.hidden) ? t('No companies match. Clear the filters to see all of them.', 'Ничего не найдено. Очистите фильтры, чтобы увидеть все компании.', 'Ештеңе табылмады. Барлық компанияны көру үшін сүзгілерді тазалаңыз.') : '';
   }
   text.addEventListener('input', filter);
   sector.addEventListener('change', filter);
@@ -59,7 +61,9 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.lo
   // Sorting. Amounts start with the largest, names with A.
   const body = document.querySelector('#company-table tbody')!;
   const heads = [...document.querySelectorAll<HTMLElement>('#company-table th[data-sort]')];
-  const byName = (a: HTMLElement, b: HTMLElement) => a.dataset.name!.localeCompare(b.dataset.name!, document.documentElement.lang);
+  // The page already lists names in alphabetical order. Some browsers cannot sort Kazakh letters themselves.
+  const order = new Map(rows.map((r, i) => [r, i]));
+  const byName = (a: HTMLTableRowElement, b: HTMLTableRowElement) => order.get(a)! - order.get(b)!;
   function sort(head: HTMLElement) {
     const key = head.dataset.sort!;
     const current = head.getAttribute('aria-sort');

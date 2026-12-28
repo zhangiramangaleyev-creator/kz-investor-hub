@@ -2,17 +2,18 @@
 import '@fontsource-variable/golos-text';
 import '../styles/style.css';
 import { file, site } from '../lib/companies';
+import { LANGS } from '../lib/lang';
 // `path` is the page's address without the language, such as company/hsbk.html.
 const { lang = 'en', path, title, description, current } = Astro.props;
 const { t, link } = site(lang);
-const other = lang === 'ru' ? file(path) : file(`ru/${path}`);
+const page = (l: string) => (l === 'en' ? file(path) : file(`${l}/${path}`));
 const full = (p: string) => new URL(p, Astro.site).href;
 const nav = [
-  ['index.html', 'Home', t('Home', 'Главная')],
-  ['companies.html', 'Companies', t('Companies', 'Компании')],
-  ['compare.html', 'Compare', t('Compare', 'Сравнение')],
-  ['about.html', 'About the data', t('About', 'О данных')],
-  ['contacts.html', 'Contacts', t('Contacts', 'Контакты')],
+  ['index.html', 'Home', t('Home', 'Главная', 'Басты')],
+  ['companies.html', 'Companies', t('Companies', 'Компании', 'Компаниялар')],
+  ['compare.html', 'Compare', t('Compare', 'Сравнение', 'Салыстыру')],
+  ['about.html', 'About the data', t('About', 'О данных', 'Деректер')],
+  ['contacts.html', 'Contacts', t('Contacts', 'Контакты', 'Байланыс')],
 ];
 ---
 <!doctype html>
@@ -22,26 +23,27 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title ? `${title} | KZ Investor Hub` : 'KZ Investor Hub'}</title>
     <meta name="description" content={description} />
-    <link rel="alternate" hreflang="en" href={full(file(path))} />
-    <link rel="alternate" hreflang="ru" href={full(file(`ru/${path}`))} />
+    {LANGS.map(([l]) => <link rel="alternate" hreflang={l} href={full(page(l))} />)}
   </head>
   <body>
-    <a class="skip" href="#main">{t('Skip to content', 'Перейти к содержанию')}</a>
+    <a class="skip" href="#main">{t('Skip to content', 'Перейти к содержанию', 'Мазмұнға өту')}</a>
     <header class="top">
       <a class="brand" href={link('index.html')}>KZ Investor Hub</a>
-      <nav aria-label={t('Main', 'Главное меню')}>
+      <nav aria-label={t('Main', 'Главное меню', 'Басты мәзір')}>
         {nav.map(([href, id, label]) => <a href={link(href)} aria-current={current === id ? 'page' : undefined}>{id === 'About the data' && lang === 'en' ? <>About<span class="wide">&nbsp;the data</span></> : label}</a>)}
       </nav>
-      <a class="language" href={other} lang={t('ru', 'en')} hreflang={t('ru', 'en')}>{t('Русский', 'English')}</a>
+      <div class="languages">
+        {LANGS.filter(([l]) => l !== lang).map(([l, name]) => <a class="language" href={page(l)} lang={l} hreflang={l}>{name}</a>)}
+      </div>
     </header>
     <main id="main"><slot /></main>
     <footer>
-      <p>{t('Figures are taken from company filings and linked to their source. For information only, not investment advice.', 'Данные взяты из отчётности компаний, у каждой цифры есть ссылка на источник. Только для информации, не является инвестиционной рекомендацией.')}</p>
-      <p>© 2026 KZ Investor Hub · {t('Student project · Not affiliated with KASE', 'Студенческий проект · Не связан с KASE')}</p>
+      <p>{t('Figures are taken from company filings and linked to their source. For information only, not investment advice.', 'Данные взяты из отчётности компаний, у каждой цифры есть ссылка на источник. Только для информации, не является инвестиционной рекомендацией.', 'Деректер компаниялардың есептілігінен алынған, әр санның дереккөзіне сілтеме бар. Тек ақпарат үшін, инвестициялық ұсыныс емес.')}</p>
+      <p>© 2026 KZ Investor Hub · {t('Student project · Not affiliated with KASE', 'Студенческий проект · Не связан с KASE', 'Студенттік жоба · KASE биржасымен байланысты емес')}</p>
     </footer>
     <script>
       // Keeps the chosen companies or the open tab when switching language.
-      document.querySelector<HTMLAnchorElement>('.language')!.addEventListener('click', function () { this.search = location.search; this.hash = location.hash; });
+      document.querySelectorAll<HTMLAnchorElement>('.language').forEach((a) => a.addEventListener('click', () => { a.search = location.search; a.hash = location.hash; }));
     </script>
   </body>
 </html>
