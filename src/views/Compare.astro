@@ -78,14 +78,15 @@ const picks = t(['First company', 'Second company', 'Third company (optional)'],
       [t('Return on assets', 'Рентабельность активов', 'Активтер рентабельділігі'), t('Net income as a share of assets', 'Чистая прибыль в процентах от активов', 'Активтерге шаққандағы таза пайда пайызы'), (c) => pct(percent(latest(c).net_income, latest(c).total_assets))],
       [t('Liabilities to assets', 'Обязательства к активам', 'Міндеттемелердің активтерге қатынасы'), t('How much of what it owns is owed to others', 'Какая доля активов покрыта долгами', 'Активтердің қандай бөлігі қарызбен қаржыландырылған'), (c) => pct(percent(latest(c).total_liabilities, latest(c).total_assets))],
     ];
-    const head = el('tr', {}, el('th', { scope: 'col' }, t('Latest year', 'Последний год', 'Соңғы жыл')), ...chosen.map((c) =>
-      el('th', { scope: 'col', class: 'n' }, el('a', { href: c.href }, c.name), el('span', { class: 'sub' }, c.yearEnd ? t(`Year to ${c.yearNames[c.years[0]]}`, `Год по ${c.yearNames[c.years[0]]}`, `${c.yearNames[c.years[0]]}да аяқталған жыл`) : c.yearNames[c.years[0]]))));
+    // Phones show each line name above its figures (see the stylesheet). The roles keep it a table for screen readers there.
+    const head = el('tr', { role: 'row' }, el('th', { scope: 'col', role: 'columnheader' }, t('Latest year', 'Последний год', 'Соңғы жыл')), ...chosen.map((c) =>
+      el('th', { scope: 'col', role: 'columnheader', class: 'n' }, el('a', { href: c.href }, c.name), el('span', { class: 'sub' }, c.yearEnd ? t(`Year to ${c.yearNames[c.years[0]]}`, `Год по ${c.yearNames[c.years[0]]}`, `${c.yearNames[c.years[0]]}да аяқталған жыл`) : c.yearNames[c.years[0]]))));
     const body = rows.map(([label, hint, get]) => hint === 'heading'
-      ? el('tr', { class: 'heading' }, el('th', { scope: 'colgroup', colspan: String(chosen.length + 1) }, el('span', {}, label)))
-      : el('tr', {}, el('th', { scope: 'row' }, label, ...(hint ? [el('span', { class: 'sub' }, hint)] : [])),
-          ...chosen.map((c) => el('td', { class: 'n' }, get(c), ...(get === rows[0][2] ? [el('span', { class: 'sub' }, c.headline)] : [])))));
+      ? el('tr', { role: 'row', class: 'heading' }, el('th', { scope: 'colgroup', role: 'rowheader', 'aria-colspan': String(chosen.length + 1), colspan: String(chosen.length + 1) }, el('span', {}, label)))
+      : el('tr', { role: 'row' }, el('th', { scope: 'row', role: 'rowheader' }, label, ...(hint ? [el('span', { class: 'sub' }, hint)] : [])),
+          ...chosen.map((c) => el('td', { role: 'cell', class: 'n' }, get(c), ...(get === rows[0][2] ? [el('span', { class: 'sub' }, c.headline)] : [])))));
     return el('div', { class: 'scroll', tabindex: '0', role: 'group', 'aria-label': t('Comparison table', 'Таблица сравнения', 'Салыстыру кестесі') },
-      el('table', { class: 'statement compare' }, el('thead', {}, head), el('tbody', {}, ...body)));
+      el('table', { role: 'table', class: 'statement compare', style: `--companies:${chosen.length}` }, el('thead', { role: 'rowgroup' }, head), el('tbody', { role: 'rowgroup' }, ...body)));
   }
 
   // Each company keeps the colour of its picker, even when another picker is cleared.
