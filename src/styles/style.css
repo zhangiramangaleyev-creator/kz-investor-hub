@@ -169,10 +169,6 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
   .statement { font-size: 12.5px; letter-spacing: -.01em; }
   .statement th, .statement td { padding-inline: 3px; }
   .statement tbody th { line-height: 1.35; }
-  /* Line names stay in view when the table is swiped sideways. */
-  .statement tr:not(.heading) > th:first-child { position: sticky; left: 0; background: #fff; }
-  .statement .heading span { position: sticky; left: 3px; }
-  .statement tbody tr:not(.heading):hover > th:first-child { background: var(--tint); }
   /* Charts have room for three years on a phone. The tables below show them all. */
   .plot .group:nth-last-child(n + 4) { display: none; }
   .tabs { gap: 0; justify-content: space-between; }
@@ -189,4 +185,16 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
 }
 @media (max-width: 900px) {
   :lang(kk) .list { font-size: 13.5px; }
+}
+/* Four years on a phone: two show at a time and line names stay in view.
+   Column widths are shares of the screen, so a swipe always stops at the edge of a year and never cuts an amount. */
+@media (max-width: 560px) {
+  .scroll:has(> .four) { scroll-snap-type: x mandatory; scroll-padding-left: 40%; }
+  .statement.four { table-layout: fixed; width: 160%; max-width: none; }
+  .four thead th { width: 18.75%; scroll-snap-align: start; }
+  .four thead th:first-child { width: 25%; scroll-snap-align: none; }
+  .four tbody th { overflow-wrap: break-word; }
+  .four tr:not(.heading) > th:first-child { position: sticky; left: 0; background: #fff; }
+  .four .heading span { position: sticky; left: 3px; }
+  .four tbody tr:not(.heading):hover > th:first-child { background: var(--tint); }
 }
