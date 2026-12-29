@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Columns from '../components/Columns.astro';
 import { site } from '../lib/companies';
+import { syllables } from '../lib/lang';
 import { YEARS, formats } from '../lib/statements.mjs';
 const { lang, ticker } = Astro.props;
 const { companies, link, t } = site(lang);
@@ -80,7 +81,7 @@ const statements = [
                 r.type === 'heading' ? (
                   <tr class="heading"><th scope="colgroup" colspan={c.years.length + 1}><span>{r.label}</span></th></tr>
                 ) : (
-                  <tr class={r.type}><th scope="row">{r.label.split(/(?<=\/)/).map((part: string, i: number) => <>{i > 0 && <wbr />}{part}</>)}</th>
+                  <tr class={r.type}><th scope="row">{(lang === 'kk' ? syllables(r.label) : r.label).split(/(?<=\/)/).map((part: string, i: number) => <>{i > 0 && <wbr />}{part}</>)}</th>
                     {c.years.map((y) => <td class="n">{r.type === 'per_share' ? perShare(r.values[y]) : money(r.values[y], c.unit, s.divisor)}</td>)}
                   </tr>
                 )
