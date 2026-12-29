@@ -25,7 +25,7 @@ const statements = [
   ['cashflow', t('Cash flow', 'Движение денежных средств', 'Ақша қаражатының қозғалысы'), t(`Year ended ${yearEnd}`, `За год, закончившийся ${yearEnd}`, `${yearEnd}да аяқталған жыл үшін`), t('Cash flow', 'Денежные потоки', 'Ақша қозғалысы')],
 ];
 ---
-<Layout lang={lang} path={`company/${ticker.toLowerCase()}.html`} title={`${c.name} (${c.ticker})`} current="Companies" description={t(`${c.name} income statement, balance sheet and cash flow for ${old.length > 1 ? `${yearLabel(old[0])} to ` : ''}${yearLabel(now)}, with source filings.`, `${c.name}: прибыли и убытки, баланс и движение денежных средств (${old.length > 1 ? `${yearLabel(old[0])} – ` : ''}${yearLabel(now)}), со ссылками на отчёты.`, `${c.name}: пайда мен залал, баланс және ақша қозғалысы (${old.length > 1 ? `${yearLabel(old[0])} – ` : ''}${yearLabel(now)}), есептерге сілтемелерімен.`)}>
+<Layout lang={lang} path={`company/${ticker.toLowerCase()}.html`} title={`${c.name} (${c.ticker}): ${t('financial statements', 'финансовая отчётность', 'қаржылық есептілік')}`} current="Companies" description={t(`${c.name} income statement, balance sheet and cash flow for ${old.length > 1 ? `${yearLabel(old[0])} to ` : ''}${yearLabel(now)}, with source filings.`, `${c.name}: прибыли и убытки, баланс и движение денежных средств (${old.length > 1 ? `${yearLabel(old[0])} – ` : ''}${yearLabel(now)}), со ссылками на отчёты.`, `${c.name}: пайда мен залал, баланс және ақша қозғалысы (${old.length > 1 ? `${yearLabel(old[0])} – ` : ''}${yearLabel(now)}), есептерге сілтемелерімен.`)}>
   <section class="company-head">
     <p class="crumb"><a href={link('companies.html')}>{t('Companies', 'Компании', 'Компаниялар')}</a> / {c.sector}</p>
     <h1>{c.name} <span class="tick">{c.ticker}</span></h1>
