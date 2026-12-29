@@ -1,17 +1,17 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { site } from '../lib/companies';
-import { formats, YEARS } from '../lib/statements.mjs';
+import { listYear, site } from '../lib/companies';
+import { formats } from '../lib/statements.mjs';
 const { lang } = Astro.props;
-const { companies, companyLink, t } = site(lang);
-const { listAmount, yearName } = formats(lang);
-const year = YEARS[0];
+const { companies, companyLink, t, yearMark } = site(lang);
+const { listAmount } = formats(lang);
+const year = listYear;
 const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.localeCompare(b, lang));
 ---
 <Layout lang={lang} path="companies.html" title={t('Companies', 'Компании', 'Компаниялар')} current="Companies" description={t('KASE-listed companies with financial statements on KZ Investor Hub.', 'Компании на KASE, финансовая отчётность которых есть на KZ Investor Hub.', 'KZ Investor Hub сайтында қаржылық есептілігі бар KASE компаниялары.')}>
   <section class="wrap">
     <h1>{t('Companies', 'Компании', 'Компаниялар')}</h1>
-    <p>{t(`Figures for ${year}, in billions of tenge. Companies that report in US dollars are shown in millions of dollars (US$m). Companies without a 2025 report show their latest year. Some companies belong to others in this list, so do not add them up.`, `Данные за ${year} год, в миллиардах тенге. Для компаний, отчитывающихся в долларах США, суммы указаны в миллионах долларов (млн $). Если отчёта за 2025 год нет, показан последний доступный год. Некоторые компании принадлежат другим компаниям из списка, поэтому не складывайте их показатели.`, `${year} жылғы деректер, миллиард теңгемен. АҚШ долларымен есеп беретін компаниялардың сомалары миллион доллармен (млн $) көрсетілген. 2025 жылғы есебі жоқ болса, соңғы қолжетімді жыл берілген. Кейбір компаниялар тізімдегі басқа компанияларға тиесілі, сондықтан олардың көрсеткіштерін қоспаңыз.`)}</p>
+    <p>{t(`Figures for ${year}, in billions of tenge. Companies that report in US dollars are shown in millions of dollars (US$m). If a company's latest report is not for ${year}, its year is shown next to the name. Some companies belong to others in this list, so do not add them up.`, `Данные за ${year} год, в миллиардах тенге. Для компаний, отчитывающихся в долларах США, суммы указаны в миллионах долларов (млн $). Если последний отчёт компании не за ${year} год, её год указан рядом с названием. Некоторые компании принадлежат другим компаниям из списка, поэтому не складывайте их показатели.`, `${year} жылғы деректер, миллиард теңгемен. АҚШ долларымен есеп беретін компаниялардың сомалары миллион доллармен (млн $) көрсетілген. Компанияның соңғы есебі ${year} жылғы болмаса, оның жылы атауының жанында көрсетілген. Кейбір компаниялар тізімдегі басқа компанияларға тиесілі, сондықтан олардың көрсеткіштерін қоспаңыз.`)}</p>
     <p id="sort-hint" hidden>{t('Select a column heading to sort the list. When sorted by an amount, companies that report in US dollars come last, in their own order.', 'Нажмите на заголовок столбца, чтобы отсортировать список. При сортировке по сумме компании, отчитывающиеся в долларах США, идут в конце, в своём порядке.', 'Тізімді сұрыптау үшін баған тақырыбын басыңыз. Сома бойынша сұрыптағанда АҚШ долларымен есеп беретін компаниялар соңында өз ретімен тұрады.')}</p>
     <div class="filters">
       <div><label for="f-text">{t('Name or ticker', 'Название или тикер', 'Атауы немесе тикері')}</label><input id="f-text" type="text" autocomplete="off" /></div>
@@ -29,7 +29,7 @@ const sectors = [...new Set(companies.map((c) => c.sector))].sort((a, b) => a.lo
             <tr data-sector={c.sector} data-usd={c.currency === 'USD' ? '' : undefined}
               data-income={c.get(c.headline.key, c.years[0]) * c.unit} data-profit={c.get('net_income', c.years[0]) * c.unit} data-assets={c.get('total_assets', c.years[0]) * c.unit}
               data-search={[c.ticker, c.name, c.legalName, ...c.alsoKnownAs].join('|').toLowerCase()}>
-              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{c.yearEnd && t(`, year to ${yearName(c, year)}`, `, год по ${yearName(c, year)}`, `, ${yearName(c, year)}да аяқталған жыл`)}{c.years[0] !== year && t(`, ${c.years[0]} figures`, `, данные за ${c.years[0]}`, `, ${c.years[0]} жылғы деректер`)}</span></th>
+              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{yearMark(c)}</span></th>
               <td>{c.sector}</td>
               <td class="n">{listAmount(c, c.get(c.headline.key, c.years[0]))}</td>
               <td class="n">{listAmount(c, c.get('net_income', c.years[0]))}</td>

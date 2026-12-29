@@ -1,4 +1,5 @@
-export const YEARS = [2025, 2024, 2023];
+// Every year the site can show, newest first. A company shows the years it has a source for.
+export const YEARS = [2026, 2025, 2024, 2023];
 
 // Labels may contain commas inside double quotes, as spreadsheets save them.
 function splitLine(line) {

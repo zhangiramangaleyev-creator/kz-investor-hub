@@ -1,12 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Search from '../components/Search.astro';
-import { file, site } from '../lib/companies';
-import { formats, YEARS } from '../lib/statements.mjs';
+import { file, listYear, site } from '../lib/companies';
+import { formats } from '../lib/statements.mjs';
 const { lang } = Astro.props;
-const { companies, companyLink, link, t } = site(lang);
-const { listAmount, yearName } = formats(lang);
-const year = YEARS[0];
+const { companies, companyLink, link, t, yearMark } = site(lang);
+const { listAmount } = formats(lang);
+const year = listYear;
 ---
 <Layout lang={lang} path="index.html" current="Home" description={t('Free financial statements of companies listed on the Kazakhstan Stock Exchange, with a link to every source filing.', 'Бесплатная финансовая отчётность компаний, акции которых торгуются на Казахстанской фондовой бирже, со ссылками на источники.', 'Қазақстан қор биржасында акциялары саудаланатын компаниялардың тегін қаржылық есептілігі, дереккөздерге сілтемелерімен.')}>
   <section class="hero">
@@ -26,7 +26,7 @@ const year = YEARS[0];
         <tbody>
           {companies.map((c) => (
             <tr>
-              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{c.yearEnd && t(`, year to ${yearName(c, year)}`, `, год по ${yearName(c, year)}`, `, ${yearName(c, year)}да аяқталған жыл`)}{c.years[0] !== year && t(`, ${c.years[0]} figures`, `, данные за ${c.years[0]}`, `, ${c.years[0]} жылғы деректер`)}</span></th>
+              <th scope="row"><a href={companyLink(c.ticker)}>{c.name}</a> <span class="tick">{c.ticker}{yearMark(c)}</span></th>
               <td>{c.sector}</td>
               <td class="n">{listAmount(c, c.get('net_income', c.years[0]))}</td>
             </tr>
@@ -34,7 +34,7 @@ const year = YEARS[0];
         </tbody>
       </table>
     </div>
-    <p>{t(`This first version covers ${companies.length} companies. Those that report in US dollars are shown in millions of dollars (US$m), and those without a 2025 report show their latest year.`, `Компаний на сайте: ${companies.length}. Для отчитывающихся в долларах США суммы указаны в миллионах долларов (млн $), а если отчёта за 2025 год нет, показан последний доступный год.`, `Сайтта ${companies.length} компания бар. АҚШ долларымен есеп беретін компаниялардың сомалары миллион доллармен (млн $) көрсетілген, ал 2025 жылғы есебі жоқ болса, соңғы қолжетімді жыл берілген.`)} <a href={link('about.html')}>{t('See where the figures come from', 'Откуда взяты данные', 'Деректер қайдан алынған')}</a>.</p>
+    <p>{t(`This first version covers ${companies.length} companies. Those that report in US dollars are shown in millions of dollars (US$m). If a company's latest report is not for ${year}, its year is shown next to the name.`, `Компаний на сайте: ${companies.length}. Для отчитывающихся в долларах США суммы указаны в миллионах долларов (млн $). Если последний отчёт компании не за ${year} год, её год указан рядом с названием.`, `Сайтта ${companies.length} компания бар. АҚШ долларымен есеп беретін компаниялардың сомалары миллион доллармен (млн $) көрсетілген. Компанияның соңғы есебі ${year} жылғы болмаса, оның жылы атауының жанында көрсетілген.`)} <a href={link('about.html')}>{t('See where the figures come from', 'Откуда взяты данные', 'Деректер қайдан алынған')}</a>.</p>
   </section>
 
   <section class="wrap two">
