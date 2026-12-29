@@ -167,7 +167,7 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
   .sub, .compare thead th { font-size: 12px; }
   th, td { padding-inline: 6px; }
   .statement { font-size: 12.5px; letter-spacing: -.01em; }
-  .statement th, .statement td { padding-inline: 3px; }
+  .statement th, .statement td { padding-inline: 2px; }
   .statement tbody th { line-height: 1.35; }
   /* Charts have room for three years on a phone. The tables below show them all. */
   .plot .group:nth-last-child(n + 4) { display: none; }
@@ -197,4 +197,8 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
   .four tr:not(.heading) > th:first-child { position: sticky; left: 0; background: #fff; }
   .four .heading span { position: sticky; left: 3px; }
   .four tbody tr:not(.heading):hover > th:first-child { background: var(--tint); }
+}
+/* The smallest phones: long words may be split with a hyphen. */
+@media (max-width: 350px) {
+  .statement { hyphens: auto; }
 }
