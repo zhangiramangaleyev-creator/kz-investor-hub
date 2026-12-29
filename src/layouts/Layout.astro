@@ -7,7 +7,8 @@ import { LANGS } from '../lib/lang';
 const { lang = 'en', path, title, description, current } = Astro.props;
 const { t, link } = site(lang);
 const page = (l: string) => (l === 'en' ? file(path) : file(`${l}/${path}`));
-const full = (p: string) => new URL(p, Astro.site).href;
+// The address search engines should list. The home page has two; the one without index.html counts.
+const full = (p: string) => new URL(p, Astro.site).href.replace(/index\.html$/, '');
 const nav = [
   ['index.html', 'Home', t('Home', 'Главная', 'Басты')],
   ['companies.html', 'Companies', t('Companies', 'Компании', 'Компаниялар')],
@@ -23,7 +24,9 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title ? `${title} | KZ Investor Hub` : 'KZ Investor Hub'}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={full(page(lang))} />
     {LANGS.map(([l]) => <link rel="alternate" hreflang={l} href={full(page(l))} />)}
+    <link rel="alternate" hreflang="x-default" href={full(page('en'))} />
   </head>
   <body>
     <a class="skip" href="#main">{t('Skip to content', 'Перейти к содержанию', 'Мазмұнға өту')}</a>

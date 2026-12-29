@@ -8,7 +8,7 @@ const { companies, companyLink, link, t, yearMark } = site(lang);
 const { listAmount } = formats(lang);
 const year = listYear;
 ---
-<Layout lang={lang} path="index.html" current="Home" description={t('Free financial statements of companies listed on the Kazakhstan Stock Exchange, with a link to every source filing.', 'Бесплатная финансовая отчётность компаний, акции которых торгуются на Казахстанской фондовой бирже, со ссылками на источники.', 'Қазақстан қор биржасында акциялары саудаланатын компаниялардың тегін қаржылық есептілігі, дереккөздерге сілтемелерімен.')}>
+<Layout lang={lang} path="index.html" title={t('Financial statements of KASE-listed companies', 'Финансовая отчётность компаний на KASE', 'KASE биржасындағы компаниялардың қаржылық есептілігі')} current="Home" description={t('Free financial statements of companies listed on the Kazakhstan Stock Exchange, with a link to every source filing.', 'Бесплатная финансовая отчётность компаний, акции которых торгуются на Казахстанской фондовой бирже, со ссылками на источники.', 'Қазақстан қор биржасында акциялары саудаланатын компаниялардың тегін қаржылық есептілігі, дереккөздерге сілтемелерімен.')}>
   <section class="hero">
     <div class="hero-text">
       <h1>{t('Financial statements of KASE-listed companies', 'Финансовая отчётность компаний на KASE', 'KASE биржасындағы компаниялардың қаржылық есептілігі')}</h1>
