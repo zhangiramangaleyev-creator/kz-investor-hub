@@ -2,7 +2,7 @@ import list from '../data/companies.json';
 import ru from '../data/ru.json';
 import kk from '../data/kk.json';
 import { say, type Lang } from './lang';
-import { parseStatements, YEARS } from './statements.mjs';
+import { formats, parseStatements, YEARS } from './statements.mjs';
 
 const files = import.meta.glob('../data/statements/*.csv', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
@@ -57,15 +57,27 @@ const load = (lang: Lang) => (list as unknown as Company[])
 const all = { en: load('en'), ru: load('ru'), kk: load('kk') };
 export const companies = all.en;
 
+// The year in the headings of the lists: the latest year for most companies.
+// It moves to a new year by itself once more than half of them have reported.
+const latest = companies.map((c) => c.years[0]).sort((a, b) => a - b);
+export const listYear = latest[Math.floor((latest.length - 1) / 2)];
+
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const file = (path = '') => `${base}/${path}`;
 
 // Everything a page needs in one language. `t` picks between the English, Russian and Kazakh wording.
 export function site(lang: Lang) {
   const link = (path = '') => file(lang === 'en' ? path : `${lang}/${path}`);
+  const t = say(lang);
+  const { yearName } = formats(lang);
   return {
-    companies: all[lang], link,
+    companies: all[lang], link, t,
     companyLink: (ticker: string) => link(`company/${ticker.toLowerCase()}.html`),
-    t: say(lang),
+    // Marks a company in a list when its latest year is not the one in the heading.
+    yearMark(c: { years: number[]; yearEnd?: string }) {
+      const y = c.years[0];
+      if (c.yearEnd) return t(`, year to ${yearName(c, y)}`, `, год по ${yearName(c, y)}`, `, ${yearName(c, y)}да аяқталған жыл`);
+      return y === listYear ? '' : t(`, ${y} figures`, `, данные за ${y}`, `, ${y} жылғы деректер`);
+    },
   };
 }

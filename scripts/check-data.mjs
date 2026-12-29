@@ -13,17 +13,26 @@ for (const f of files)
   if (!companies.some((c) => `${c.ticker}.csv` === f)) errors.push(`${f}: no matching entry in companies.json`);
 
 for (const c of companies) {
-  const rows = parseStatements(readFileSync(new URL(`statements/${c.ticker}.csv`, dir), 'utf8'));
+  const csv = readFileSync(new URL(`statements/${c.ticker}.csv`, dir), 'utf8');
+  const rows = parseStatements(csv);
   // Filings round each line, so a sum may be off by a unit or two.
   const same = (a, b, what) => {
     checks++;
     if (!(Math.abs(a - b) <= 3)) errors.push(`${c.ticker} ${what}: expected ${a}, found ${b}`);
   };
+  // A year the site does not know would otherwise be left out without a word.
+  checks++;
+  const known = ['statement', 'type', 'key', 'label', 'sum_of', ...YEARS.map(String)];
+  for (const col of csv.replace(/^\uFEFF/, '').split(/\r?\n/)[0].split(','))
+    if (!known.includes(col.trim())) errors.push(`${c.ticker}.csv: unknown column "${col}"`);
+  for (const y of Object.keys({ ...c.sources, ...c.missing }))
+    if (!YEARS.includes(Number(y))) errors.push(`${c.ticker}: unknown year ${y} in companies.json`);
   for (const y of YEARS) {
     if (!c.sources[y]) {
       // A year without a report needs an explanation, and must not carry figures.
+      // The newest year needs none: the report may not be out yet.
       checks++;
-      if (!c.missing?.[y]) errors.push(`${c.ticker} ${y}: no source link and no reason given`);
+      if (y !== YEARS[0] && !c.missing?.[y]) errors.push(`${c.ticker} ${y}: no source link and no reason given`);
       if (rows.some((r) => r.values[y] != null)) errors.push(`${c.ticker} ${y}: figures without a source`);
       continue;
     }
@@ -51,3 +60,5 @@ for (const c of companies) {
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log(`${companies.length} companies, ${checks} checks passed`);
+const waiting = companies.filter((c) => !c.sources[YEARS[0]]).map((c) => c.ticker);
+console.log(`${YEARS[0]} reports: ${companies.length - waiting.length} added, ${waiting.length} to come${waiting.length && waiting.length < companies.length ? `: ${waiting.join(', ')}` : ''}`);

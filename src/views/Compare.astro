@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { site } from '../lib/companies';
-import { YEARS, formats } from '../lib/statements.mjs';
+import { formats } from '../lib/statements.mjs';
 const { lang } = Astro.props;
 const { companies, companyLink, link, t } = site(lang);
 const { yearName } = formats(lang);
@@ -11,7 +11,7 @@ const data = companies.map((c) => ({
   years: c.years, yearNames: Object.fromEntries(c.years.map((y) => [y, yearName(c, y)])), yearEnd: c.yearEnd,
   values: Object.fromEntries(c.years.map((y) => [y, { income: c.get(c.headline.key, y), ...Object.fromEntries(keys.map((k) => [k, c.get(k, y)])) }])),
 }));
-const json = JSON.stringify({ years: [...YEARS].reverse(), companies: data }).replaceAll('<', '\\u003c');
+const json = JSON.stringify({ companies: data }).replaceAll('<', '\\u003c');
 const picks = t(['First company', 'Second company', 'Third company (optional)'], ['Первая компания', 'Вторая компания', 'Третья компания (необязательно)'], ['Бірінші компания', 'Екінші компания', 'Үшінші компания (міндетті емес)']);
 ---
 <Layout lang={lang} path="compare.html" title={t('Compare companies', 'Сравнение компаний', 'Компанияларды салыстыру')} current="Compare" description={t('Compare the main figures of up to three KASE-listed companies side by side.', 'Сравните основные показатели до трёх компаний на KASE.', 'KASE биржасындағы үш компанияға дейін негізгі көрсеткіштерін салыстырыңыз.')}>
@@ -38,7 +38,7 @@ const picks = t(['First company', 'Second company', 'Third company (optional)'],
   const t = say(lang);
   const { scale, change, billions, millions, money, units, percent: pct } = formats(lang);
   type Company = { ticker: string; name: string; href: string; unit: number; currency?: string; headline: string; years: number[]; yearNames: Record<string, string>; yearEnd?: string; values: Record<string, Record<string, number>> };
-  const { years, companies } = JSON.parse(document.querySelector('#compare-data')!.textContent!) as { years: number[]; companies: Company[] };
+  const { companies } = JSON.parse(document.querySelector('#compare-data')!.textContent!) as { companies: Company[] };
   const form = document.querySelector<HTMLFormElement>('#picks')!;
   const selects = [...form.querySelectorAll('select')];
   const out = document.querySelector<HTMLElement>('#comparison')!;
@@ -81,7 +81,7 @@ const picks = t(['First company', 'Second company', 'Third company (optional)'],
     const head = el('tr', {}, el('th', { scope: 'col' }, t('Latest year', 'Последний год', 'Соңғы жыл')), ...chosen.map((c) =>
       el('th', { scope: 'col', class: 'n' }, el('a', { href: c.href }, c.name), el('span', { class: 'sub' }, c.yearEnd ? t(`Year to ${c.yearNames[c.years[0]]}`, `Год по ${c.yearNames[c.years[0]]}`, `${c.yearNames[c.years[0]]}да аяқталған жыл`) : c.yearNames[c.years[0]]))));
     const body = rows.map(([label, hint, get]) => hint === 'heading'
-      ? el('tr', { class: 'heading' }, el('th', { scope: 'colgroup', colspan: String(chosen.length + 1) }, label))
+      ? el('tr', { class: 'heading' }, el('th', { scope: 'colgroup', colspan: String(chosen.length + 1) }, el('span', {}, label)))
       : el('tr', {}, el('th', { scope: 'row' }, label, ...(hint ? [el('span', { class: 'sub' }, hint)] : [])),
           ...chosen.map((c) => el('td', { class: 'n' }, get(c), ...(get === rows[0][2] ? [el('span', { class: 'sub' }, c.headline)] : [])))));
     return el('div', { class: 'scroll', tabindex: '0', role: 'group', 'aria-label': t('Comparison table', 'Таблица сравнения', 'Салыстыру кестесі') },
@@ -93,6 +93,7 @@ const picks = t(['First company', 'Second company', 'Third company (optional)'],
 
   // Grouped columns, one colour per company. Losses hang below the baseline on the same scale.
   function chart(caption: string, chosen: Company[], value: (c: Company, y: number) => number | null, show: (c: Company, v: number) => string, size: (c: Company, v: number) => number = (_, v) => v) {
+    const years = [...new Set(chosen.flatMap((c) => c.years))].sort((a, b) => a - b);
     const all = chosen.flatMap((c) => years.map((y) => { const v = value(c, y); return v == null ? 0 : size(c, v); }));
     const max = Math.max(...all.map(Math.abs)) || 1;
     const loss = Math.max(0, -Math.min(...all));
@@ -121,7 +122,7 @@ const picks = t(['First company', 'Second company', 'Third company (optional)'],
     if (dollars.length && dollars.length < chosen.length) list.push(t(`${names(dollars)} ${dollars.length > 1 ? 'report' : 'reports'} in US dollars. Nothing is converted, so compare the growth and ratios rather than the amounts.`, `Отчётность в долларах США: ${names(dollars)}. Суммы не пересчитаны, поэтому сравнивайте изменения и коэффициенты, а не суммы.`, `АҚШ долларымен есеп береді: ${names(dollars)}. Сомалар қайта есептелмеген, сондықтан сомаларды емес, өзгерістер мен коэффициенттерді салыстырыңыз.`));
     if (new Set(chosen.map((c) => c.headline)).size > 1) list.push(t('The main income line differs by type of business, such as revenue for a manufacturer and net interest income for a bank. It is named under each amount.', 'Основная строка доходов зависит от вида бизнеса: например, у производителя это выручка, а у банка – чистый процентный доход. Её название указано под суммой.', 'Негізгі кіріс жолы бизнес түріне байланысты: мысалы, өндірушіде бұл түсім, ал банкте таза пайыздық кіріс. Оның атауы соманың астында көрсетілген.'));
     if (new Set(chosen.map((c) => c.years[0])).size > 1) list.push(t('The latest report is not from the same year for all of these companies. The year is shown under each name.', 'Последние отчёты этих компаний относятся к разным годам. Год указан под названием.', 'Бұл компаниялардың соңғы есептері әртүрлі жылдарға қатысты. Жыл атауының астында көрсетілген.'));
-    for (const c of chosen) if (c.yearEnd) list.push(t(`${c.name}'s year ends on ${c.yearEnd}. In the charts, its year to March 2026 is shown under 2025.`, `${c.name}: финансовый год заканчивается 31 марта. На графиках год по март 2026 года показан под 2025 годом.`, `${c.name}: қаржы жылы 31 наурызда аяқталады. Графиктерде 2026 жылғы наурызда аяқталған жыл 2025 жылдың астында көрсетілген.`));
+    for (const c of chosen) if (c.yearEnd) { const y = c.years[0]; list.push(t(`${c.name}'s year ends on ${c.yearEnd}. In the charts, its year to March ${y + 1} is shown under ${y}.`, `${c.name}: финансовый год заканчивается 31 марта. На графиках год по март ${y + 1} года показан под ${y} годом.`, `${c.name}: қаржы жылы 31 наурызда аяқталады. Графиктерде ${y + 1} жылғы наурызда аяқталған жыл ${y} жылдың астында көрсетілген.`)); }
     list.push(t('Equity and assets are taken at the end of the year. A dash means a figure is missing or would be misleading, such as growth after a loss or return on negative equity.', 'Капитал и активы взяты на конец года. Прочерк означает, что показателя нет или он вводил бы в заблуждение, например рост после убытка или рентабельность отрицательного капитала.', 'Капитал мен активтер жыл соңына алынған. Сызықша көрсеткіштің жоқ екенін немесе оның жаңылыстыруы мүмкін екенін білдіреді, мысалы, залалдан кейінгі өсім немесе теріс капиталдың рентабельділігі.'));
     return el('div', { class: 'notes' }, el('h2', {}, t('Reading these figures', 'Как читать эти показатели', 'Бұл көрсеткіштерді қалай оқу керек')), el('ul', {}, ...list.map((t) => el('li', {}, t))));
   }

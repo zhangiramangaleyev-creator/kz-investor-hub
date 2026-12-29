@@ -32,7 +32,7 @@ export function excel(lang: Lang, ticker: string) {
     rows: [
       [[`${c.legalName}`, S.title]], [],
       [[t('Sources', 'Источники', 'Дереккөздер'), S.bold]],
-      ...YEARS.flatMap((y) => {
+      ...YEARS.filter((y) => c.sources[y] || c.missing?.[y]).flatMap((y) => {
         const src = (c.sources as any)[y];
         return src ? [[[head(y), S.wrap], [`${src.label}, ${src.publisher}`, S.wrap]], [[], [src.url, S.wrap]]] : [[[head(y), S.wrap], [c.missing?.[y], S.wrap]]];
       }),

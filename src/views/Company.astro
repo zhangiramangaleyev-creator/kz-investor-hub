@@ -78,7 +78,7 @@ const statements = [
             <tbody>
               {c.rows.filter((r: any) => r.statement === id).map((r: any) =>
                 r.type === 'heading' ? (
-                  <tr class="heading"><th scope="colgroup" colspan={c.years.length + 1}>{r.label}</th></tr>
+                  <tr class="heading"><th scope="colgroup" colspan={c.years.length + 1}><span>{r.label}</span></th></tr>
                 ) : (
                   <tr class={r.type}><th scope="row">{r.label}</th>
                     {c.years.map((y) => <td class="n">{r.type === 'per_share' ? perShare(r.values[y]) : money(r.values[y], c.unit, s.divisor)}</td>)}
@@ -92,7 +92,7 @@ const statements = [
     ))}
     <h2>{t('Sources', 'Источники', 'Дереккөздер')}</h2>
     <ul class="sources">
-      {YEARS.map((y) => { const src = (c.sources as any)[y]; return !src ? <li><b>{yearLabel(y)}</b> {c.missing?.[y]}</li> : <li><b>{yearLabel(y)}</b> <a href={src.url}>{src.label}</a> <span>{src.publisher}</span></li>; })}
+      {YEARS.filter((y) => c.sources[y] || c.missing?.[y]).map((y) => { const src = (c.sources as any)[y]; return !src ? <li><b>{yearLabel(y)}</b> {c.missing?.[y]}</li> : <li><b>{yearLabel(y)}</b> <a href={src.url}>{src.label}</a> <span>{src.publisher}</span></li>; })}
     </ul>
   </section>
 </Layout>
