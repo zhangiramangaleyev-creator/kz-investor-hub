@@ -4,7 +4,8 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-padding-top: 16px; }
+/* iPhones otherwise enlarge some lines of a wide table. */
+html { scroll-padding-top: 16px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 'Golos Text Variable', 'Segoe UI', system-ui, sans-serif; }
 [hidden] { display: none !important; }
 a { color: #0d5a87; text-underline-offset: 3px; }
