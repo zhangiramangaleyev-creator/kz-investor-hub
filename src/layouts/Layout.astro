@@ -24,6 +24,8 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title ? `${title} | KZ Investor Hub` : 'KZ Investor Hub'}</title>
     <meta name="description" content={description} />
+    {/* Proves to Google Search Console who owns the site. Removing it ends that access. */}
+    {path === 'index.html' && lang === 'en' && <meta name="google-site-verification" content="4cuIJIW8tFD9NVAnuW03Ig2qZzXTyfpeoF2qN7DguRU" />}
     <link rel="canonical" href={full(page(lang))} />
     {LANGS.map(([l]) => <link rel="alternate" hreflang={l} href={full(page(l))} />)}
     <link rel="alternate" hreflang="x-default" href={full(page('en'))} />
